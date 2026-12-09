@@ -1,7 +1,7 @@
 ---
 title: "Claude Carbon"
 description: "macOS menu bar app estimating the energy and carbon footprint of Claude Code sessions"
-status: active
+status: archived
 role: "Creator"
 startDate: 2025-12-01
 repo: "https://github.com/metztim/claude-carbon"

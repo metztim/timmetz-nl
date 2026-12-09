@@ -1,7 +1,7 @@
 ---
 title: "md-clip"
 description: "Chrome extension that clips any web page to clean Markdown"
-status: active
+status: archived
 role: "Creator"
 startDate: 2026-02-01
 repo: "https://github.com/metztim/md-clip"

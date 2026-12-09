@@ -4,20 +4,18 @@ import { getCollection } from "astro:content";
 
 const allProjects = await getCollection("projects");
 
-const statusOrder = ["active", "on-ice", "archived", "completed"] as const;
-const statusLabels: Record<string, string> = {
-  active: "Active",
-  "on-ice": "On Ice",
-  archived: "Archived",
-  completed: "Completed",
-};
+// Completed and archived (retired) projects share one group.
+const groups: { label: string; statuses: string[] }[] = [
+  { label: "Active", statuses: ["active"] },
+  { label: "On ice", statuses: ["on-ice"] },
+  { label: "Completed or retired", statuses: ["completed", "archived"] },
+];
 
-const grouped = statusOrder
-  .map(status => ({
-    status,
-    label: statusLabels[status],
+const grouped = groups
+  .map(group => ({
+    label: group.label,
     projects: allProjects
-      .filter(p => p.data.status === status)
+      .filter(p => group.statuses.includes(p.data.status))
       .sort((a, b) => a.data.sortOrder - b.data.sortOrder),
   }))
   .filter(g => g.projects.length > 0);

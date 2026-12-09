@@ -19,7 +19,9 @@ function formatDate(date: Date): string {
 
 const dateRange = project.data.endDate
   ? `${formatDate(project.data.startDate)}–${formatDate(project.data.endDate)}`
-  : `${formatDate(project.data.startDate)}–present`;
+  : project.data.status === "active"
+    ? `${formatDate(project.data.startDate)}–present`
+    : formatDate(project.data.startDate);
 ---
 
 <Base title={project.data.title} description={project.data.description}>

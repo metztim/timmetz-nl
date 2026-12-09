@@ -1,7 +1,7 @@
 ---
 title: "ClaudeQuote"
 description: "Community site for sharing memorable Claude quotes"
-status: active
+status: archived
 role: "Creator"
 startDate: 2026-02-01
 url: "https://claudequote.com"
