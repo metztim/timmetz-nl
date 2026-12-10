@@ -1035,4 +1035,66 @@ Reviewed the live site and personal Notion project, then deployed improvements t
 ### Continuation prompt
 Tool: Codex. Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-10-30 - site-review-analytics-and-crawlability" (Session ID 01a0dcbc-1583-7b72-9c06-0d3192a3c56d). This chat's site review, deployment, analytics setup, and crawler check are complete. New website work should start from the current repository and the Timmetz.nl Notion project; do not repeat the completed audit or infer that deferred backlog tasks are closed.
 
+---
+
+## Session Log: 2026-12-10 - projects-cleanup-audit-decisions-kaios-recovery
+
+**Project**: timmetz-nl (`/Users/timmetz/Developer/Projects/Personal/timmetz-nl`)
+**Session ID**: 8106b465-fd89-4a51-abd3-a0868643642a
+**Account**: personal
+**Started / saved**: 2026-12-09T23:12:17+0700 / 2026-12-10T09:53:30+0700
+
+### Summary
+Tim asked for two Animalz articles on the site, a cleanup of the Projects list, and a check of the whole site. The first pass (commit 87b9ef1) hosted both articles in full, reworked the Projects list, added three project pages, and reported eleven audit findings. Tim then settled the findings one by one, and the second pass (commit c20f3ba) applied all ten decisions. Both commits are pushed and verified on the live site.
+
+### Decisions
+- Animalz and We Eat Robots articles are excerpts that link to the original, never full text (Tim, correcting the first pass). The 12 archived We Eat Robots newsletters stay in full because their originals return 404.
+- KaiOS articles whose pages are gone are hosted here, each opening with "Originally published on kaiostech.com on (date)" and a link to the archived copy (Tim).
+- Six KaiOS episodes with no archived text (02 to 06, and 13) link to their video on the KaiOS YouTube channel instead of being removed (Claude's call, reported to Tim).
+- Saent ends in 2025 on About and on its project page (Tim gave the year; the stored month is a placeholder).
+- A refreshed article keeps its original date and shows a "refreshed" date beside the title in the Writing list (Tim wanted both dates visible).
+- Lifeline's "4.8★" claim and the Momo's Ink Island vercel.app link stay (Tim).
+- The empty Workflows page is hidden; the dead Saent community links are unlinked with the words kept; the book links point at the Find Your Focus section.
+- Alt text for every image was written by three Opus 5.5 subagents on disjoint file batches (Tim asked for Opus 5.5 subagents).
+- "Completed" on the Projects page became "Completed or retired"; Animalz Intelligence OS, Sentinel, and my-os were removed from Projects.
+
+### Files changed
+- `src/content/writing/aeo-glossary.md`, `ai-addiction.md` - hosted in full in 87b9ef1, back to pointer excerpts in c20f3ba
+- `src/content/writing/` (11 KaiOS files) - full text recovered from the Wayback Machine, with the kaiostech.com marker
+- `src/content/writing/enabling-tomorrow-ep-{02,03,04,05,06,13}-*.md` - `originalUrl` points at YouTube
+- `src/content/writing/` (152 files) - alt text for 450 images
+- `src/content/writing/` (18 files) - Saent community links unlinked, book links repointed
+- `src/content/writing/chatgpt-pro.md` - `updatedDate` added
+- `public/images/kaios/` - 16 recovered images; `public/images/animalz/` - added, then removed
+- `src/content/projects/` - three pages added (realm-of-lewilyn, momos-ink-island, alttab-fork), three removed, three set to archived, `saent.md` end date
+- `src/content/work/saent.md`, `animalz-innovation.md` - end date; related projects
+- `src/pages/projects/index.astro`, `src/pages/projects/[...slug].astro` - grouping and date range
+- `src/pages/writing/index.astro` - refreshed date in the list
+- `src/pages/workflows/` renamed to `src/pages/_workflows/` - page hidden
+- `public/_redirects` - removed projects, the two Animalz articles, `/find-your-focus-book`, `/workflows`
+- `src/styles/global.css` - doubled blockquote quote marks, table word wrapping
+- `CLAUDE.md` - conventions for excerpts, recovered articles, refreshed dates, and the hidden page
+- `.claude/launch.json` - dev preview config
+
+### Referenced
+- `scripts/audit-site.py` - run after each build; `missing_local_targets` still lists `/find-your-focus-book`, which `_redirects` handles
+- `scripts/import-medium.py` - refuses to overwrite a hand-edited Medium post, which now includes the 93 files with new alt text
+- `https://web.archive.org/` - availability API and `web/2020im_/` image fetches; the CDX index returned 503 throughout
+- `https://www.youtube.com/channel/UCseXACn7lCZfkFFNkHkUqZw` - KaiOS channel, source of the six episode links
+- `https://www.weeatrobots.com/p/<slug>` - old newsletter URLs return 404; only current posts load
+
+### Tracked in Notion
+- **"Timmetz.nl: apply the site audit decisions (KaiOS articles, Animalz excerpts, dead links, alt text)"** (Personal Tasks, `432edc77-7df2-81ca-9bc2-f73ec3cc1f99`, personal) - created and registered by this session, released as Done
+- **"Timmetz.nl: host two Animalz articles, update the projects list, and audit the site"** (Personal Tasks, `431edc77-7df2-81be-b5d7-ca58018c24f8`, personal) - the first pass, handed back as Done
+- **"Auto-publish hook for new global commands/workflows to /workflows page"** (Personal Tasks, `357edc77-7df2-81c6-bb85-fd019af1fe47`, personal) - context added: the page is hidden and how to bring it back
+- **"Sweep remaining writing entries for Webflow migration artifacts"** (Personal Tasks, `3c6edc77-7df2-81a7-a20b-f33612bf048d`, personal) - context added: a Webflow placeholder image and a spacer image found
+- **"Timmetz.nl"** (Personal Projects, `2d9edc77-7df2-80af-8492-e39619beedb7`, personal) - home of the tasks above; its other open tasks were not touched
+
+### Open items
+- [ ] The hero image of `onboard-first-time-internet-users.md` could not be fetched from the Wayback Machine; retry `Blog-200800-01-Featured-Image.jpg`
+- [ ] `getting-your-priorities-right-is-hard.md` line 30 shows a Webflow placeholder where a chart was; the original is lost
+
+### Continuation prompt
+Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-12-10 - projects-cleanup-audit-decisions-kaios-recovery" (Session ID 8106b465-fd89-4a51-abd3-a0868643642a). Context: the December audit of timmetz.nl is applied and live as c20f3ba. Continue with: the two open items above, if Tim asks. Paths: `src/content/writing/`, `public/_redirects`, `CLAUDE.md`.
+
 <!-- END_OF_SESSION_LOG -->

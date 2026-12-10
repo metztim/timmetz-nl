@@ -52,6 +52,14 @@ public/
 
 * **Footnotes:** Supported via remark-gfm on all Markdown content
 
+* **Animalz and We Eat Robots articles are excerpts only:** an article whose original is online on animalz.co or weeatrobots.com is a pointer entry (`originalUrl`, `sourceName`, `excerpt`), never the full text. The We Eat Robots archive posts hosted in full are the exception, because their originals are gone.
+
+* **Recovered articles carry a marker:** an article hosted here because its original site removed it opens with "Originally published on (site) on (date)" and a link to the archived copy, as the KaiOS articles do.
+
+* **Refreshed articles:** `pubDate` stays the original date; `updatedDate` adds a "refreshed" date beside the title in the Writing list, pointer entries included.
+
+* **Hidden pages:** `src/pages/_workflows/` is the Workflows page, hidden while its collection is empty (Astro skips underscore-prefixed paths). Rename it back to `workflows/` and remove the `/workflows` lines in `public/_redirects` to bring it back.
+
 ## Content operations
 
 | Operation       | Action                                                          |
