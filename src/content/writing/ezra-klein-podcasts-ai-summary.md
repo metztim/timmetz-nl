@@ -18,7 +18,7 @@ Ezra Klein, an award-winning journalist and New York Times podcaster, recently d
 
 The full episodes are worth listening to, but here are my nine takeaways from these shows about AI's current state and future.
 
-![](/images/we-eat-robots/ezra-klein-podcasts-ai-summary/47d798c6-f853-4694-816b-66a71462a7ed_1792x1024.jpg)
+![Glowing cube marked with play buttons sending beams of light upward from a circuit board](/images/we-eat-robots/ezra-klein-podcasts-ai-summary/47d798c6-f853-4694-816b-66a71462a7ed_1792x1024.jpg)
 
 ## 1. AI is approaching human-level persuasion
 

@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/fcd2046caa0284537fbcfba6.webp)
+![Black slide titled SANE with its dictionary definition: of sound mind; reasonable; sensible](/images/medium/fcd2046caa0284537fbcfba6.webp)
 
 *Slide 1 of the first draft of the business idea. Date: 28th of August 2014.*
 
@@ -87,7 +87,7 @@ To solve the issues, why not add a letter and turn it into a non-existing word?
 
 Please welcome *SANNT*.
 
-![](/images/medium/b5513b2cdf49c49b3710d24b.webp)
+![Slide with SANNT in a blue box above the green tagline Productivity for the Digital Age](/images/medium/b5513b2cdf49c49b3710d24b.webp)
 
 Title slide from one of the first versions of my productivity training deck. Most people rolled their eyes at the name, except tech geeks for some reason (Windows NT anyone?). Date: 24th of October 2014.
 
@@ -101,7 +101,7 @@ His first major contribution was improving the name. If it wasn’t for Russell,
 
 **Saent.**
 
-![](/images/medium/95989f0d2f20ae374f8cac07.jpg)
+![Sheet of paper covered in pen sketches of the word saent in different lettering, many with circles and halos](/images/medium/95989f0d2f20ae374f8cac07.jpg)
 
 The first logo sketches from that initial meeting, in which Russell suggested to swap an “N” for an “E”. Date: late November 2014.
 
@@ -111,7 +111,7 @@ The first logo sketches from that initial meeting, in which Russell suggested to
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

@@ -14,7 +14,7 @@ here [part 1](/writing/the-zappos-of-hardware-part-1-362165f7d6e3) and [part 2]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/824bf3cdedf81662a4cb3a09.jpg)
+![Row of seven black and white circular headshots of smiling people](/images/medium/824bf3cdedf81662a4cb3a09.jpg)
 
 *It’s one thing to declare yourself a self-managing Teal organisation in the calm before the storm. It’s quite another to stay put while you’re* [*in the midst of a crowdfunding campaign*](http://getsaent.com/)*, with a long way to go towards your $100k goal.*
 
@@ -41,7 +41,7 @@ Not perfect yet, but already quite different from a normal salary negotiation pr
 
 Then we launched [our crowdfunding campaign](http://getsaent.com/)…
 
-![](/images/medium/abe46a335b78956195429b84.jpg)
+![Hands typing on a MacBook while the other hand presses the glowing Saent button on a marble desk](/images/medium/abe46a335b78956195429b84.jpg)
 
 The [Saent button and software](http://getsaent.com) in action, top-down view.
 
@@ -63,7 +63,7 @@ I’m sure we have a long way to go and how we’re currently running the compan
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

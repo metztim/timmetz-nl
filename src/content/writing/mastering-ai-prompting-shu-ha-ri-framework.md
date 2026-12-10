@@ -10,7 +10,7 @@ First published on [We Eat Robots](https://www.weeatrobots.com) on 21 April 2024
 
 Here's a question I often get: **"How important are prompt templates when working with an AI tool?"** People see the ones I use and assume the magic is in their intricacy — spoiler alert: it's not.
 
-![](/images/we-eat-robots/mastering-ai-prompting-shu-ha-ri-framework/e86708dd-79de-41ad-99a3-432625a41cf9_1792x1024.jpg)
+![Climber on a rope ladder scaling a giant pastel robot of gears built into a mountain](/images/we-eat-robots/mastering-ai-prompting-shu-ha-ri-framework/e86708dd-79de-41ad-99a3-432625a41cf9_1792x1024.jpg)
 
 ## Intelligence \> templates
 

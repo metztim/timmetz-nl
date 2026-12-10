@@ -13,7 +13,7 @@ You can practice for an upcoming sales call or a difficult conversation with a c
 
 And the roles it takes on are not generic people in a random context. The AI will act according to the characteristics and constraints you brief it on.
 
-[![](/images/we-eat-robots/chatgpt-voice-conversation-simulator/e060194c-4e62-439b-8733-be5de3b90dbf_2880x1800.jpg)](https://www.loom.com/share/9bcbf1ea073c44938267f7328bc4695e?sid=1e79898b-57ca-4aef-b31c-e6e0c248be7b)
+[![ChatGPT voice mode captioning Hi Tim, this is Jake Smith from SuperCleanPro, with Tim on webcam in the corner](/images/we-eat-robots/chatgpt-voice-conversation-simulator/e060194c-4e62-439b-8733-be5de3b90dbf_2880x1800.jpg)](https://www.loom.com/share/9bcbf1ea073c44938267f7328bc4695e?sid=1e79898b-57ca-4aef-b31c-e6e0c248be7b)
 
 *Click to watch [this video on Loom](https://www.loom.com/share/9bcbf1ea073c44938267f7328bc4695e?sid=1e79898b-57ca-4aef-b31c-e6e0c248be7b), in which I let ChatGPT take on the role of an annoying cold caller while I’m having dinner. 😠*
 
@@ -21,13 +21,13 @@ And the roles it takes on are not generic people in a random context. The AI wil
 
 OpenAI released GPT-4o on May 13, 2024. This model’s release was accompanied by the ChatGPT macOS app, which offers an option called *Voice Conversations*.
 
-![](/images/we-eat-robots/chatgpt-voice-conversation-simulator/8de69dfb-610d-4882-a00d-58ed4a0a5587_1672x1304.png)
+![ChatGPT macOS app window with the headphones icon highlighted next to the message field](/images/we-eat-robots/chatgpt-voice-conversation-simulator/8de69dfb-610d-4882-a00d-58ed4a0a5587_1672x1304.png)
 
 *ChatGPT’s macOS version offers Voice Conversations under the headphone icon. This feature is different from the voice recording option, which lets you send voice messages into the chat.*
 
 When you click the headphones icon, ChatGPT’s interface changes and you can start talking to it. Whenever you stop talking, it thinks for one to three seconds and then responds to you through voice, not text.
 
-![](/images/we-eat-robots/chatgpt-voice-conversation-simulator/adb79fa2-5b2d-4258-8890-1d52228c5f26_1672x1304.png)
+![ChatGPT voice conversation screen with a large gray circle and the prompt Start speaking](/images/we-eat-robots/chatgpt-voice-conversation-simulator/adb79fa2-5b2d-4258-8890-1d52228c5f26_1672x1304.png)
 
 While this lag in its responses takes a little getting used to, it’s not unbearable, and OpenAI [has started](https://www.technologyreview.com/2024/07/30/1095489/openai-has-released-a-new-chatgpt-bot-that-you-can-talk-to/) rolling out a version that responds in real-time (like a human), which really turns this into a natural conversation.
 
@@ -41,7 +41,7 @@ Because of this awareness, you can brief ChatGPT on the role you want it to take
 
 ### Example: Simulate a job performance review
 
-[![](/images/we-eat-robots/chatgpt-voice-conversation-simulator/01c7c540-09cf-486c-850e-ad12f177ec64_2880x1800.jpg)](https://www.loom.com/share/d9f29d98d3be4cbca3ca871fd876d040?sid=08f71b7a-8d28-4d32-8edc-8d8607ec8037)
+[![ChatGPT voice mode captioning playing a big role in that success, with Tim on webcam in the corner](/images/we-eat-robots/chatgpt-voice-conversation-simulator/01c7c540-09cf-486c-850e-ad12f177ec64_2880x1800.jpg)](https://www.loom.com/share/d9f29d98d3be4cbca3ca871fd876d040?sid=08f71b7a-8d28-4d32-8edc-8d8607ec8037)
 
 *A simulated job performance review with ChatGPT — [watch on Loom](https://www.loom.com/share/d9f29d98d3be4cbca3ca871fd876d040?sid=08f71b7a-8d28-4d32-8edc-8d8607ec8037).*
 
@@ -110,7 +110,7 @@ You can also get a transcript of your conversation afterward. Once you exit Voic
 
 This approach can simulate almost any conversation. Below is an overview of the types of talks you could use it for and the required information to include in your prompt.
 
-![](/images/we-eat-robots/chatgpt-voice-conversation-simulator/6110476e-888f-4b73-a9cb-d42a62433ef7_1422x2585.png)
+![Table of conversation types, from job performance review to chat with a friend, with the AI's role, styles, and context](/images/we-eat-robots/chatgpt-voice-conversation-simulator/6110476e-888f-4b73-a9cb-d42a62433ef7_1422x2585.png)
 
 Besides adding these details to the prompt template, you can give the AI additional context in the form of attachments. Some ideas:
 

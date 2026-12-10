@@ -15,7 +15,7 @@ Rating: 4/5
 
 **In one sentence:** *work and running a business can be an act of creativity and artistry; Randy Komisar explains how it’s done, while giving you an insight peek to the madness of Silicon Valley along the way.*
 
-![](/images/medium/61e01bf04003a52c0f6562e3.webp)
+![Cover of The Monk and the Riddle by Randy Komisar, with a motorcyclist on a road below temple silhouettes](/images/medium/61e01bf04003a52c0f6562e3.webp)
 
 Crazy startup ideas matched only by the insanity of their otherworldly valuations. Venture capitalists afraid to miss out on the next billion dollar hit, entrepreneurs in turn chasing them for a quick ride to riches. If this sounds familiar and you assume this book was written recently, you’d be mistaken.
 

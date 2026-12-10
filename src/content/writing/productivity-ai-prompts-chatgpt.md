@@ -165,7 +165,7 @@ _Specific requirements or constraints:_ **_{Mention any particular requirements 
 
 Another approach is to engage in a conversation with the AI, much like you would with a friend or coworker. Ask questions like, "What do you think of this idea?" "Do you see any problems with it?" or "What do you like about it?" This way, you can gain new perspectives and insights to refine your thinking.
 
-![](/images/saent/productivity-ai-prompts-chatgpt/642c1611aa39940d9d09adae_Untitled.webp)
+![ChatGPT conversation refining the text for a Lifeline meeting timer image into a one-line progress bar tagline](/images/saent/productivity-ai-prompts-chatgpt/642c1611aa39940d9d09adae_Untitled.webp)
 
 ## 10\. Craft interview and survey questions ❓
 

@@ -16,7 +16,7 @@ I made a big switch—from Marketing Director to writer at a fully remote agency
 
 This change would give me lots of time for Saent. As my friend and former Saent coworker Josh Catone summed it up: "You can write 1,500 words in your sleep!"
 
-![](/images/saent/flexibility-for-more-balance/gZGAh-y6eH7nimarlQwAXUMT6tZMqp17dBjKXrP7C4xaIu1L92ueulWsfFyLz2lc7DIeUNmm5VVRTquokjM6bs9kVeC1Y0Er8kZFfDt3B4ID4SDJLmpw.webp)
+![Animalz homepage with an elephant line drawing and the headline The world's best content marketing happens here](/images/saent/flexibility-for-more-balance/gZGAh-y6eH7nimarlQwAXUMT6tZMqp17dBjKXrP7C4xaIu1L92ueulWsfFyLz2lc7DIeUNmm5VVRTquokjM6bs9kVeC1Y0Er8kZFfDt3B4ID4SDJLmpw.webp)
 
 The reality was different in the new job. I might have been the best writer at KaiOS, a company of mostly non-native English speakers. At Animalz, I was suddenly working alongside people who had honed their writing and content marketing skills for years.
 

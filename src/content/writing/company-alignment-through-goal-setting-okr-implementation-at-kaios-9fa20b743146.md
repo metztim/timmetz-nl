@@ -13,7 +13,7 @@ tags: ["medium"]
 
 When a team is small, alignment happens naturally. You talk with each other, the information easily spreads, and everyone knows what to work on. But as a startup grows — and especially if it grows fast like KaiOS — a more structured approach to setting goals and communicating them across the company is necessary.
 
-![](/images/medium/f3506d0f238e9a40110463e1.jpg)
+![Hand holding up a camera lens that brings a distant lake and mountains into sharp focus](/images/medium/f3506d0f238e9a40110463e1.jpg)
 
 Image by [Free-Photos](https://pixabay.com/users/Free-Photos-242387/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=1209823) from [Pixabay](https://pixabay.com/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=1209823)
 
@@ -23,7 +23,7 @@ OKRs (Objectives and Key Results) provide such a system. They’ve been in use a
 
 Before we get into the how of OKRs, I just want to convince you of their simplicity. This is an OKR:
 
-![](/images/medium/db8518ac8577e4ed3a2e7263.webp)
+![OKR table: Grow monetizable user base, with KRs for 150M devices, 1,000 KaiStore apps, 50 KaiAds advertisers, and a prototype](/images/medium/db8518ac8577e4ed3a2e7263.webp)
 
 That’s it! The Objective is at the top (“Grow monetizable user base”) and the Key Results required to achieve the Objective are listed below it (e.g., “Reach 150 million devices shipped”). It’s that simple, no other tools required. \
 The magic comes from the process required to reach the definition of the OKRs, so the rest of this guide explains how to get started with OKRs:
@@ -36,7 +36,7 @@ The magic comes from the process required to reach the definition of the OKRs, s
 
 Shared goals align. When you know the objectives of your company, of other teams, and of your peers, it’s easier to figure out what your individual goals should be.
 
-![](/images/medium/946eabfd3cf21dc1ec2dc4ba.webp)
+![Bearded man sketching a wireframe layout with a marker on a whiteboard](/images/medium/946eabfd3cf21dc1ec2dc4ba.webp)
 
 Image by [rawpixel](https://pixabay.com/users/rawpixel-4283981/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=2449726) from [Pixabay](https://pixabay.com/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=2449726)
 
@@ -67,7 +67,7 @@ The ideal number of quarterly Objectives for any entity (company, team, or indiv
 
 OKRs are transparent. Anyone can see the CEO’s list, and he or she (plus everyone else) can see yours. This transparency allows both top-down and bottom-up goal setting: as soon as the company or team Objectives are clear, you can start thinking about your individual Objectives and how they fit in with the larger goals of the organization.
 
-![](/images/medium/2427b1fb95f34c0a736a7a2e.webp)
+![Hand-drawn org chart with one leader at the top, three managers, and nine team members below](/images/medium/2427b1fb95f34c0a736a7a2e.webp)
 
 Image by [Gerd Altmann](https://pixabay.com/users/geralt-9301/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=3558622) from [Pixabay](https://pixabay.com/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=3558622)
 
@@ -110,7 +110,7 @@ These are the components of solid Key Results:
 A good KR describes *what* needs to be achieved, not *how* it should be done. If your KRs include vague words like “consult,” “help,” “analyze,” or “participate,” they describe activities. \
 Instead, describe the final outcome: the effect on the end-user, the deliverable, the metrics to be reached, the date on which it should be delivered. When you do use verbs make sure they’re specific and action-oriented, like in the below examples.
 
-![](/images/medium/d9ce81bca3cf82db88480310.webp)
+![Three sample OKRs: Intel on the 8086 chip, Intuit on modernizing its technology, and Nuna on building a world-class team](/images/medium/d9ce81bca3cf82db88480310.webp)
 
 OKR examples from the book [Measure What Matters](https://amzn.to/2SvDIqH) by [John Doerr](https://medium.com/u/9ee9b0ebeddf)
 
@@ -144,7 +144,7 @@ These are the components of a quarterly OKR cycle:
 - Regular check-ins
 - End with reflection
 
-![](/images/medium/d17285dc90629def52dc311e.webp)
+![Close-up of a wall calendar with weekend days highlighted in yellow](/images/medium/d17285dc90629def52dc311e.webp)
 
 Image by [Andreas Lischka](https://pixabay.com/users/webandi-1460261/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=1990453) from [Pixabay](https://pixabay.com/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=1990453)
 

@@ -11,13 +11,13 @@ tags: ["medium", "saent"]
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
-![](/images/medium/6546a03068a687e1217c9f54.webp)
+![Hands typing on a laptop beside the Saent button, next to the Saent logo and the tagline Empowering Human Intelligence](/images/medium/6546a03068a687e1217c9f54.webp)
 
 Any time you want to raise money for your startup from outside investors, you need a pitch deck: a set of slides that explains what your startup does and why you want money. This sounds easier than it is.
 
 A Google search for “pitch deck” reveals close to 22.5 million results and interest in the term is on the increase (see below Google Trends image). There are thousands of articles on how to create a deck. There are consultants whose entire practice is based around creating the perfect pitch for entrepreneurs. And famous “accelerators” like Y Combinator and Techstars spend a lot of their limited time on perfecting your presentation to investors.
 
-![](/images/medium/26b052ab0a5b352bdedf243b.webp)
+![Google Trends chart of interest in pitch deck from 2004 to 2016, flat until 2011 and then climbing steeply](/images/medium/26b052ab0a5b352bdedf243b.webp)
 
 This abundance of information and help doesn’t make life any easier. Some say the deck should be no more than 10 slides, others say 25 is ok. There are folks who swear the “Team” slide should come first, others indicate your elevator pitch is more important. And while you can find plenty of examples of superstar pitch decks online (from companies like AirBnb and LinkedIn), none of them show what went on “behind the scenes:” how did those founders arrive at that specific way of presenting their idea? How many iterations did it take to get there? What did they discard along the way? Did their deck even play a crucial role in the deal or some totally different factor? Are they an outlier or can you glean some helpful universal truth from their experience?
 
@@ -26,7 +26,7 @@ While we have yet to raise millions, we have so far raised over $500,000. We’v
 **1. The oral pitch (pre-seed, February 2015)\**
 Our first investment of $100k was actually raised *without* an actual pitch deck. We used [this landing page](https://app.box.com/s/tt3kpps6cj0jyzbesjrh4egj0y2s3zu4) and [pitched in person](https://medium.com/en-route-to-saenthood/en-route-to-saenthood-9-the-money-42a2a9e8f2a3#.j5c8d44zz) without any slides to someone I knew well. I did later summarize the story in a deck, which [can be found here](https://drive.google.com/file/d/0B4AXsQK-A3k1VElzRF9lSkd6ajQ/view?usp=sharing).
 
-![](/images/medium/8d8830792bf6ea76ad874b4b.webp)
+![Slide reading The Problem: it’s harder than ever to get high quality work done, followed by five reasons why](/images/medium/8d8830792bf6ea76ad874b4b.webp)
 
 A few things stand out, looking back in hindsight:
 
@@ -39,7 +39,7 @@ From here we started focusing on [our crowdfunding campaign](http://indiegogo.co
 **2. Seed round (November 2015)\**
 [This deck](https://drive.google.com/a/saent.com/file/d/0BzIuOoV05-lxODRVWm0wdmdWOEU/view?usp=sharing) helped us close an additional ~$200k in November of 2015, though the [extensive business plan](https://medium.com/en-route-to-saenthood/about-those-rumors-of-the-business-plan-s-death-1bbafe31b929#.tedouxwwj) we put together played a key role as well.
 
-![](/images/medium/79cee2573e1e7daf65afa1bc.webp)
+![Milestones slide running from 1,500 units sold in December 2015 to a retail roll-out in June 2017](/images/medium/79cee2573e1e7daf65afa1bc.webp)
 
 Some key learnings:
 
@@ -51,7 +51,7 @@ Some key learnings:
 **3. Y Combinator interview (April 2016)\**
 Earlier this year, out of thousands of startups, we got selected together with 300 others to come down to California [for an interview with Y Combinator](https://medium.com/en-route-to-saenthood/we-landed-a-y-combinator-interview-this-is-what-happened-6e57333be172#.cyh9oku7l) (YC).
 
-![](/images/medium/4f42ffda6cfa3d21f73bbb2b.jpg)
+![Two men seated with laptops at a long white table in a large orange-walled hall with other founders waiting](/images/medium/4f42ffda6cfa3d21f73bbb2b.jpg)
 
 While YC doesn’t accept or review any pitch decks during their 10-minute (!) interview, this event still greatly influenced our pitch; we didn’t make it through the selection process, but the YC folks were kind enough to explain why in an email.
 
@@ -66,7 +66,7 @@ This is the most recent round we closed, in which we raised $250k from our exist
 
 This deck has gone through a mini-evolution over the past few months, partly because of [these very useful pitch review videos](http://www.techstars.com/content/blog/breaking-down-pitches-an-interactive-video-by-flixmaster/) from TechStars. We started with [a version](https://docs.google.com/a/saent.com/presentation/d/1v2n-ps2ajN2Vxlz8DH_QXVH5Vbwrg0MvMEWdvGjx_QU/edit?usp=sharing) that was heavy on our *create-tools-for-a-new-way-of-working* idea, then went with an [emphasis on b2b](https://app.box.com/s/hpc7mjexp6evqdh2j4m8rcuuzpqitnk3) and finally went back to “regroup” around the core concept of *focus* and our product. [Here is the final version](https://app.box.com/s/9s43lr81o9g6ii748ozj449zhlnts77j).
 
-![](/images/medium/9683cce4ff6bcca263633b1c.webp)
+![Slide titled Our first product: a laptop and the Saent button beside six features, from breaks and rest to focus sessions](/images/medium/9683cce4ff6bcca263633b1c.webp)
 
 Key learnings from this deck:
 
@@ -92,4 +92,4 @@ Good luck!
 
 [Visit saent.com](http://saent.com) to learn more about our magical button that helps you focus and live a more balanced life.
 
-![](/images/medium/0b47b1d521279ce6db0a6f8e.webp)
+![White Saent button resting on top of its white box printed with saent.com](/images/medium/0b47b1d521279ce6db0a6f8e.webp)

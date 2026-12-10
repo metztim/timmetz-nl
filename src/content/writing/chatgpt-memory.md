@@ -8,7 +8,7 @@ draft: false
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 2 May 2025.
 
-![](/images/we-eat-robots/chatgpt-memory/8e336f61-b9c8-4d4d-8205-9f2745f11f10_1536x1024.jpg)
+![Man seen from behind wearing a black backpack with glowing pink lines and a cable running up to his earbud](/images/we-eat-robots/chatgpt-memory/8e336f61-b9c8-4d4d-8205-9f2745f11f10_1536x1024.jpg)
 
 On April 10, 2025, OpenAI did something most people missed: **ChatGPT [gained the power](https://openai.com/index/memory-and-new-controls-for-chatgpt/?utm_source=chatgpt.com) to consider every conversation you’ve ever had with it, not just the tidbits you ask it to “remember.”** Sam Altman, OpenAI’s CEO, [called](https://twitter.com/sama/status/1910380643772665873?utm_source=chatgpt.com) this development “AI systems that get to know you over your life.”
 
@@ -18,7 +18,7 @@ I believe this is the secret killer feature that’s going to make ChatGPT truly
 
 Your entire chat archive is now a knowledge graph the model can draw from. There’s no need to manually ask it to remember something, or to save previous chats and attach them to new ones. It just knows.
 
-![](/images/we-eat-robots/chatgpt-memory/b3836151-f383-4dd0-afb8-fe7e773bd2a6_1334x964.jpg)
+![ChatGPT memory settings with the Reference chat history toggle switched on and highlighted](/images/we-eat-robots/chatgpt-memory/b3836151-f383-4dd0-afb8-fe7e773bd2a6_1334x964.jpg)
 
 *Turn on this capability in *Settings \> Personalization*.*
 

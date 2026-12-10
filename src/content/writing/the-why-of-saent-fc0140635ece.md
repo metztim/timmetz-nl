@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/364b9cec8757247c94a7f4c5.jpg)
+![Website mockup with the Saent button among app icons like Twitter and Facebook, beside a Why Saent text block](/images/medium/364b9cec8757247c94a7f4c5.jpg)
 
 This “Why Saent?” screenshot is not specifically designed for this article, but actually a secret preview of our upcoming new website (don’t tell anyone!).
 
@@ -46,7 +46,7 @@ When you dissect how things get done, one key factor you’ll find is *focus*. R
 
 Focus is to Saent, what steps are to health trackers: the key metric to track, analyze and encourage the right behavior. As long as you work in undisturbed blocks, we’re pretty sure you’re getting more (and better) work done.
 
-![](/images/medium/1db63e7e1c649ea46e05034e.jpg)
+![Top-down view of an open MacBook, a black mouse, a coffee cup, and the Saent button on a wooden desk](/images/medium/1db63e7e1c649ea46e05034e.jpg)
 
 Saent goes well with coffee and mice.
 
@@ -84,7 +84,7 @@ Learn more on [http://saent.com](http://saent.com/).
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/thanks-we-shipped-ab8f15d1a
 tags: ["medium", "saent"]
 ---
 
-![](/images/medium/bbe4ed0b1cf20cb57662935d.jpg)
+![Six white Saent buttons with glowing blue rings in a black plastic tray](/images/medium/bbe4ed0b1cf20cb57662935d.jpg)
 
 Finished Saent buttons are on their way to crowdfunding backers in 59 different countries.
 
@@ -17,7 +17,7 @@ There were days we thought we might not make it. On others we were nearly certai
 
 While many people deserve lots of credit, one man stands out. His name is Russell Haines. If it weren’t for him, you would not be reading this post, and our backers would almost certainly never receive anything.
 
-![](/images/medium/87ad33dad9c34c67df31e6ce.webp)
+![Russell Haines with arms crossed beside a stack of taped cardboard boxes in a factory hallway](/images/medium/87ad33dad9c34c67df31e6ce.webp)
 
 Russell stands next to the first 500 Saent units, boxed up and ready for delivery to our shipping partner.
 
@@ -31,7 +31,7 @@ But perhaps just as important, Russell has shown himself a master of negotiating
 
 Far away from China, on the East Coast of the USA, Josh would wake up to another series of WeChat voice messages, learning of [yet another delay](https://medium.com/saent-status-updates/april-14-2016-a-delay-and-a-call-for-windows-testers-e211c41a2c6f#.1d68k0cg8). To him fell the agonizing task of finding a way to explain this to our backers without unleashing a massive backlash and a shower of refunds. He did so time and again.
 
-![](/images/medium/db33b23e82ba242171632ebc.jpg)
+![Dark factory floor at night with workers lit up beside a row of injection molding machines](/images/medium/db33b23e82ba242171632ebc.jpg)
 
 Injection molding machines work through the night to bring Saent buttons to life.
 
@@ -45,9 +45,9 @@ While the $60,000+ we [raised through Indiegogo](https://www.indiegogo.com/proje
 
 In a way he was right: our initial calculations predicted Saent would cost $120,000 ; it turned out to be quite a bit more (though in part that’s because of [the software](http://download.saent.com), which has gone way beyond what we originally pitched during the crowdfunding campaign).
 
-![](/images/medium/585bb1b971fee5f881928df8.jpg)
+![Smiling factory worker in gloves behind trays full of white Saent buttons](/images/medium/585bb1b971fee5f881928df8.jpg)
 
-![](/images/medium/8a6b3c21ef0f055237a5d48e.jpg)
+![Worker slides a Saent button in a plastic bag into its white box, with orange pouches and cables on the table](/images/medium/8a6b3c21ef0f055237a5d48e.jpg)
 
 Left: final quality control before packaging. Right: each Saent button is packed by hand.
 
@@ -57,7 +57,7 @@ In other words, we were way short with the money we raised through Indiegogo. Be
 
 **Fleur**
 
-![](/images/medium/d685276c6c9bec3d7c2fb3cf.jpg)
+![Opened Saent button shell showing a black inner frame, gold touch sensor pattern, and a ribbon cable](/images/medium/d685276c6c9bec3d7c2fb3cf.jpg)
 
 A look inside the final Saent button design.
 
@@ -75,9 +75,9 @@ As our in-house librarian, Maggie has already proven her worth in gold; she has 
 
 *Maggie, you’re living proof that a librarian holds invaluable skills in today’s information overloaded world, and I can’t wait to see what other exciting projects we will work on together in the future.*
 
-![](/images/medium/84b9c7f63061ff06d9f29ccc.jpg)
+![Workers in gloves assembling Saent button parts along a green factory workbench](/images/medium/84b9c7f63061ff06d9f29ccc.jpg)
 
-![](/images/medium/867f7ff676347173ff71279f.jpg)
+![Workers seated along a conveyor belt folding and filling small white product boxes](/images/medium/867f7ff676347173ff71279f.jpg)
 
 The product assembly line on the right, and the packaging assembly line on the right.
 
@@ -92,7 +92,7 @@ The silent, almost secretive support from everyone at Russell’s Memory Design 
 
 *Lily, Libo, June, Roger, Xu and everyone else at Memory: it’s been great to have you all involved and the magic white button wouldn’t have come into existence without you!*
 
-![](/images/medium/cd7fe23398b8f3ad1323b14a.webp)
+![Three Mac desktop screenshots: no app bar, a bar reading 20 minutes into Not Checking Email, and a Nice session prompt](/images/medium/cd7fe23398b8f3ad1323b14a.webp)
 
 Motel took our rough UI concept and refined it into the beautiful interface that’s in the app today.
 
@@ -114,7 +114,7 @@ Whichever it is, know that having deserved a slice of your attention, whether bi
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
-![](/images/medium/22e5d0cd558a8523b5a6ff01.webp)
+![MacBook showing the Saent app prompt Nice session, next to a white round Saent button](/images/medium/22e5d0cd558a8523b5a6ff01.webp)
 
 We recently past the [one year mark](https://medium.com/en-route-to-saenthood/saent-turns-one-fb8228270fb#.lyunsmxbr), and our product is in production in the factory in Shenzhen — it’s a good moment to look back and ask, *“What have been the essential ingredients for making Saent?”*
 
@@ -21,7 +21,7 @@ Without amazing human beings working towards a shared vision of solving an impor
 **Tools\**
 Without proper equipment to do the job, it’s hard to create anything of value. In modern (tech) startups this often constitutes of software and hardware devices, but in our case it also includes “real” tools, like machines in the factory where we produce our hardware.
 
-![](/images/medium/bcdff45cd2a2b07a6889b150.jpg)
+![Plastic trays of black Saent button bases and clear plastic shells on a factory desk](/images/medium/bcdff45cd2a2b07a6889b150.jpg)
 
 An inside view of Saent.
 
@@ -47,7 +47,7 @@ Those are the factors I consider the most important ingredients that have gone i
 
 Fittingly, Saent has literally been *built with Saent*. Almost from the beginning, we’ve been working with crude prototypes. First of the software, then also the hardware. Using Saent has greatly contributed to me and the rest of the team being able to focus, as well as to take sufficient breaks to re-energize and, perhaps most importantly, *think*.
 
-![](/images/medium/0b23f865b221f7439150c9ad.webp)
+![Black and white mockup of the Saent app with a points dial at 230 of 600, a leaderboard, and a productivity feed](/images/medium/0b23f865b221f7439150c9ad.webp)
 
 First Saent wireframe mockup.
 
@@ -59,7 +59,7 @@ The product you will soon get to see and use is therefore literally built with h
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

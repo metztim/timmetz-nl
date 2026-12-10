@@ -13,7 +13,7 @@ Rating: 4/5
 
 **In one sentence:** *this book gives you a front-row seat peeking into the future of a wide range of fascinating industries and other upcoming innovations.*
 
-![](/images/medium/9e7eaf83387dd105733e2573.webp)
+![Red cover of The Industries of the Future by Alec Ross, marked New York Times Bestseller](/images/medium/9e7eaf83387dd105733e2573.webp)
 
 Where to begin? This book touches on a great many important subjects related to the future of the world and our role in it as human beings. Robotics, the financial industry, government, what to teach our children, the dominance of Silicon Valley, China; you name it, it’s in here.
 

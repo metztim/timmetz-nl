@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *On July 7, we launched our crowdfunding campaign to raise $100,000 for* [*Saent*](http://getsaent.com)*, the world’s first hardware/software product designed to block distractions and help people be more productive. Before we pressed publish on our Indiegogo page, we put our* [*entire campaign strategy on Medium*](/writing/were-planning-to-raise-100k-on-indiegogo-heres-our-entire-strategy-38ef0d197b74)*. We shared exactly what we thought we had to do to raise — and hopefully exceed — our $100,000 goal, both prior to and during the campaign. Now, a bit over a week in, we’re pausing to reflect on what went right, what went wrong, and what we’ve learned along the way.*
 
-![](/images/medium/3a6da91a3412d5e3ea3cf0bd.jpg)
+![MacBook Air showing an Indiegogo Ready to go live dialog for a $100,000 goal, a hand on the trackpad](/images/medium/3a6da91a3412d5e3ea3cf0bd.jpg)
 
 Me hitting the launch button for [our Indiegogo campaign](http://igg.me/at/saent) on 7th of July 2015.
 
@@ -25,7 +25,7 @@ At 9:30 pm someone leaves. Then a whole group excuses themselves to leave and an
 
 Watching your crowdfunding campaign progress is like a stretched-out and magnified cycle of this experience. A sudden surge, then nothing for a while. You wake up expecting a huge change, but the numbers are remarkably similar to when you went to bed. Next thing you know you’re on [Mashable](http://mashable.com/2015/07/08/saent-button/) and [Newsweek](http://europe.newsweek.com/anti-distraction-button-seeks-increase-productivity-online-329971) and things move ahead again with full speed.
 
-![](/images/medium/216344762ae0c585c8ee5600.jpg)
+![Screen photo of a Newsweek article headlined Anti-distraction button seeks to increase productivity online](/images/medium/216344762ae0c585c8ee5600.jpg)
 
 Speaking of rollercoasters: one moment you’re despairing and begging your mother to back you, then suddenly you find your product featured on [Newsweek](http://europe.newsweek.com/anti-distraction-button-seeks-increase-productivity-online-329971).
 
@@ -42,7 +42,7 @@ Not only did we see good conversion from [our blog](http://saentproductivity.com
 
 **2. A longer landing page might not be so bad**
 
-![](/images/medium/dd6b2a260058092f06480ff3.jpg)
+![Campaign page with press logos and quotes, Saent button feature sections, and a column of backer perks and prices](/images/medium/dd6b2a260058092f06480ff3.jpg)
 
 A small excerpt of our Indiegogo “landing page”.
 
@@ -59,7 +59,7 @@ This one is obvious, but it’s important and it took me by surprise, despite re
 
 Make sure you have as much work done before launch as possible. Once those guests start to arrive at your party, you have no idea what’s going to happen and you might not find the time to do even the most mundane actions. Schedule your regular social media posts in advance using Buffer, have all your email updates ready and certainly try to avoid having to go to Hong Kong to sort some accounting and financial stuff in your first campaign week (guess who that happened to…).
 
-![](/images/medium/21942f02e1369a5017bf66f3.jpg)
+![Tim Metz in a navy blazer at a desk, pen in hand over a certificate with a red seal, looking at the camera](/images/medium/21942f02e1369a5017bf66f3.jpg)
 
 Me signing our company share certificates in Hong Kong on the third day of our campaign (yes, I look very serious).
 
@@ -91,7 +91,7 @@ For us, this meant we couldn’t have our Hunter post the product on launch. The
 
 **7. Mainstream media may not convert as well as you expect**
 
-![](/images/medium/0f5e07ec3bf9062c7720704a.jpg)
+![Mashable article headlined Productivity startup aims to make the Internet less distracting, with 2.1k shares](/images/medium/0f5e07ec3bf9062c7720704a.jpg)
 
 Saent featured on [Mashable](http://mashable.com/2015/07/08/saent-button/).
 
@@ -127,7 +127,7 @@ After the initial 36 hours of madness, being locked inside that plane to Hong Ko
 
 **10. Stop checking that counter!**
 
-![](/images/medium/c63f940d6d4a9a5891bbf34a.webp)
+![Campaign counter reading $18,353 USD raised by 330 people in 9 days, 18% funded, 22 days left](/images/medium/c63f940d6d4a9a5891bbf34a.webp)
 
 I know, this is almost impossible advice, but the counter on your crowdfunding page can drive you crazy. It’s extremely tempting to constantly refresh. Sometimes it’s great (every refresh adds dollars), but it can also be demotivating when you hit a dry spell and see nothing happening for hours in a row.
 
@@ -141,7 +141,7 @@ Similarly, you might want to consider not registering the campaign on your perso
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

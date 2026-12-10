@@ -30,7 +30,7 @@ Don’t shave time from one meeting's end; take it from the other's beginning. �
 
 ### The best part? It works!
 
-I’ve used this meeting scheduling approach for [over a year now](https://community.saent.com/c/diy-challenges/start-meetings-at-05-and-35-to-give-yourself-a-break). My mind still defaults to focusing on the whole (60) or half (30) hour when I know I have an upcoming meeting, which gives me at least a five-minute break.
+I’ve used this meeting scheduling approach for over a year now. My mind still defaults to focusing on the whole (60) or half (30) hour when I know I have an upcoming meeting, which gives me at least a five-minute break.
 
 If I do end up in a meeting that goes overtime, I can make a sincere apology for having to leave, calmly wrap up, and still have time left for a breather before my next call.
 

@@ -28,7 +28,7 @@ A few weeks ago, I was using a meditation app. I set my session time for ten min
 
 Instead of warning people _before_ going idle, ask them afterward if they want to mark that period as part of their session or as inactive (break) time.
 
-![](/images/saent/lifeline-smooth-idle-detection/62df4b4f7af237f819d38d24_smooth-idle-detection.webp)
+![Prompt reading You seemed inactive for 3 minutes, with Continue session and End at 9:56 buttons](/images/saent/lifeline-smooth-idle-detection/62df4b4f7af237f819d38d24_smooth-idle-detection.webp)
 
 _Lifeline's new smooth idle prompt that appears when you become active again._
 
@@ -40,4 +40,4 @@ Instead, Lifeline asks you to continue your session or end it at the moment you 
 
 Lifeline 1.5 is now available for [download from the MacOS App Store](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8) and as an update to existing users.
 
-Please do leave any comments, questions, or concerns you might have about this new feature in the comments below or [in the Saent community](https://community.saent.com/c/feedback/)—we'd love to hear them!
+Please do leave any comments, questions, or concerns you might have about this new feature in the comments below or in the Saent community—we'd love to hear them!

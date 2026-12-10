@@ -54,7 +54,7 @@ This is not balance. Whether intentional or not, our workplaces, and even us, as
 
 Saent Lifeline helps you do just that. It visualizes how balanced your days are, and it keeps that score.
 
-![](/images/saent/lifeline-five-principles/60852d6bc96abe364aa200b7_Lifeline-weekly-overview-750x247.webp)
+![Lifeline week view with a timeline per day showing orange work sessions, blue breaks, and tomato markers](/images/saent/lifeline-five-principles/60852d6bc96abe364aa200b7_Lifeline-weekly-overview-750x247.webp)
 
 ###### _Quite a balanced week, though a few early mornings and several sessions in the middle of the night when I couldn't sleep._
 
@@ -76,7 +76,7 @@ The reality is that many figures of great accomplishment follow a routine of one
 
 Here’s an example of Benjamin Franklin’s daily routine:
 
-![](/images/saent/lifeline-five-principles/60852d6bebed051d3d7ac4d6_Franklin-routine.webp)
+![Benjamin Franklin's hour-by-hour daily scheme, from rising at 5 through two work blocks to evening review and sleep](/images/saent/lifeline-five-principles/60852d6bebed051d3d7ac4d6_Franklin-routine.webp)
 
 Routine sets us free to be creative. When you have a daily ritual, you don’t need your mind to plan, to worry about what to do next, it’s all part of the routine. This saves up valuable headspace you can use for great work.
 

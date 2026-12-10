@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/stay-human-the-future-of-sa
 tags: ["medium", "saent"]
 ---
 
-![](/images/medium/e9e81b51bccd5e2915ad4f9a.jpg)
+![Black and white photo of people at a banquet table looking down at their smartphones](/images/medium/e9e81b51bccd5e2915ad4f9a.jpg)
 
 Finally word from Saent. We’ve been quiet *and* some of you have experienced problems with our desktop application. So yes, something is up.
 
@@ -17,7 +17,7 @@ This year has been difficult for us. We’ve lacked adequate funds for most of 2
 
 The good news is that we’re still here and this is not goodbye. We strongly believe in what Saent stands for: ensuring technology helps us live happier, healthier, and more fulfilling lives, instead of turning us all into mindless zombies. Saent is here to make sure we **stay human**.
 
-![](/images/medium/9eaa295a9b91335bbae6404e.jpg)
+![Smiling man in a gray T-shirt walks past a seated conference audience all wearing VR headsets](/images/medium/9eaa295a9b91335bbae6404e.jpg)
 
 Keeping things human at the Facebook Developer Conference.
 
@@ -32,7 +32,7 @@ Here’s an exact overview of what you can and cannot expect from us going forwa
 1. **A working desktop app:** we’ve resolved the nasty issues that plagued [the software](http://download.saent.com) over the past weeks. We’ll also keep paying for server costs so the desktop app will continue to be operational.
 2. **Our second product:** a beautiful wooden box to deal with smartphone distractions and phubbing. We’re currently testing in Beijing and are producing the first batch of 100 units.
 
-![](/images/medium/94ddcd1ff402cb77a0fa1d47.webp)
+![Wooden box prototypes in several woods and sizes on a table, with an iPhone, keys, wallet, and the Saent button](/images/medium/94ddcd1ff402cb77a0fa1d47.webp)
 
 Smartphones better run for cover.
 
@@ -51,7 +51,7 @@ Smartphones better run for cover.
 
 More than ever before, Saent now survives on passion and love. We keep going because we believe to stay human is important. If you feel likewise and want to get involved, [please let us know](mailto:tim@saent.com). App development, graphic design, social media marketing, or simply helping to build a community: we’d love to talk and hear your ideas.
 
-![](/images/medium/22f743655cade1ec140a707e.webp)
+![White Saent button, a maple Saent box, and an iPhone running the Saent app on a light blue surface](/images/medium/22f743655cade1ec140a707e.webp)
 
 The Saent product suite. Our physical products are taking center stage.
 

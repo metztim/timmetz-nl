@@ -69,5 +69,5 @@ Here are a few other Saent articles and community posts on email strategies that
 
 -   [Ready for your break? Crafting a vacation email message](/writing/vacation-email-message)
 -   [To Inbox Zero or Not to Inbox Zero?](https://blog.doist.com/inbox-zero/) (Todoist blog guest post)
--   [Experiment: Eat, don't graze on email](https://community.saent.com/c/diy-challenges/experiment-eat-don-t-graze-on-email) (Saent community)
--   [Experiment: A manual messaging log](https://community.saent.com/c/diy-challenges/experiment-a-manual-messaging-log)
+-   Experiment: Eat, don't graze on email (Saent community)
+-   Experiment: A manual messaging log

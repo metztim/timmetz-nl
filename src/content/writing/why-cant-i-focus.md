@@ -38,7 +38,7 @@ But carving out focused time first thing in the day isn't enough. Deep work firs
 
 Keeping Slack, email, social media, phones, and other information flows closed for a few hours means you're left with your pristine morning mind. This approach is challenging for sure but highly effective when you pull it off.
 
-One of our community members, Angela, is currently running a deep work first experiment. [Follow along—or join her!—here.](https://community.saent.com/c/diy-challenges/experiment-starting-the-day-with-deep-work)
+One of our community members, Angela, is currently running a deep work first experiment. Follow along—or join her!—here.
 
 ## 4\. Put your phone out of reach or in another room
 
@@ -68,7 +68,7 @@ He included an example of what that looks like—see the image below. You'll not
 
 Several participants—myself included—admitted not being present in everyday activities, like when eating with family or riding a bike. It's easy for your mind to fall into a habit of always thinking about things to do, exciting ideas, or just random stuff.
 
-Participants like Lina, Willem-Jan, and Lourens [vowed to start practicing](https://community.saent.com/c/find-your-focus-challenge-1/day-10-train)—what I now call—_mundane mindfulness_: bringing your attention back to the present moment during everyday activities. Doing so trains your concentration capabilities, which benefits your professional focus, too.
+Participants like Lina, Willem-Jan, and Lourens vowed to start practicing—what I now call—_mundane mindfulness_: bringing your attention back to the present moment during everyday activities. Doing so trains your concentration capabilities, which benefits your professional focus, too.
 
 ## 7\. Use Saent's non-committal answer list to make saying no easier
 
@@ -104,7 +104,7 @@ On day three of Find Your Focus, I talk about going to a cabin in the woods as a
 
 Participant Bard now works from a bungalow in The Netherlands and used to do so from one in Australia (both pictured below). Willem-Jan also works from cabins in woods in both The Netherlands and Italy.
 
-This discovery triggered a topic in the Saent community about everyone's work environment. You can join our community, meet people who work from cabins and woods, and [share your workspace here](https://community.saent.com/c/content-sharing/what-does-your-workspace-look-like-pictures-please), too (even if it's not in a forest!).
+This discovery triggered a topic in the Saent community about everyone's work environment. You can join our community, meet people who work from cabins and woods, and share your workspace here, too (even if it's not in a forest!).
 
 ![An image of a cabin in the woods in The Netherlands.](/images/saent/why-cant-i-focus/61f3ed69c9bc0650369d0b1a_NL-cabin-resized.webp)
 

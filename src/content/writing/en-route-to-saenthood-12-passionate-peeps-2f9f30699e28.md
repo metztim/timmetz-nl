@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/68661a13fa0a20cb33ef46f0.jpg)
+![Mock TIME cover headlined The Saent Revolution, showing a woman with eyes closed inside a white halo](/images/medium/68661a13fa0a20cb33ef46f0.jpg)
 
 Once we’re on the cover of TIME Magazine, I think it will be even easier to find passionate people. (mockup by Russell Haines)
 
@@ -55,7 +55,7 @@ If you can offer people the adventure to work on something great that will help 
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

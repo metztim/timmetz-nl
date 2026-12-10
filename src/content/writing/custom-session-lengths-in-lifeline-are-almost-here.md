@@ -18,7 +18,7 @@ We're changing this with the upcoming release of custom session lengths.
 
 _Custom session length >_ will be available as a fold-out from the Lifeline menu, similar to the expandable menu for starting meetings.
 
-![](/images/saent/custom-session-lengths-in-lifeline-are-almost-here/60852d7a7650bcc1da08f062_imgs-2Fapp-2Ftimmetz-2FOifbEPHy0j.webp)
+![Lifeline menu bar menu with Start meeting expanded into 15, 30, 45, and 60 minutes and End meeting](/images/saent/custom-session-lengths-in-lifeline-are-almost-here/60852d7a7650bcc1da08f062_imgs-2Fapp-2Ftimmetz-2FOifbEPHy0j.webp)
 
 _The Custom session length menu item will work similar to the existing Start meeting._
 
@@ -44,7 +44,7 @@ When you choose _Until next meeting_, Lifeline will automatically start a sessi
 
 You can also quickly adjust your session length in the session label window that shows up at the start of your sessions.
 
-![](/images/saent/custom-session-lengths-in-lifeline-are-almost-here/60852d7adb95583e1efa310d_imgs-2Fapp-2Ftimmetz-2Fz4TX6S4s5e.webp)
+![Lifeline session label window for Lifeline issue tracking with Session length: 25 mins and plus and minus buttons](/images/saent/custom-session-lengths-in-lifeline-are-almost-here/60852d7adb95583e1efa310d_imgs-2Fapp-2Ftimmetz-2Fz4TX6S4s5e.webp)
 
 _Very rough mockup for adjusting your session length in the session label window._
 

@@ -36,7 +36,7 @@ Sprints help us accomplish this, as:
 
 **...clean up Lifeline's Preferences.** We've added a bunch of new stuff in a hurry over the past months, like the ability to customize sound effects, change the colors of activity types, and display a countdown timer in your menu bar. We've smacked all these options into Preferences without too much thought, resulting in panels that look like this:
 
-![](/images/saent/lifeline-sprint-0/60a13393c14e1953c69ceb06_imgs-2Fapp-2Ftimmetz-2FVTE4b_GOHo.webp)
+![Lifeline Preferences window crowded with session display options, activity colors, and a Hide your Lifeline setting](/images/saent/lifeline-sprint-0/60a13393c14e1953c69ceb06_imgs-2Fapp-2Ftimmetz-2FVTE4b_GOHo.webp)
 
 In this sprint, we'll be cleaning it up.
 

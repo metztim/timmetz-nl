@@ -44,7 +44,7 @@ I set a weekly tomato budget for my main projects and life areas:
 
 These budgets aren’t coincidental. **By tracking how many tomatoes an activity took in the past, I know how many to allocate in the future.**
 
-![](/images/saent/pomodoro-technique-planning-step-by-step-guide/6f2b2191e3d3480c190_timmetz_a_financial_budget_with_tomatoes_instead_of_numbers_1712b7d7-50fd-4754-a530-674ff7b36b05.webp)
+![Ripe tomatoes in front of a budget table with highlighted numbers](/images/saent/pomodoro-technique-planning-step-by-step-guide/6f2b2191e3d3480c190_timmetz_a_financial_budget_with_tomatoes_instead_of_numbers_1712b7d7-50fd-4754-a530-674ff7b36b05.webp)
 
 ### Tomatoes help with daily planning
 
@@ -84,7 +84,7 @@ Stay on track towards your 🍅 goals by course-correcting throughout the day.
 
 Once you have data for more than one week, calculate a weekly average. The longer you do this, the better your average will predict how many tomatoes you can complete the next week.
 
-[![](/images/saent/pomodoro-technique-planning-step-by-step-guide/63ef373f6c52678c0d867c4d_tomatoes-table-1-.webp)](https://docs.google.com/spreadsheets/d/1aPofq2NWVunnW0Vus0IYJEviBcmgRbWO3QJOZQINUP4/edit?usp=sharing)
+[![Weekly tomato table with daily counts per activity, a total of 44, and goals and tomatoes still to go](/images/saent/pomodoro-technique-planning-step-by-step-guide/63ef373f6c52678c0d867c4d_tomatoes-table-1-.webp)](https://docs.google.com/spreadsheets/d/1aPofq2NWVunnW0Vus0IYJEviBcmgRbWO3QJOZQINUP4/edit?usp=sharing)
 
 💡 _Use_ [_this free spreadsheet template_](https://docs.google.com/spreadsheets/d/1aPofq2NWVunnW0Vus0IYJEviBcmgRbWO3QJOZQINUP4/edit?usp=sharing) _to plan and track your tomatoes and calculate your averages._
 

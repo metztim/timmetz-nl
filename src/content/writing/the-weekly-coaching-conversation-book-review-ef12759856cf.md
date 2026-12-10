@@ -10,7 +10,7 @@ tags: ["medium"]
 *A Business Fable about Taking Your Team’s Performance and Your Career to the Next Level*\
 Author: Brian Souza
 
-![](/images/medium/5d9b4e8d287b3df6b2a74f8d.webp)
+![Bright blue book with yellow title lettering and a speech bubble icon, by Brian Souza](/images/medium/5d9b4e8d287b3df6b2a74f8d.webp)
 
 [The Weekly Coaching Conversation](http://amzn.to/2jKC1TT) cover
 

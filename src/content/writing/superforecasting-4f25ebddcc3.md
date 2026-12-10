@@ -15,7 +15,7 @@ Rating: 3/5
 
 **In one sentence:** *essential reading if you want to get better at forecasting and predicting, though* [*a summary*](https://www.blinkist.com/en/books/superforecasting-en.html) *might do the trick as well if you’re in a rush.*
 
-![](/images/medium/8591af39c1d5850f1ad430a0.jpg)
+![Cover of Superforecasting: The Art and Science of Prediction by Philip E. Tetlock and Dan Gardner](/images/medium/8591af39c1d5850f1ad430a0.jpg)
 
 This book could have conveyed the same message in perhaps half the amount of pages; the author often repeats a point or story, and certain sections only vaguely relate to the topic at hand, *forecasting* (for example one of the later chapters on leadership).
 

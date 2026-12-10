@@ -11,14 +11,14 @@ tags: ["medium", "saent"]
 
 ***NOTE****: This FAQ was published in February 2016 and is no longer completely up-to-date. For accurate information about using Saent, please visit the* [***Knowledge Base***](http://help.saent.com/) *or contact* [***support@saent.com***](mailto:support@saent.com)*.*
 
-![](/images/medium/88d64234ee7e788056396f9e.webp)
+![Saent app window on a Mac desktop showing the white Saent logo on a light blue background](/images/medium/88d64234ee7e788056396f9e.webp)
 
 This is a *Frequently Asked Questions* overview masquerading as a blog post; we’re [getting closer and closer](http://status.saent.com) to shipping Saent, and quite a few things have changed since we originally launched our crowdfunding campaign. We’ve also been doing extensive testing of the product with a select group of our backers, and here are a few of the questions we’ve regularly seen pop up.
 
 **What is a focus session?\**
 The core concept underlying Saent is a rhythm of work, break, work, break, and so on, where “work” is represented by focus sessions during which distractions are blocked. The purpose of a session is to have you deliberately work on something (e.g., spend 30 minutes on a logo design) without getting distracted or interrupted.
 
-![](/images/medium/6f8a8df5dda3fa169163a8ba.webp)
+![Saent session timer at 13:16 with buttons to enter Monk-mode or end the session](/images/medium/6f8a8df5dda3fa169163a8ba.webp)
 
 The reasoning for this is that it takes *at least* 10 to 15 minutes to get your mind into a truly focused state (often referred to as *flow*). Moreover, even the shortest interruption (glancing at your phone, going to the toilet) throws you out of this state and forces you to start from scratch to build up your concentration.
 
@@ -32,7 +32,7 @@ There are several mechanisms in place to make Saent smart about what is a distra
 
 *Categorization*
 
-![](/images/medium/9ebf7db7325c313f9c5175a3.webp)
+![Saent prompt to categorize Slack with arrow keys as Evil, Neutral, or Good](/images/medium/9ebf7db7325c313f9c5175a3.webp)
 
 The foundation for identifying distractions is *categorization*: when you visit a site or use an application on your computer that Saent is not familiar with, it will ask you to categorize this source as *Good*, *Neutral* or *Evil*:
 
@@ -51,7 +51,7 @@ Sometimes parts of a domain might be Evil, while others might be beneficial. As 
 **How about my privacy and the data you collect?\**
 All this talk about categorization and a Master List might sound a bit creepy; clearly it involves us storing your data. Our policy on this is quite simple: you always have control over your data, and we only use your data to benefit you and improve Saent. We will never sell your data to third parties.
 
-![](/images/medium/313c7e89e80ea9c129920ee2.webp)
+![Saent Privacy and Data settings with the Our promise statement and toggles for sharing data with Saent and researchers](/images/medium/313c7e89e80ea9c129920ee2.webp)
 
 In the upcoming public release of our software, this means you can opt out of everything and run Saent entirely locally. Doing so does mean you can’t benefit from certain personalized features, such as the Master List and *Challenges*, but it does ensure you are not forced into sharing data with us. Moreover, you can request at any time an export of your data and/or removal from our servers (with a 7-day grace period, which allows us time to process your request and gives you an opportunity to change your mind).
 
@@ -66,7 +66,7 @@ The bad news is that Saent doesn’t offer this functionality — *yet*. The
 
 **What’s the difference between normal and *Monk-mode*?**
 
-![](/images/medium/530ce835aa6649e904594773.webp)
+![Orange Saent session timer at 49:46 with buttons for Normal-mode and End Session](/images/medium/530ce835aa6649e904594773.webp)
 
 Normal mode and Monk-mode are two different ways Saent can behave during a focus session. As explained above, the main purpose of a session is to get you to work uninterrupted on one task at a time. Monk-mode is stricter, but creates circumstances in which there’s a much higher chance you’ll actually do real “deep work.” As a reward, you earn more points in Monk-mode than in Normal mode.
 
@@ -89,7 +89,7 @@ The short answer is “not yet.” :)
 
 The longer answer is that currently this is too complicated, as well as a bit creepy even if we *could* do it; first we’d have to be checking the actual content of your Word document, emails, sites you visit and so on. Then we’d have to analyze that and determine whether what you’re putting in there could be considered “productive,” (which would be difficult unless we knew exactly what kind of work you’re meant to be doing).
 
-![](/images/medium/934c0d96f575cb372b64efe0.png)
+![Pages document filled from top to bottom with the words lorem ipsum repeated](/images/medium/934c0d96f575cb372b64efe0.png)
 
 In theory, this means you could open a Word document, type *lorem ipsum* a million times and Saent would consider this productive and award you points. Until perhaps a few years further into the future, there’s always a way to cheat the system. But really, who are you are you actually hurting if you cheat? And who wants to type *lorem ipsum* a million times anyway?
 
@@ -108,7 +108,7 @@ Secondly, the Saent score is not only based on focused blocks of time. You also 
 **Can I use the Saent software without the hardware device?\**
 The Saent software certainly works without the hardware, but the device provides a much better overall experience. It helps you build better work habits faster by adding a tangible element to the process and providing visual feedback on your desk.
 
-![](/images/medium/f4c6409b62b0a4309d8b5f44.jpg)
+![Saent button with a faint blue light arc on a dark table, next to a laptop with a blue Saent sticker](/images/medium/f4c6409b62b0a4309d8b5f44.jpg)
 
 Until the second half of 2016, the Saent software will be in a perpetual beta and completely free to try out. During that period, the hardware can still be ordered at a discounted price of $49, which includes 12 months of premium software subscription. This premium subscription will begin in the second half of 2016 when we launch the Premium version. Anyone who hasn’t purchased the hardware at that point will be forced to choose between free or starting to pay for Premium.
 
@@ -129,7 +129,7 @@ We certainly see lots of possibilities for Saent on smartphones, tablets and eve
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

@@ -90,7 +90,7 @@ Legendary advertiser David Ogilvy was a master at pitching and copywriting. One 
 
 What is the burning problem you’re solving? That’s your opening and guiding theme throughout the presentation. [](https://roamresearch.com/#/app/timmetz/page/2p1O0rXVd)For example, some version of the slide below has been the opening for most KaiOS decks while I worked there:
 
-![](/images/saent/how-to-make-good-presentation-slides/1d6W-o3c0UhrVpuFkLml1Bfa80GEOCel7AyhyP726MOLWj8XwCE0GaZe_cWKnU_HfEGBIJj85oOz_Er0HEGPXUV3GFH_ifjWYncqvUaQ6hs9ISehwlmQ.webp)
+![KaiOS slide reading Over half of the world's population has no internet, 4.2 billion people left out](/images/saent/how-to-make-good-presentation-slides/1d6W-o3c0UhrVpuFkLml1Bfa80GEOCel7AyhyP726MOLWj8XwCE0GaZe_cWKnU_HfEGBIJj85oOz_Er0HEGPXUV3GFH_ifjWYncqvUaQ6hs9ISehwlmQ.webp)
 
 This statistic—half the world's population not connected to the internet—is the fire that gives reason to KaiOS's existence: a need for really affordable phones with internet capabilities. The number surprises most people, makes an impact, and establishes that they're working on an enormous _and_ meaningful issue. It also sets the stage for a compelling story that fuels the rest of the deck.
 
@@ -102,7 +102,7 @@ An outline lists the headline of each slide in the order you will present them. 
 
 Play around with wording and sequence until you find a flow that seems to work. If you have a lot to convey, you can add sections. Here's what such a structure looks like:
 
-![](/images/saent/how-to-make-good-presentation-slides/6281a01ef5a7b27040185e04_outline-structure.webp)
+![Bulleted outline: title slide, agenda, then optional sections holding slide headlines with key points and data points](/images/saent/how-to-make-good-presentation-slides/6281a01ef5a7b27040185e04_outline-structure.webp)
 
 Creative lead [Donald Chung](https://www.linkedin.com/in/donaldchung/) uses an approach he calls the Claim+Proof model. “If a slide is to make a claim like ‘new MacBook is 50% lighter’, then the slide needs to include or be followed by a proof, say ‘side-by-side comparison with the previous MacBook model.’
 
@@ -167,11 +167,11 @@ Keep your slides plain and simple if you're going at it yourself. Use your compa
 
 Whichever you choose, **stick to the template**. You're not a designer, and adding fancy transitions, all primary colors, and different fonts don't make you one. When your story is good, you can't go wrong with a minimalistic approach. Just look at some slides from major Apple presentations below. They won't win any design awards, but they're effective.
 
-![](/images/saent/how-to-make-good-presentation-slides/mS0mK4DPmGlwAVdUBop8VS89v8Vmk_2pxX-qNnlcnNmTZrNI_FtFyqPEFcMSzIFZBeXDrc7uTf4tX-SbelqN0NZcQBBnqkDs_NtycIioHkEdb0qvY_lg.webp)
+![Apple keynote presenter on stage beside a plain slide reading 5M, 58 songs every second](/images/saent/how-to-make-good-presentation-slides/mS0mK4DPmGlwAVdUBop8VS89v8Vmk_2pxX-qNnlcnNmTZrNI_FtFyqPEFcMSzIFZBeXDrc7uTf4tX-SbelqN0NZcQBBnqkDs_NtycIioHkEdb0qvY_lg.webp)
 
-![](/images/saent/how-to-make-good-presentation-slides/Ry5FnthpkIyvVTWQpfvcB6bmJgUdeyktM4BKQSOUcNsa3rOATYHBv3W2IpkQ7sR9YwKZls6s_h8oN6Ydch9rVA5az-G_ynMP97LgcLq-5sei7Yu8chCg.webp)
+![Apple keynote presenter on stage beside a slide reading 700 Million iPhones sold](/images/saent/how-to-make-good-presentation-slides/Ry5FnthpkIyvVTWQpfvcB6bmJgUdeyktM4BKQSOUcNsa3rOATYHBv3W2IpkQ7sR9YwKZls6s_h8oN6Ydch9rVA5az-G_ynMP97LgcLq-5sei7Yu8chCg.webp)
 
-![](/images/saent/how-to-make-good-presentation-slides/W8L-eALZiQJsdJygDuxEn5OMakPkcBI6-qvj2pvkj3PJYXASjz56zbDFEOtoxSDeZElrnLvpG6TWMpJp5oIhKh11HpwYDL1nFMJ4F-C7DyoS8_A6rfOQ.webp)
+![Apple keynote presenter on stage in front of a slide reading One more thing...](/images/saent/how-to-make-good-presentation-slides/W8L-eALZiQJsdJygDuxEn5OMakPkcBI6-qvj2pvkj3PJYXASjz56zbDFEOtoxSDeZElrnLvpG6TWMpJp5oIhKh11HpwYDL1nFMJ4F-C7DyoS8_A6rfOQ.webp)
 
 ## **5\. Mic check one-two, your final review**
 
@@ -189,7 +189,7 @@ Also, pay attention to capitalization, especially for non-native English speaker
 
 Donald says the same applies to **bolding**, _italicizing_, underlining, and rubrication (highlighting text in color). “The worst offenders do all these things together.” Not adding such touches is always the better choice when in doubt and without a designer.
 
-![](/images/saent/how-to-make-good-presentation-slides/wsKRFkadz0Cf9tQrtDwAzr9FlQX1t9ri9JH2ub9tOdq54PPRbiZBPRKq_gFCM8_Jg8-i8RBOOm32CEQGfwR181lRJRSRXE5362oOv57XQG-guu4J5m8w.webp)
+![Plain sentence marked correct above a version with random capitals, bold, and orange italics marked wrong](/images/saent/how-to-make-good-presentation-slides/wsKRFkadz0Cf9tQrtDwAzr9FlQX1t9ri9JH2ub9tOdq54PPRbiZBPRKq_gFCM8_Jg8-i8RBOOm32CEQGfwR181lRJRSRXE5362oOv57XQG-guu4J5m8w.webp)
 
 **Does the design hold it together?** When you use a skilled designer to create your deck, this shouldn't be a worry. But if you're doing things yourself, make sure texts and objects align consistently everywhere. Check you're using the right fonts, and that their size is not too small. Ask someone with an eye for design to give you feedback if possible.
 
@@ -208,4 +208,4 @@ As a parting tip, look at the presentation creation workflow below. We used this
 
 If all this sounds like a lot of trouble, you're right. But this approach boosts the quality of presentations and reduces the time needed to create them. You avoid endless revisions, last-minute rushing, or, worst of all, having to start over from scratch.
 
-![](/images/saent/how-to-make-good-presentation-slides/u9_ezcvfaUlnIJT3OjtSWssPxVJ3UeTmRLYweSCvjcHOilRsCiFiQOAqOls9E4kh4mZLm5MbR7cfKlBvjdx1EA3zvcYbFHSiVuaBQLZTxHTHyhXsToOA.webp)
+![Flowchart of a presentation workflow from briefing and outline review in Word to slides, design, and approval in PowerPoint](/images/saent/how-to-make-good-presentation-slides/u9_ezcvfaUlnIJT3OjtSWssPxVJ3UeTmRLYweSCvjcHOilRsCiFiQOAqOls9E4kh4mZLm5MbR7cfKlBvjdx1EA3zvcYbFHSiVuaBQLZTxHTHyhXsToOA.webp)

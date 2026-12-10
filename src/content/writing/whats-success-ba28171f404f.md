@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/ba28171f404f"
 tags: ["medium"]
 ---
 
-![](/images/medium/08fcd9ab7ae124e5652ec189.jpg)
+![Black and white photo of an airliner seen from below against the sun and clouds](/images/medium/08fcd9ab7ae124e5652ec189.jpg)
 
 *Post #3, 2014.10.09 | Prologue*
 

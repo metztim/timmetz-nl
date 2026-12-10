@@ -30,6 +30,6 @@ How can you put Jevons Paradox to your advantage?
 
 1.  Learn to spot in which areas of your work or life it's happening.
 2.  Consider whether the increased efficiency is a benefit or if you're entering an out-of-control feedback loop.
-3.  If you are, introduce friction, say by setting a time limit on an activity and [your work hours](https://community.saent.com/c/diy-challenges/weekly-workflow-experiment-stay-sub-30-working-hours), or a cap on the number of tasks you can have in progress simultaneously.
+3.  If you are, introduce friction, say by setting a time limit on an activity and your work hours, or a cap on the number of tasks you can have in progress simultaneously.
 
 Note: ‍_Links to the books mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, I receive a commission at no additional cost to you._

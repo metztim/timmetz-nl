@@ -12,7 +12,7 @@ Welcome to our first Lifeline product update. I'll keep these posts infrequent a
 
 You haven't seen new releases recently because we're changing how Lifeline’s panels look and work. 👇️
 
-![](/images/saent/lifeline-updates-march-2023/64042cd2fd5ec3f428e4069f_Untitled.webp)
+![Old and new designs side by side for seven Lifeline panels, from session input to the overheat warning](/images/saent/lifeline-updates-march-2023/64042cd2fd5ec3f428e4069f_Untitled.webp)
 
 For example, right now, two pop-ups appear when a session ends: one to let you know you've reached your target time and another to add a session label. With the new design, you'll only see one panel that handles both, which should reduce confusion and improve your experience.
 
@@ -26,6 +26,6 @@ In case you missed it, we permanently lowered Lifeline’s pricing a few weeks a
 ‍**Annual:** $2.92 p/m ($34.99 paid annually)  
 ‍**Monthly:** $4.95
 
-If you're a subscriber, we'll charge you the new price on your next billing cycle. [Please get in touch](https://community.saent.com/c/knowledge-base/about-saent) if you're on an annual plan and want a pro-rated refund based on the new price.
+If you're a subscriber, we'll charge you the new price on your next billing cycle. Please get in touch if you're on an annual plan and want a pro-rated refund based on the new price.
 
 That’s it for this update. 🙏

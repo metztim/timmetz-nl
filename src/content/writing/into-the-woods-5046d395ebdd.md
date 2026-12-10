@@ -15,7 +15,7 @@ Rating: 4/5
 
 **In one sentence:** *story creation dissected into clear and usable building blocks; why and how does it work.*
 
-![](/images/medium/8f96761e8f769c33c5ae8ec1.webp)
+![Black cover of Into the Woods by John Yorke, subtitled How Stories Work and Why We Tell Them](/images/medium/8f96761e8f769c33c5ae8ec1.webp)
 
 For those who swear creativity is a mysterious process: you will hate this book. With many examples from well-known Western movies and TV series, John Yorke tears apart the process of story creation, deconstructing it to its core components. It is like a master magician unveiling the inner workings of his tricks; if you want to stay enchanted by the magic, better not to go here.
 

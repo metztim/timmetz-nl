@@ -38,11 +38,11 @@ I agree with the breakdown of characteristics: **Perplexity’s output feels mor
 
 OpenAI’sAltman has [said on X](https://x.com/sama/status/1889755723078443244) that GPT-4.5 will ship next. After that, they’ll ship GPT-5, which will include all their different models rolled into one package — putting an end to this madness:
 
-![](/images/we-eat-robots/deep-research-wars-openai-perplexity/a108e16b-7f4e-44b7-9cc4-233251de73ee_694x1140.png)
+![ChatGPT model menu listing GPT-4o, GPT-4o with scheduled tasks, o1, o3-mini, o3-mini-high, and o1 pro mode](/images/we-eat-robots/deep-research-wars-openai-perplexity/a108e16b-7f4e-44b7-9cc4-233251de73ee_694x1140.png)
 
 This GPT-5 bundle includes the full o3 model, which I still find hard to grasp and somewhat scary based on this chart of its performance:
 
-![](/images/we-eat-robots/deep-research-wars-openai-perplexity/de4c7153-5f6a-47fd-b4e4-951c9d7dc124_1080x607.jpg)
+![Chart of ARC-AGI scores against cost per task, with o3 high at 88% and the o1 models at 32% or lower](/images/we-eat-robots/deep-research-wars-openai-perplexity/de4c7153-5f6a-47fd-b4e4-951c9d7dc124_1080x607.jpg)
 
 *Source: [ARC Prize](https://arcprize.org/blog/oai-o3-pub-breakthrough)*
 

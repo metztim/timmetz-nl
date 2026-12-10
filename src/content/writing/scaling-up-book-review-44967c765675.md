@@ -15,7 +15,7 @@ Rating: 4/5
 
 **In one sentence:** *if you’re looking to bring some structure to your company that’s easy to implement and doesn’t turn your organization into a bureaucracy, this is the book for you.*
 
-![](/images/medium/96121d1dfac2325627b96b2e.webp)
+![Cover of Scaling Up by Verne Harnish, a purple book subtitled Mastering the Rockefeller Habits 2.0](/images/medium/96121d1dfac2325627b96b2e.webp)
 
 [*Scaling Up*](http://amzn.to/29wAEHL) is the sequel to *The Rockefeller Habits*. Those habits form a practical framework for growing businesses, originally published in 2002 by [Verne Harnish](https://en.wikipedia.org/wiki/Verne_Harnish). This new title, Scaling Up, revamps the entire methodology.
 

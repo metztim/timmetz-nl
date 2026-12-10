@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/458edc376dfe84f4c8f9199e.jpg)
+![Tim, seen from behind, resting his chin in his hand at a laptop by a high-rise window overlooking rooftops](/images/medium/458edc376dfe84f4c8f9199e.jpg)
 
 Me worrying over my Next Big Worry List.
 
@@ -51,7 +51,7 @@ By having a *Next Big Worry List* and trying to get ahead on the list, you make 
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

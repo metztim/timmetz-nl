@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
-![](/images/medium/04df4392d49d475dde521534.jpg)
+![Round black circuit board with a ring of glowing blue LEDs, connected to a USB cable](/images/medium/04df4392d49d475dde521534.jpg)
 
 The inside of a Saent.
 
@@ -26,7 +26,7 @@ On the surface, it certainly looks like the diagnosis is dire: we’ve come down
 **Good advice\**
 Though well-intentioned, advice like that article from the *Launch Clinic* can be a big mindf*ck when you’re trying to build a new company. Every author, consultant and other “influencer” will present a method, best practices or even laws on what to do and what not to do. *“Just follow these golden rules, and all will be well,”* is the adage.
 
-![](/images/medium/8d302e8057e6202d7520a9c5.jpg)
+![White Saent button casings, a bag of parts, and a bare circuit board on a test bench next to lab equipment](/images/medium/8d302e8057e6202d7520a9c5.jpg)
 
 Yet every truly successful entrepreneur, artist or other “accomplished” human being will also tell you that greatness can’t be achieved by doing things exactly the same way as everyone else. In other words, you’ll have to follow most of the rules, but break the right ones at the right times to be unique and truly successful.
 
@@ -38,7 +38,7 @@ This is especially true in today’s busy world, with millions of apps, ads, mes
 
 So is Saent falling for the *Perfection Trap*? Ultimately, no, because we’re now certainly shipping. We’re in the process of expanding our beta pool from a few dozen early backers to hundreds and then thousands of users. We’re also getting ready to ship [the Saent button](http://saent.com) to all of our backers in April. We didn’t fall for the *Perfection Trap*, but we easily could have.
 
-![](/images/medium/6501dd0baedc70c76596e233.gif)
+![Animated Saent screen where a Benjamin Franklin persona introduces his daily routine, expanding into more text and links](/images/medium/6501dd0baedc70c76596e233.gif)
 
 Our new conversational software interface.
 
@@ -52,7 +52,7 @@ The proof of the pudding is in the eating though; we’ll only know if this trul
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
-![](/images/medium/92f5ecdc09f892c022543628.jpg)
+![Long row of identical gray industrial machines in a dim factory hall](/images/medium/92f5ecdc09f892c022543628.jpg)
 
 Machines like these were used in the tooling process for the Saent button to make custom components.
 
@@ -23,7 +23,7 @@ This reminded me of how I originally envisioned the hardware manufacturing proce
 
 Intuitively this seems to make sense, but if you think more deeply about it, it’s actually rather odd. Why should the production of a relatively simple device (compared to say, a smartphone or laptop) at a relatively tiny volume (for normal manufacturing standards) move at such a low speed? Surely companies like Apple produce that many iPhones per hour ([it’s actually way more](http://9to5mac.com/2014/09/17/iphone-6-production-by-the-numbers-100-production-lines-200k-workers-540k-phones-a-day/)!), in factories in China similar to the ones where we are making our device. Something doesn’t add up here…
 
-![](/images/medium/8ab3f964062936ee6de74a14.jpg)
+![Green factory buildings around an empty concrete yard, with banana trees and hazy mountains behind](/images/medium/8ab3f964062936ee6de74a14.jpg)
 
 Outside view of the factory of one of our production partners in Shenzhen, China.
 
@@ -39,7 +39,7 @@ Besides the process not being as linear as I expected, the other surprise involv
 
 The devices are assembled by hand, they’re painted by hand, they’re packaged by hand. The process is much less automated than you might expect. For this reason, a lot of the production timeline actually involves “practicing” assembly with the different parts that have been made. You make sure things are done correctly, if necessary try again (and again, and again), until finally everything fits and works.
 
-![](/images/medium/cc00154a623b7d8059926360.jpg)
+![Panorama of workers at long green tables folding and filling small white boxes](/images/medium/cc00154a623b7d8059926360.jpg)
 
 Assembling each individual Saent package is done by hand.
 
@@ -53,7 +53,7 @@ None of this is meant as an excuse of [the delays we’ve faced so far](https://
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

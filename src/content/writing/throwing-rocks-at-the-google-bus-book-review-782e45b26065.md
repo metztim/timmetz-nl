@@ -15,7 +15,7 @@ Rating: 4/5
 
 **In one sentence:** *find out what’s wrong with capitalism and modern society, and what to do about it.*
 
-![](/images/medium/07339901b5604da202913b20.webp)
+![Black cover by Douglas Rushkoff with white title lettering and a shattered glass hole showing blue sky](/images/medium/07339901b5604da202913b20.webp)
 
 [Throwing Rocks at The Google Bus](http://amzn.to/2dEjXMy) book cover
 

@@ -28,7 +28,7 @@ One of the book's most valuable tips is to evaluate an option as follows:
 
 Making a list of all the commitments in your life and choosing only the ones that get a 90% "hell yeah!" response requires enormous discipline. The number of items that don't make that threshold shocks most people who do the exercise. In the way of the Essentialist, all those commitments have to go. 😲
 
-![https://gregmckeown.com/wp-content/uploads/2012/09/greg\_mckeown-300x199.jpg](/images/saent/essentialism-greg-mckeown/6111d1947a5c21ff5dd1e3d5_greg_mckeown-300x199.webp)
+![Greg McKeown smiling in glasses and a dark blazer in front of a wooden fence](/images/saent/essentialism-greg-mckeown/6111d1947a5c21ff5dd1e3d5_greg_mckeown-300x199.webp)
 
 Essentialism author Greg McKeown.
 

@@ -9,7 +9,7 @@ tags: ["medium"]
 
 I used to write regularly about topics I like and have expertise in. In my role as Marketing Director at [KaiOS](https://kaiostech.com/blog). As Cofounder at [Saent](https://saent.com/blog). And even further back, when I was traveling through Kenya to [create an online documentary](https://www.youtube.com/playlist?list=PLN9TVuSMdCoywkaTSg4wATmZ-zQN5Vp4B), which I complemented with blog posts.
 
-![](/images/medium/0aa4cb7fb7c988edeb10731a.webp)
+![Open notebook with a pen in front of a laptop, a mug, and a vase of flowers on a cafe table](/images/medium/0aa4cb7fb7c988edeb10731a.webp)
 
 Now I’m still writing daily — more than ever before, in fact — but it’s mostly for customers at [Animalz](https://animalz.co) and sporadically for Saent. So I’m not creating my own content consistently, and it bothers me.
 
@@ -47,7 +47,7 @@ I then tried “front-loading” my weeks, doing all other obligations first so 
 
 I believe in the benefits of writing as I’ve previously experienced them myself. Nathan’s post — [Good things come to those who write](https://nathanbarry.com/good-things/) — and his 1,000 words a day habit reminded me I should try again.
 
-I also [believe in experiments](https://community.saent.com/c/diy-challenges/how-to-run-a-workflow-experiment), so this writing exercise will be one.
+I also believe in experiments, so this writing exercise will be one.
 
 My objective is to find an approach to daily writing that works for me. I’ll continue the habit if it leads to measurable value and insights for myself, Animalz, and Saent.
 
@@ -64,4 +64,4 @@ My starting principles are listed below, but I’ll monitor and tweak them based
 - Publish posts that don’t fit the [Saent blog](https://saent.com/blog) here on [Medium](https://medium.com/@timmetz) for now. If the writing habit sticks, I want to set up a personal blog, but I’ll avoid that rabbit hole for now.
 - Note down any benefits derived from the writing and published articles (e.g., insights, contacts, sales).
 
-Follow the progress and details of [my writing experiment here](https://community.saent.com/c/diy-challenges/build-a-daily-writing-habit-an-experiment), or keep an eye on this Medium space and [the Saent Blog](https://saent.com./blog) to see the resulting articles.
+Follow the progress and details of my writing experiment here, or keep an eye on this Medium space and [the Saent Blog](https://saent.com./blog) to see the resulting articles.

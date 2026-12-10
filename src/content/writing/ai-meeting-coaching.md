@@ -32,7 +32,7 @@ Thanks for reading We Eat Robots! Subscribe for free to receive new posts and su
 
 **Imagine having a personal coach who can provide expert-level feedback on your performance in any meeting or call. With AI tools like Claude or ChatGPT[^1], that's now possible.** Here's how to start using AI as your pro coach today.
 
-![](/images/we-eat-robots/ai-meeting-coaching/d0f332e5-052e-49c6-82e2-b509712f2d0b_1792x1024.jpg)
+![Illustrated meeting room with four chairs around a table and a glowing robot face wearing a headset on the wall](/images/we-eat-robots/ai-meeting-coaching/d0f332e5-052e-49c6-82e2-b509712f2d0b_1792x1024.jpg)
 
 ### 1. Record and transcribe your meetings
 
@@ -112,7 +112,7 @@ Tim
 
     Most importantly, you’ll actually notice the difference.
 
-    ![](/images/we-eat-robots/ai-meeting-coaching/d6b45d0c-8c6b-4cc1-b6dc-27c3b7c4838f_2481x1410.png)
+    ![Two screenshots side by side, each listing strengths and areas for improvement from the same meeting transcript](/images/we-eat-robots/ai-meeting-coaching/d6b45d0c-8c6b-4cc1-b6dc-27c3b7c4838f_2481x1410.png)
 
     *Here's the output from the same prompt given to Claude on the left vs. ChatGPT. Claude gives specific, nuanced feedback. ChatGPT on the right doesn’t even understand I’m Tim, even though that’s clearly marked in the call transcript, and it knows my name.*
 

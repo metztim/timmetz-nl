@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *Today we took the difficult decision of both extending the length of our crowdfunding campaign, as well as lowering its funding goal. Here’s why.*
 
-![](/images/medium/d1f76d08fbc67e3a62f19a22.webp)
+![Product Hunt listing for Saent, A device to help you focus and be less distracted, with 313 upvotes](/images/medium/d1f76d08fbc67e3a62f19a22.webp)
 
 You don’t set out to raise $100k within thirty days if you don’t expect to accomplish that goal. In fact, this is [how confident each Saent was](/writing/were-planning-to-raise-100k-on-indiegogo-heres-our-entire-strategy-38ef0d197b74) prior to launch:
 
@@ -32,7 +32,7 @@ Since we’re operating on flexible funding, meaning we’ll get the money no ma
 
 We didn’t pick the $100k goal because we like the sound of that number; it’s based on a calculation of costs, the most important one being the minimum order we have to place with our manufacturer in Shenzhen (China).
 
-![](/images/medium/b222541d2d91982c9c58e9dc.jpg)
+![Street between two long rows of green-tiled factory buildings with air coolers on the walls](/images/medium/b222541d2d91982c9c58e9dc.jpg)
 
 The factory in Shenzhen where the first Saents will be produced (photo: Russell Haines).
 
@@ -44,7 +44,7 @@ This has strengthened our confidence that we can move ahead with production and 
 
 Part of [our strategy](/writing/were-planning-to-raise-100k-on-indiegogo-heres-our-entire-strategy-38ef0d197b74) was to promote our campaign through [Product Hunt](http://producthunt.com). With one of the most influential “hunters” on board to submit our product upon launch, this looked like a sure win.
 
-![](/images/medium/aa105af27683018e81cc07c6.webp)
+![Email from Product Hunt saying it rarely features crowdfunding campaigns but could post an exclusive deal](/images/medium/aa105af27683018e81cc07c6.webp)
 
 Unfortunately we found out 24 hours before launch that Product Hunt has become much stricter in featuring crowdfunding campaigns. There’s been too much [vaporware](https://en.wikipedia.org/wiki/Vaporware), so understandably they’re clamping down on hunts for crowdfunding campaigns that haven’t already blown past their funding goals.
 
@@ -52,7 +52,7 @@ We reached out directly to Product Hunt to see if there was any possibility that
 
 By the time all of that was developed, tested and working correctly, several weeks had passed. We finally [launched on Product Hunt](https://www.producthunt.com/tech/saent-3) on Monday the 27th of July. Then this happened:
 
-![](/images/medium/0b1a3c94df3f94c4f1761aae.webp)
+![Daily amount raised chart with arrows marking Product Hunt and Fast Company where the cumulative line climbs to $28,216](/images/medium/0b1a3c94df3f94c4f1761aae.webp)
 
 The spike at the beginning reflects our original emailing of pre-registrations. The campaign than clearly falls flat until Product Hunt launches our special offer.
 
@@ -60,7 +60,7 @@ Not only did the Product Hunt community like our offer, we saw renewed interest 
 
 Until this happened, I didn’t realize just how bad missing out on *the Product Hunt effect* at launch actually was. Had this momentum been added right at the start as originally planned, it’s not unlikely we would have ridden a steady wave towards our $100k goal.
 
-![](/images/medium/1337aa021f4e24535839ae56.webp)
+![Two weekly bar charts of campaign visits and amount raised, July 12 to August 9, 2015](/images/medium/1337aa021f4e24535839ae56.webp)
 
 The table at the top shows visits to our campaign page per week. The bottom one shows campaign donations. As you can see, donations in the last week are much higher, even though visitor numbers are comparable to earlier weeks. This shows a much higher conversion, even though the campaign is running towards its end and clearly falling short of its original funding goal. Also note the last week is only halfway (now Wednesday evening USA time).
 
@@ -78,7 +78,7 @@ We’ve therefore decided to extend our campaign with 30 days and lower the fund
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

@@ -14,7 +14,7 @@ Lifeline 1.6.2 is now available in the macOS App Store, bringing you the followi
 
 ⊗ **Easier snoozing for auto-launch.** Press the little X for a more intuitive and convenient snooze.
 
-![](/images/saent/lifeline-1-6-2-release/66a998b55ced08d28a67e0b7_64577e744f654bdbff9239d6_auto-launch-20x.webp)
+![Lifeline launch panel where the little X opens snooze options, ending in Auto-launch snoozed for 5 minutes](/images/saent/lifeline-1-6-2-release/66a998b55ced08d28a67e0b7_64577e744f654bdbff9239d6_auto-launch-20x.webp)
 
 We've also resolved a few minor issues, such as:
 

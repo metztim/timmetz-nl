@@ -18,11 +18,11 @@ I started throwing out my idea at social gatherings anyway and met [Russell Hain
 
 We teamed up, and Russell's first contribution was suggesting a name change: why not "Saent" (pronounced "saint") instead of that awkward acronym, S.A.N.T.T.? ✅ We [changed the name](https://medium.com/en-route-to-saenthood/en-route-to-saenthood-4-the-damn-name-fb4ec3871fb0) and set off.
 
-![](/images/saent/focus-button/97V23FkSi3XhgoSlhoSDSasKcUfzAF4LBrhOSEFC2OEvGuWgafrTjnPCy5UtfI2zjS1eJIh5BKT0Mkx0HPxehjZ8lPf_PZwTqyQ2yskhdX-wjy1GRXxQ.webp)
+![Wide sheet of early Saent logo and wordmark sketches in many fonts, circles, and colors](/images/saent/focus-button/97V23FkSi3XhgoSlhoSDSasKcUfzAF4LBrhOSEFC2OEvGuWgafrTjnPCy5UtfI2zjS1eJIh5BKT0Mkx0HPxehjZ8lPf_PZwTqyQ2yskhdX-wjy1GRXxQ.webp)
 
 My agreement with Russell said that if we raised investment in the first one or two years, he would get shares in Saent. We ended up doing so in the first one or two months, and we've been business partners ever since.
 
-![](/images/saent/focus-button/yn3_h2044NQDuelNB8SZSdkvD7IdwSAehxjJamRzgyM6Q3f_9nDNfdaUaGvnClaLPs5cKq9EaynPhv5xoBmbEP1NO9F138dAQR9EoX_u5wN3BWZAq_ag.webp)
+![Closed Indiegogo campaign for Saent - Mindful productivity, showing $65,105 raised from 1,053 backers](/images/saent/focus-button/yn3_h2044NQDuelNB8SZSdkvD7IdwSAehxjJamRzgyM6Q3f_9nDNfdaUaGvnClaLPs5cKq9EaynPhv5xoBmbEP1NO9F138dAQR9EoX_u5wN3BWZAq_ag.webp)
 
 We [attracted angel funding](https://medium.com/en-route-to-saenthood/en-route-to-saenthood-9-the-money-42a2a9e8f2a3) (USD100K) with some early button mock-ups and then raised another USD65k from ~1,500 backers with [a crowdfunding campaign](https://medium.com/en-route-to-saenthood/34-mistakes-we-made-during-our-crowdfunding-campaign-8fdf877015d1).
 

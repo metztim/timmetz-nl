@@ -14,9 +14,9 @@ The next significant productivity milestone happened in 2011. I lived in Sofia i
 
 Launching our own TV channel on a shoestring was tremendously difficult. We played at the intersection of music, media (TV), and tech/internet. The demands on my time and attention were practically infinite, a situation further complicated by an equally endless stream of invitations to all-night dance parties.
 
-![](/images/saent/intentional-disconnecting/UDiefXACllWAatEM0DQoKVLMdwap8DQHevR-5lU9WGryzBGoXPrsS7VHRfTXGXCKCK03uJc47GtOk5oSvmX3SxPXVg_xAkWM74SI_5Aj1w3Oe38U-lQ.webp)
+![Smiling man raising two drinks at a neon-lit party under falling confetti](/images/saent/intentional-disconnecting/UDiefXACllWAatEM0DQoKVLMdwap8DQHevR-5lU9WGryzBGoXPrsS7VHRfTXGXCKCK03uJc47GtOk5oSvmX3SxPXVg_xAkWM74SI_5Aj1w3Oe38U-lQ.webp)
 
-![](/images/saent/intentional-disconnecting/bnXk7PTQOs9Eip7tUzExdFJGT8bK5K_Dw9lGCOWJADKcYIlsidy5aVDaLjxjzmwhCB9-NPRkHirHeMifSfnlYZKHOEfaOxjLYU_0eUSJ7dDpy0yj1yw.webp)
+![Man in a DanceTrippin T-shirt asleep in an airplane seat while passengers stand in the aisle](/images/saent/intentional-disconnecting/bnXk7PTQOs9Eip7tUzExdFJGT8bK5K_Dw9lGCOWJADKcYIlsidy5aVDaLjxjzmwhCB9-NPRkHirHeMifSfnlYZKHOEfaOxjLYU_0eUSJ7dDpy0yj1yw.webp)
 
 _Iliya, one of our team members, captures that time's (weekend) life well in these two pictures: work—and some fun—at parties, then sleep on planes._
 
@@ -34,7 +34,7 @@ More than anything, I embraced Power's suggestion that we can and must solve too
 
 These thoughts inspired Doctor Disconnect, my attempt to help people disconnect more. The project was as short-lived as it was considered crazy at the time. Still, from then on, I knew that if I'd ever launch another startup, it would have something to do with productivity, disconnecting, and peace of mind.
 
-![](/images/saent/intentional-disconnecting/qlkez-kv6g-jFlU7AX5HcaRgsoSiJ6C7QEBlTAm9hH1O_rkwHcEf-C4bqB_urGo1qxlFu9OnqGDSeW41Qzwm_ZyoJ5vNnpkwSsSgwjHCEtyFEEsGzhKw.webp)
+![Doctor Disconnect logo with a stethoscope curving up to a blue letter D](/images/saent/intentional-disconnecting/qlkez-kv6g-jFlU7AX5HcaRgsoSiJ6C7QEBlTAm9hH1O_rkwHcEf-C4bqB_urGo1qxlFu9OnqGDSeW41Qzwm_ZyoJ5vNnpkwSsSgwjHCEtyFEEsGzhKw.webp)
 
 _The Doctor Disconnect project didn't get much further than this logo and a website. Still, it was my first attempt to support others in improving their productivity._
 

@@ -13,7 +13,7 @@ tags: ["medium", "saent"]
 
 When I first began thinking about Saent, I wondered whether it was safe to store my ideas on the servers of other “productivity” companies, like Evernote and Google. I [posted a question about this on Quora](https://www.quora.com/Is-it-safe-to-store-a-business-idea-in-the-cloud-of-Amazon-Evernote-or-Google-if-that-idea-might-be-of-interest-to-them-i-e-they-might-want-to-copy-it). The answers all followed a similar theme. “If they want to “copy” it, they probably already are considering it,” wrote one user. Another said: “Nobody cares about *your idea*,” because, “ideas are cheap.”
 
-![](/images/medium/b9cff5c8f3d711a1822a3aea.webp)
+![Saent banner at a busy event reading A magic button that blocks distractions and helps you focus](/images/medium/b9cff5c8f3d711a1822a3aea.webp)
 
 This idea turned into reality…
 
@@ -25,7 +25,7 @@ That’s illustrated well in [this anecdote on Techdirt](https://www.techdirt.co
 
 For others, ideas, aren’t totally worthless, but they’re just a multiplier of execution. That idea was [put forth](http://archive.oreilly.com/pub/post/ideas_are_just_a_multiplier_of.html) by CD Baby founder Derek Sivers. (And made into the infographic below, by the folks at Crew.)
 
-![](/images/medium/c53ff51c3d02c684c08aa5c2.webp)
+![Illustration of Idea times Execution equals Business, scoring ideas from -1 to 20 and execution from $1 to $10,000,000](/images/medium/c53ff51c3d02c684c08aa5c2.webp)
 
 This diagram makes a lot of sense. A lot of people have nice, good, or even great ideas. But few of them dare to risk it all to make it a reality. That’s the execution part: if you have a not so great idea, you can still build an interesting business with great execution. Vice versa, an amazing idea can be squandered with poor execution. (See Fundable, for example.)
 
@@ -57,4 +57,4 @@ Taking all this into account, I think *the idea* is in for a revival in the year
 
 [Visit saent.com](http://saent.com) to learn more about our app and magical button that help you turn distractions *off* and focus *on*!
 
-![](/images/medium/3eef256c8556acd8799fa448.webp)
+![Saent button glowing beside a laptop in the dark, with the app counting down to a Monk-mode session](/images/medium/3eef256c8556acd8799fa448.webp)

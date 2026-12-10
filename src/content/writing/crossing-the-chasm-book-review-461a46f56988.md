@@ -15,7 +15,7 @@ Rating: 3/5
 
 **In one sentence:** *great when you’re doing b2b business development for a tech company, less so for an early-stage and/or b2c startup.*
 
-![](/images/medium/e5395086ec435e738171571a.jpg)
+![Cover of Crossing the Chasm, third edition, by Geoffrey A. Moore, showing the technology adoption curve with a gap in it](/images/medium/e5395086ec435e738171571a.jpg)
 
 Perhaps the greatest insight anyone can take away from this book is how to think from the perspective of the buyers of your product. Moore brilliantly illustrates how different people within an organization will respond to your product, depending on what stage it is in and what it is *they* are looking for.
 

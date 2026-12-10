@@ -27,7 +27,7 @@ In the first half of December, we discovered a problem with the internal design 
 
 At first, redesigning and fixing this part seemed like a two to three week job. At the same time, we found a new shipping partner that could deliver our orders in five to ten days anywhere in the world, as opposed to the four weeks we had originally calculated for this; our shipping gains canceled out our delay in redoing the touchpad, which is why we didn’t communicate anything about this problem and kept our revised shipping date of January.
 
-![](/images/medium/f005934a19e38e9a9722ba99.jpg)
+![Exploded 3D render of the Saent button, an opened prototype with its circuit board, and hands testing a wired unit](/images/medium/f005934a19e38e9a9722ba99.jpg)
 
 Over the course of December, it became clear *to the hardware development team* that the redesign of the internal structure of the touchpad had many more consequences. In the end, they ended up redesigning almost the entire inside of the device. Not only was this more work than anticipated, it also caused us to have to test everything from scratch again, as well rewrite both the firmware and parts of the software. This process is now almost done, but will still require considerable testing in the weeks ahead.
 
@@ -35,7 +35,7 @@ Over the course of December, it became clear *to the hardware development team* 
 
 Last summer, we boldly declared our intention to become “[The Zappos of Hardware](https://medium.com/en-route-to-saenthood/en-route-to-saenthood-362165f7d6e3#.ntvmnut9s).” Not because we were planning to do online hardware sales, but because we too are going down the *Teal-route* by implementing a system of self-management (such as [Holacracy](https://en.wikipedia.org/wiki/Holacracy)).
 
-![](/images/medium/5e4e22b83d89fa4c5506dbbd.jpg)
+![Man pinning a sheet of paper to a whiteboard in a high-rise office, with a cluttered desk and city towers outside](/images/medium/5e4e22b83d89fa4c5506dbbd.jpg)
 
 While we did embark on this journey, the process stalled when we got completely caught up in the crowdfunding campaign and the process of finishing and delivering our product. The result has been a working environment in which there have been few regular checks and balances in the form of meetings and reporting.
 
@@ -53,7 +53,7 @@ Based on this expanded idea and the feedback we got from those initial testers, 
 
 This was not an easy decision. We could have softened the blow of the hardware delay by rolling out the existing version of the software to all our backers. But we strongly believe this new interface will be exponentially more useful, valuable and fun than the previous one, and you can only make a first impression once. So rather than spend time and energy onboarding and supporting hundreds of people into an app (interface) that will soon be scrapped, we’ve decided to implement the new UI *first*, before opening it up to more users.
 
-![](/images/medium/9bd9460b308de52459a79b14.webp)
+![Laptop showing the old Saent app with a friends leaderboard and a Data analysis 2015 chart, beside the Saent button](/images/medium/9bd9460b308de52459a79b14.webp)
 
 The current Saent user interface (above) is getting a full redesign.
 
@@ -76,7 +76,7 @@ Don’t hesitate to write in with any questions you might have on [support@saent
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

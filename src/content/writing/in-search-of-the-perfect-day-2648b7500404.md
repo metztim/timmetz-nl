@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 Imagine a perfect day. Perhaps you spend it in the park, like Lou Reed. Or you might prefer a tropical beach, with a cocktail. Maybe you have a different perspective, and for you, it’s a super productive day in the office, then coming home to dinner with your family.
 
-![](/images/medium/5b0be3611625ceeaed74b4e6.jpg)
+![Two wooden lounge chairs under a parasol on a white sand beach, framed by palm leaves at sunset](/images/medium/5b0be3611625ceeaed74b4e6.jpg)
 
 When it comes to perfect days, there’s no one-size-fits-all. They are different for each person. In fact, they even vary for us individually. I’ve had perfect days at work, but I’ve also experienced the more classic type: a day spent in relaxation on a tropical beach.
 
@@ -25,7 +25,7 @@ How we spend our time affects the results we get, whether that’s in work, stud
 
 One hour by itself doesn’t make or break a day. You can waste away an hour and still have a great day. Or you can have an extremely happy or productive hour yet end up with a lousy day overall.
 
-![](/images/medium/a94d617a58a4ab93b95b6d86.webp)
+![Blank weekly planner page for week 7 of February 2018, with lined columns for Monday through Sunday](/images/medium/a94d617a58a4ab93b95b6d86.webp)
 
 The hour is where you win a battle, the day is where you win the war. Seneca, the ancient philosopher and one of the original Stoics, already understood this two millennia ago. In [Letters from a Stoic](http://amzn.to/2F657Z8), he wrote:
 
@@ -53,7 +53,7 @@ This post is not a “how to have a perfect day in five steps” prescription. W
 
 To be able to have more perfect days you’ll have to search deep inside yourself. Having “five steps to a perfect day” is the outcome of knowing yourself, the endpoint of a journey, not the beginning. Such a list should be based on your values, your desires, your strengths, *and* your weaknesses.
 
-![](/images/medium/bda5aff899f4a26ca814066c.webp)
+![Man in a black T-shirt holding a pen to his chin, gazing thoughtfully at a blank white wall](/images/medium/bda5aff899f4a26ca814066c.webp)
 
 This journey is in fact never-ending. Everything evolves: your skills, your work, your personal life, technology, the world at large. As such, your definition of a perfect day will change as well. This search is a lifelong mission. The joy is as much in the journey as it is in reaching the destination.
 

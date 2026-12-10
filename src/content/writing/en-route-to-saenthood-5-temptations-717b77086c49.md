@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/887c4633655cd42599a9c112.webp)
+![LinkedIn inbox thread titled RE: Still in Beijing?, arranging a coffee meeting, with names and details blurred](/images/medium/887c4633655cd42599a9c112.webp)
 
 Temptations usually arrive in the form of job offers which, these days, tend to arrive via LinkedIn. Here’s one from late October 2014.
 
@@ -58,7 +58,7 @@ If the answer is *yes*, you’re on to something, or at least have the confidenc
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

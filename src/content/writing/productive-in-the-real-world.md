@@ -10,11 +10,11 @@ _This is the seventh article in a series about Saent cofounder Tim's personal pr
 
 The first months of 2017 unfolded as is typical in a company running out of cash: we went in a dozen different directions, trying to find revenue _somewhere_.
 
-![](/images/saent/productive-in-the-real-world/8vW332wJ-2dvkNGJYKCmE6d_OwCeyR1XGAvALdVFRDnGuFDp3o9d2ZbSiY-DRDK_75o57rWz_s7EuOzNdAAehUV0I31oma0n6Y5iM101jG-m7qIjUew.webp)
+![White Saent button with the Saent logo resting in an open black gift box](/images/saent/productive-in-the-real-world/8vW332wJ-2dvkNGJYKCmE6d_OwCeyR1XGAvALdVFRDnGuFDp3o9d2ZbSiY-DRDK_75o57rWz_s7EuOzNdAAehUV0I31oma0n6Y5iM101jG-m7qIjUew.webp)
 
-![](/images/saent/productive-in-the-real-world/DwLd7pPlmo7ccd3HtLXDovP4cpjEHI_H5CNSD-ZUKFQPAJT75e4lFXx4LsVAE6aAktRpGLxltzLzoAN7A4S2m84Ydx1Tuo_YOyHDtZsP_uuj-B1UIuw.webp)
+![Grid of Saent product concepts: the round white button and wooden boxes for storing phones](/images/saent/productive-in-the-real-world/DwLd7pPlmo7ccd3HtLXDovP4cpjEHI_H5CNSD-ZUKFQPAJT75e4lFXx4LsVAE6aAktRpGLxltzLzoAN7A4S2m84Ydx1Tuo_YOyHDtZsP_uuj-B1UIuw.webp)
 
-![](/images/saent/productive-in-the-real-world/jZc7L2bDxL-27t6yg6lavUREqg9qPc6YQvymd1iZzqVUPx_GlRvmDPEpXM0xQb86htlQN_HwGoblpl3nHdTF68m_titEXz2eYD6VhVnaD3xJ5Axxq1Yw.webp)
+![Saent product family: reports and software on a laptop, Find Your Focus course, the button, and a mobile box and app](/images/saent/productive-in-the-real-world/jZc7L2bDxL-27t6yg6lavUREqg9qPc6YQvymd1iZzqVUPx_GlRvmDPEpXM0xQb86htlQN_HwGoblpl3nHdTF68m_titEXz2eYD6VhVnaD3xJ5Axxq1Yw.webp)
 
 _The above image symbolizes both our progress and demise. The concepts made sense and looked terrific, but the foundation wasn't stable. Before moving on to other ideas, we should have first nailed one element, like the button or the app._
 
@@ -35,13 +35,13 @@ Sadly, that's what happened. July marked my return to the employed world. I took
 
 I had no clue my new role as global Marketing Director at KaiOS would be an insane 🚀 ride far beyond the scale of Saent. [Sebastien Codeville](https://www.linkedin.com/in/sebastiencodeville/) and his team of—at the time—150 people were building a mobile operating system from the ground up, competing and cooperating with giants like Google, Facebook, and many other such companies.
 
-[![](/images/saent/productive-in-the-real-world/_ovpdoAnB7HgKynpBzShwsmXUtodZULAhrmKaPv2wo2Bh7Ek9Z3IbjWpsSLNl6IqnNm8HveK9JhCzhldfrSP_mYKM2QDmnfVHSvZxfW-59DJoatP8TjA.webp)](https://www.google.com/url?q=https://www.youtube.com/watch?v%3DTXk30OqvkEE&sa=D&source=docs&ust=1652030282369021&usg=AOvVaw3dwqmr5lq4g0wzWfWH_8Zc)
+[![YouTube video How KaiOS is catching up with Android, showing a KaiOS phone held up against an Android phone](/images/saent/productive-in-the-real-world/_ovpdoAnB7HgKynpBzShwsmXUtodZULAhrmKaPv2wo2Bh7Ek9Z3IbjWpsSLNl6IqnNm8HveK9JhCzhldfrSP_mYKM2QDmnfVHSvZxfW-59DJoatP8TjA.webp)](https://www.google.com/url?q=https://www.youtube.com/watch?v%3DTXk30OqvkEE&sa=D&source=docs&ust=1652030282369021&usg=AOvVaw3dwqmr5lq4g0wzWfWH_8Zc)
 
 When I joined in mid-2017, I was the first and only person tasked with marketing and branding. We had zero users but would have more than 20 million by the end of the year. By the time I left in early 2021, we were at 150+ million and more than 300 KaiOS team members.
 
 That insane growth trajectory was mainly attributable to smart partnership building—for example, with Reliance Jio in India—not my marketing skills. 😄 What I did contribute was to shape the mission and story of bringing affordable internet to half the world's population as the world's third-largest mobile OS, and building and spreading that story through PR, content, and other marketing initiatives.
 
-![](/images/saent/productive-in-the-real-world/ASl8S9Rf6tLHlCV-ynoKJlo6kQ2HupKBAQraM1zk9uQslhEqhoIuGQcTJQ7QSkVe2aP4kiHVollpbsRhWkDUsuIUDSKCkTOQOHT6DbRPtiPDWbAqZ5zQ.webp)
+![Slide reading Over half of the world's population has no internet, next to a person drawing a line chart](/images/saent/productive-in-the-real-world/ASl8S9Rf6tLHlCV-ynoKJlo6kQ2HupKBAQraM1zk9uQslhEqhoIuGQcTJQ7QSkVe2aP4kiHVollpbsRhWkDUsuIUDSKCkTOQOHT6DbRPtiPDWbAqZ5zQ.webp)
 
 One of the essential introduction slides from most KaiOS presentations. It sets the stage for [the company's mission](https://kaiostech.medium.com/enable-tomorrow-the-next-phase-for-kaios-ca392d47ed36) and the problem we're trying to solve.
 
@@ -53,7 +53,7 @@ Every few days, a mail would hit the Saent inbox from someone asking about the a
 
 Those emails and that nagging feeling set me out on the long trek that would become our new app, Lifeline. Built from scratch with a new developer I paid from my KaiOS salary, Lifeline kept the 60-70% of the original Saent app that worked and ditched what was complex or problematic.
 
-![](/images/saent/productive-in-the-real-world/qNPBz9H4Kth1PgUJIkQoGBL-g-O3uGHKo969BCr12TM-vlR0BN9FXHUiFJI7DTUbaPChU6xpMt8IwM1pwIbXHdpKKQdfdN4yeXdiR3KHJmh9EEm1XkjA.webp)
+![Mac desktop with a thin purple timeline along the menu bar and a small pop-up of session times below it](/images/saent/productive-in-the-real-world/qNPBz9H4Kth1PgUJIkQoGBL-g-O3uGHKo969BCr12TM-vlR0BN9FXHUiFJI7DTUbaPChU6xpMt8IwM1pwIbXHdpKKQdfdN4yeXdiR3KHJmh9EEm1XkjA.webp)
 
 _An early mockup for Lifeline that we did with design agency_ [_FiftySeven_](https://fiftyseven.co/)_._
 

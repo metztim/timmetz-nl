@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
-![](/images/medium/4eb6e6b27b7ef11009324595.webp)
+![Windows 10 wallpaper of a glowing blue window logo casting beams of light in a dark room](/images/medium/4eb6e6b27b7ef11009324595.webp)
 
 I started working on Mac in early 2002. Until then, I had always used Windows computers, and I had only ever even seen a Mac twice before: once at my uncle’s house (he’s a photographer), and the designer at the web company I was working for had one (for reasons unknown to me at the time).
 
@@ -21,7 +21,7 @@ This is by no means intended as a Mac versus Windows discussion (as sensitive a 
 
 ## **Saent for Windows**
 
-![](/images/medium/89e0194ba35f646aea55ca85.webp)
+![Close-up of a Windows taskbar with the Chrome icon next to the round Saent app icon and a mouse pointer](/images/medium/89e0194ba35f646aea55ca85.webp)
 
 As we [shared with our early customers](https://medium.com/saent-status-updates/april-14-2016-a-delay-and-a-call-for-windows-testers-e211c41a2c6f#.4a6ckztzq) last week, we’ve run into some noteworthy issues with the Windows version of the Saent desktop application:
 
@@ -39,7 +39,7 @@ Our first step has been to call for some dedicated Windows users to help us out,
 
 That last point might need some clarification: while bugs and inconsistencies need to be resolved through more intensive testing, the Windows version suffers from another problem: it *looks* like a Mac application in some ways; the *Settings* panel, the way notifications come up, and so on. These kinds of issues can only be caught by people who are inherently familiar with Windows and know how these features *should* look natively on the latest Windows OS.
 
-![](/images/medium/66afcd16eb8d00207d953c1d.webp)
+![Windows tablet with a bright blue keyboard cover and a stylus on a white table](/images/medium/66afcd16eb8d00207d953c1d.webp)
 
 ## **It’s not enough**
 
@@ -53,7 +53,7 @@ So I’ve decided to go back to my old ways and will purchase a Windows computer
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

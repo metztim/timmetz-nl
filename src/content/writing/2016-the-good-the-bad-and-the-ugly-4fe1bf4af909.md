@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
-![](/images/medium/f6871373942b49d1d096a22e.webp)
+![White Saent button half out of an orange drawstring pouch, beside a laptop, headphones, and a leather bag](/images/medium/f6871373942b49d1d096a22e.webp)
 
 A Saent in a bag in good company.
 
@@ -27,21 +27,21 @@ We kicked off 2016 with a not so pleasant announcement: our first hardware produ
 *Shipped too early\*
 While we shipped later than our original estimate, in hindsight we might also say we [shipped too early](https://medium.com/saent-status-updates/june-07-2016-weve-shipped-8e0adf3e0efb#.tyko4wh80). Had we not faced the (rightful!) pressure from our initial crowdfunding backers, we might have taken more time to test the product. Especially on Windows[, the experience was far from great](https://medium.com/en-route-to-saenthood/windows-discrimination-9a91f73647f8#.4vnwt9gyi), and we lost quite a few users after shipping (see red arrow in below graph).
 
-![](/images/medium/a75c2893f3dd8acdcb55be72.webp)
+![Line chart of active users per week, rising from about 30 to a peak near 450 at week 25, marked by a red arrow](/images/medium/a75c2893f3dd8acdcb55be72.webp)
 
 Weekly Active User overview for the Saent app in 2016.
 
 *Y Combinator\*
 This year we also flew to Silicon Valley for one of those infamous [Y Combinator interviews](https://medium.com/en-route-to-saenthood/we-landed-a-y-combinator-interview-this-is-what-happened-6e57333be172#.d5vbefrrb). Unfortunately, we didn’t make it past that ten minute Q&A session. From the feedback we received, it was clear we didn’t pitch our larger vision well, otherwise we might have gotten in. This was without doubt the biggest disappointment of the year.
 
-![](/images/medium/f0c32dbe10b21017d8a0e57e.webp)
+![Two men seated with laptops at a long white table in a large orange-walled hall with other founders waiting](/images/medium/f0c32dbe10b21017d8a0e57e.webp)
 
 *Russell and Tim at YC.*
 
 *Wavered\*
 Especially after the failed Y Combinator interview, we started zig zagging in Q2 and Q3. Low on cash, we went through a bunch of different fundraising strategies and altered our product proposition just as often, from *work-life balance* to *mindful productivity* back to *focus*. This also meant everyone on the team wore too many different hats throughout the year, and we didn’t all work in the areas we are naturally strongest.
 
-![](/images/medium/d8849aa8afa430aa3098e144.webp)
+![Saent blog page with the post Saent’s favorite reads of 2016, showing books and magazines spread on a bed](/images/medium/d8849aa8afa430aa3098e144.webp)
 
 The renewed [Saent blog](https://www.saent.com/blog/).
 
@@ -58,7 +58,7 @@ Ok, with that out of the way, now time for some good stuff.
 *We shipped!\*
 It might have been late, it might have been too early, but the fact is: [we shipped our hardware product](https://medium.com/en-route-to-saenthood/thanks-we-shipped-ab8f15d1ab8d#.39tv4jc7m)! Many startups don’t ever make it to this important milestone. We certainly [learned a lot](https://medium.com/en-route-to-saenthood/the-mystery-called-hardware-manufacturing-d9687efb329b#.v4q4nr9de), and it was a struggle most of the way, but we got it out there to our first 1,250 customers in more than 60 countries.
 
-![](/images/medium/98e45479b97d836ad6d5befe.webp)
+![Smiling factory worker in gloves laying out trays of white Saent buttons on a packing table, with stacked boxes behind her](/images/medium/98e45479b97d836ad6d5befe.webp)
 
 Lots of Saent buttons getting ready for shipping!
 
@@ -71,7 +71,7 @@ Over the course of August and September, [our in-house librarian](https://medium
 *The Team\*
 Being completely distributed, most of Saent’s team had never met in person. In November, we finally made this happen when we attended The Next Web conference [in New York](https://www.saent.com/2016/11/28/saent-team-retreat-nyc/). We also brought two new members on board around this time: Dusten as our new Product Test Manager and Kyle to head up our Sales & Marketing efforts.
 
-![](/images/medium/78d68464e3393140047967d7.webp)
+![Six members of the Saent team posing arm in arm in front of a Red Bull bulls artwork on a white wall](/images/medium/78d68464e3393140047967d7.webp)
 
 The team together for the first time in New York.
 
@@ -88,4 +88,4 @@ That about sums up the year for us here at Saent. It was at times exciting, at o
 
 [Visit saent.com](http://saent.com) to learn more about our magical button that helps you focus and live a more balanced life.
 
-![](/images/medium/0b47b1d521279ce6db0a6f8e.webp)
+![White Saent button resting on top of its white box printed with saent.com](/images/medium/0b47b1d521279ce6db0a6f8e.webp)

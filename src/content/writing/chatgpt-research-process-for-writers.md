@@ -8,11 +8,11 @@ draft: false
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 31 May 2023.
 
-![](/images/we-eat-robots/chatgpt-research-process-for-writers/fedf00b2-4abd-4940-9d2b-eb7eea22bc22_1456x816.jpg)
+![Futuristic research desk with a glowing round screen, lamps, and floating orbs above a neon city](/images/we-eat-robots/chatgpt-research-process-for-writers/fedf00b2-4abd-4940-9d2b-eb7eea22bc22_1456x816.jpg)
 
 *Trust Me, I'm Lying* is the brilliant title of Ryan Holiday's first book about the PR and Marketing industrial complex. It could also have been the tagline of ChatGPT—until now, that is.
 
-![](/images/we-eat-robots/chatgpt-research-process-for-writers/3ab396df-ee7d-474a-aeb2-b8db6dbdb5fa_1406x214.png)
+![ChatGPT message box above the notice: ChatGPT may produce inaccurate information about people, places, or facts](/images/we-eat-robots/chatgpt-research-process-for-writers/3ab396df-ee7d-474a-aeb2-b8db6dbdb5fa_1406x214.png)
 
 *Even ChatGPT itself wants to assure you it can’t be trusted. Imagine Google putting below its search bar: our search results can’t be relied upon. (Come to think of it, maybe they should, but that’s a story for another time.)*
 
@@ -46,13 +46,13 @@ Before looking at how ChatGPT can handle the items from our wishlist, we must di
 
 Browse allows ChatGPT to search the internet (with Bing). When you use this functionality, you literally see it surf the internet:
 
-![](/images/we-eat-robots/chatgpt-research-process-for-writers/c80c7868-83b7-4a0d-a8be-2789ecfa24a1_600x163.gif)
+![ChatGPT in Web Browsing mode searching Bing for AI transformation after a request for the top-ranking articles](/images/we-eat-robots/chatgpt-research-process-for-writers/c80c7868-83b7-4a0d-a8be-2789ecfa24a1_600x163.gif)
 
 In theory, Browse is the solution to most items on our wishlist. ChatGPT + internet = most research work solved.
 
 In reality, Browse can’t read the content on many websites[^2], and you often get errors like the one below:
 
-![](/images/we-eat-robots/chatgpt-research-process-for-writers/7ab2bab0-4377-40f9-9ee5-b62f5a914ee2_1342x319.png)
+![ChatGPT saying it could not find the top three articles due to time limitations, followed by Error in message stream](/images/we-eat-robots/chatgpt-research-process-for-writers/7ab2bab0-4377-40f9-9ee5-b62f5a914ee2_1342x319.png)
 
 This means plugins have to make our AI-powered research dreams come true.
 
@@ -76,17 +76,17 @@ For our research purposes, I’ve found the following plugins[^3] helpful:
 
 Once you’ve subscribed to ChatGPT Plus, turn on Browse and plugins in *Settings \> Beta features*.
 
-![](/images/we-eat-robots/chatgpt-research-process-for-writers/1579cc21-d2fa-450f-82be-a711312404ad_2150x1326.jpg)
+![ChatGPT Beta features settings with Browse with Bing and Plugins both switched on](/images/we-eat-robots/chatgpt-research-process-for-writers/1579cc21-d2fa-450f-82be-a711312404ad_2150x1326.jpg)
 
 *You can access Settings by clicking on your account name in the bottom left of the screen.*
 
 You can now select and install plugins from the Plugin store. Start a new chat, then select Plugins from the dropdown of the GPT-4 option at the top of your screen.
 
-![](/images/we-eat-robots/chatgpt-research-process-for-writers/6db8567d-8e81-4150-b5d7-6aecf7e879aa_1644x1665.jpg)
+![GPT-4 model menu in ChatGPT Plus with the Plugins Beta option highlighted and selected](/images/we-eat-robots/chatgpt-research-process-for-writers/6db8567d-8e81-4150-b5d7-6aecf7e879aa_1644x1665.jpg)
 
 You'll see a small menu below the GPT-3.5 and GPT-4 options at the top of your screen; that's where you can access the Plugin store and select plugins.
 
-![](/images/we-eat-robots/chatgpt-research-process-for-writers/c2d71b7a-4e31-46a5-b17d-df4dba2a7cf1_400x256.gif)
+![Plugin dropdown below the GPT-4 option, scrolled from 2/3 enabled plugins down to the Plugin store link](/images/we-eat-robots/chatgpt-research-process-for-writers/c2d71b7a-4e31-46a5-b17d-df4dba2a7cf1_400x256.gif)
 
 You can select three plugins simultaneously in one chat, and ChatGPT will determine which plugins are most helpful for your prompt.
 
@@ -144,7 +144,7 @@ Organize your findings in a list that’s MECE with related sub-topics to the ma
 
 I've [gotten impressive results](https://chat.openai.com/share/74c3af0f-fc4d-4f6e-bc85-bac0dae8273b) doing research in this way, and you can use the same plugin approach for things like finding examples and identifying gaps in an existing draft. Just specify what you want ChatGPT to do, make explicit that it should use the selected plugins, and include reference materials like your current outline or draft when relevant.
 
-![](/images/we-eat-robots/chatgpt-research-process-for-writers/7f09b3ec-373d-4220-a752-92b4b5bb3cc9_1426x1356.jpg)
+![ChatGPT research results on marathon training with linked sources and article cards from Runner's World and Verywell Fit](/images/we-eat-robots/chatgpt-research-process-for-writers/7f09b3ec-373d-4220-a752-92b4b5bb3cc9_1426x1356.jpg)
 
 *Here's what part of the results look like from the example prompt I just gave. The entire prompt and results [are here in a shared ChatGPT link](https://chat.openai.com/share/74c3af0f-fc4d-4f6e-bc85-bac0dae8273b).*
 

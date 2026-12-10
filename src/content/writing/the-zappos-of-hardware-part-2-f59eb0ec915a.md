@@ -13,7 +13,7 @@ tags: ["medium", "saent"]
 
 [**Missed part 1? Read that one first by clicking here.**](/writing/the-zappos-of-hardware-part-1-362165f7d6e3)
 
-![](/images/medium/f29b7a5fba8275b2b3a73fc6.jpg)
+![White Saent button in an open box with an orange insert, next to the lid and a turquoise tray](/images/medium/f29b7a5fba8275b2b3a73fc6.jpg)
 
 The [Saent device](http://getsaent.com). Perhaps the world’s first hardware brought to you by a self-managing organisation?
 
@@ -47,7 +47,7 @@ Clearly the above still leaves blanks and raises other questions. But I trust we
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

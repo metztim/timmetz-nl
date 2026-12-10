@@ -32,7 +32,7 @@ When you have too many things piling up and lose the overview, your mind starts 
 
 Without a process in place to keep track of your tasks, communication, projects and all their progress, you can never find “peace of mind,” nor “be in control.” But even with a good work system setup, aiming to finish everything you’ve ever dreamed of will still not lead to that desired _peace of mind_ state; having every item done and complete is simply not possible anymore.
 
-![](/images/saent/letting-go/60852d3e790e476dcb3a240a_letting-go-too-much-to-do-750x472.webp)
+![Weary office worker at a laptop with sticky notes stuck to his forehead, sweater, and screen](/images/saent/letting-go/60852d3e790e476dcb3a240a_letting-go-too-much-to-do-750x472.webp)
 
 _There's always more to do, unfortunately_
 

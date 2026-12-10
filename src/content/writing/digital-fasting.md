@@ -39,7 +39,7 @@ Intermittent digital fasting is usually a daily habit and so not an endeavor to 
 
 ![Entries from my daily messaging log.](/images/saent/digital-fasting/6298a997244c28338b5fb5da_image-20-281-29.webp)
 
-_Entries from_ [_my daily messaging log_](https://community.saent.com/c/diy-challenges/experiment-a-manual-messaging-log) _to determine the first and last moments of checking in for the day._
+_Entries from_ _my daily messaging log_ _to determine the first and last moments of checking in for the day._
 
 ## How to hold a digital fast
 
@@ -48,9 +48,9 @@ Here's how to hold a digital fast:
 1.  **Pick the type of digital fast** that suits your goals and circumstances.
 2.  **Decide whether you'll abstain from the entire internet** and all screens or only specific apps, services, and devices.
 3.  **Set a goal**, like a ten-day detox or a daily fasting window from 8 to 8. You can also strive to keep the connectivity window as small as possible each day but without a fixed target.
-4.  **Create accountability and support** by sharing your fasting intent with others. You can talk about it with friends and family or post about your fast publicly, for example, in the open [Experiments](https://community.saent.com/c/diy-challenges/) or private [Share & showcase](https://community.saent.com/c/content-sharing/) sections of the Saent community.
+4.  **Create accountability and support** by sharing your fasting intent with others. You can talk about it with friends and family or post about your fast publicly, for example, in the open Experiments or private Share & showcase sections of the Saent community.
 5.  **Prepare for your fast.** Whatever will help to reduce your need to connect, do it. Setup a Focus or Do Not Disturb schedule on your phone. Adjust your notification settings. Switch to a [dumb phone](https://www.youtube.com/watch?v=4nX5jwa2QTs) during your digital detox. Maybe you even want to set up an auto-responder on your emails explaining you're on a digital fast.
-6.  **Track your progress daily.** Depending on the type of fast you've picked, you could mark each day you've not connected or count the hours you haven't done so. I note the time of [all my email and social checks](https://community.saent.com/c/diy-challenges/experiment-a-manual-messaging-log), so I can see when was my first and last time to connect each day.
+6.  **Track your progress daily.** Depending on the type of fast you've picked, you could mark each day you've not connected or count the hours you haven't done so. I note the time of all my email and social checks, so I can see when was my first and last time to connect each day.
 
 _(I use this_ [_Google sheet_](https://docs.google.com/spreadsheets/d/1HJLGtQ8T6TUjIME7eEtiHymmibUWNyzE1Emdh-2i9ag/edit?usp=sharing) _to track_ [_my personal productivity metrics_](https://youtu.be/4A792XM2Ayg)_, including those for digital fasting.)_
 
@@ -62,7 +62,7 @@ That practice gives me a clear daily goal: check those services as late as possi
 
 The intermittent approach also motivates me not to do an early morning or late night email or social media check. Doing so would break my fasting window and reduce the number of hours I can count.
 
-![](/images/saent/digital-fasting/6298a99674746c2d2b10aff8_image.webp)
+![Bar chart of hours digitally fasted per day over six days: 41, 18, 20, 14.5, 15.5, and 36](/images/saent/digital-fasting/6298a99674746c2d2b10aff8_image.webp)
 
 I also loosely observe an Internet Sabbath. One day per weekend, I don't use my computer or check into any messaging or social services.
 

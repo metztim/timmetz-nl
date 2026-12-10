@@ -8,7 +8,7 @@ draft: false
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 21 March 2023.
 
-![](/images/we-eat-robots/we-eat-robots-introduction/a03dcadb-0576-47f5-92c7-e644bb06f8e6_1792x1024.jpg)
+![Toy robot standing on a breakfast plate among pancakes, potatoes, and sausages](/images/we-eat-robots/we-eat-robots-introduction/a03dcadb-0576-47f5-92c7-e644bb06f8e6_1792x1024.jpg)
 
 **Welcome to** ***We Eat Robots*****, a publication dedicated to helping you harness the power of AI to transform your work and life.** As AI continues to revolutionize how we live and work, it's essential to stay ahead of the algorithms and learn how to leverage these tools to become more productive, creative, and effective.
 
@@ -20,7 +20,7 @@ In my current role as the Marketing and AI Innovation lead at [Animalz](https://
 
 Our mission is simple: if you don't learn to eat robots for breakfast, you might end up as their lunch!
 
-![](/images/we-eat-robots/we-eat-robots-introduction/c0022bd1-f472-4f79-896c-6ea0be14c210_1792x1024.jpg)
+![Small robot perched on a stack of pancakes beside toast and fried potatoes](/images/we-eat-robots/we-eat-robots-introduction/c0022bd1-f472-4f79-896c-6ea0be14c210_1792x1024.jpg)
 
 Through our emails and other resources, we offer:
 
@@ -36,7 +36,7 @@ Whether you're an entrepreneur, freelancer, student, or professional looking to 
 
 By subscribing to *We Eat Robots*, you'll join a community of like-minded individuals hungry for personal growth, productivity, and cutting-edge technologies. You'll gain access to exclusive content, discussion threads, and opportunities to connect with fellow productive superheroes.
 
-![](/images/we-eat-robots/we-eat-robots-introduction/97940fb8-cf6c-421c-a6d0-9ab2a9ec1d7e_1792x1024.jpg)
+![Retro toy robot on a table next to a plate of pancakes and fried potatoes](/images/we-eat-robots/we-eat-robots-introduction/97940fb8-cf6c-421c-a6d0-9ab2a9ec1d7e_1792x1024.jpg)
 
 Ready to start your journey? Check out some of my previous articles on AI:
 

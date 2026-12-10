@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/wanted-editor-to-join-long-writing-journ
 tags: ["medium"]
 ---
 
-![](/images/medium/394e7f6aa47b8fb64ed1c2ce.jpg)
+![Open notebook full of handwriting with pages fanning up, a pen and a coffee cup on a wooden table](/images/medium/394e7f6aa47b8fb64ed1c2ce.jpg)
 
 I’ve been writing on and off for large parts of my life. Until late 2020 it was always on the fringes of other jobs and activities. Since December 2020, I’ve been writing full-time as a content marketing manager at [Animalz](https://animalz.co).
 
@@ -61,7 +61,7 @@ Thanks for reading this brief, and I look forward to your message.
 
 Tim
 
-![](/images/medium/a5a9d9d8113e7dcc7eb787ba.jpg)
+![Portrait of Tim Metz smiling in a beige sweater against a purple background](/images/medium/a5a9d9d8113e7dcc7eb787ba.jpg)
 
 That’s me.
 
@@ -69,7 +69,7 @@ That’s me.
 
 - [**Saent’s mission and Lifeline’s UX overhaul — What do you think?**](https://www.saent.com/blog/saent-mission-post) (Saent blog — 2022 — no editor)
 - [**Prime Directive: The Easiest Way to Improve Your Retrospectives**](https://www.parabol.co/blog/agile-prime-directive/) (Parabol blog — 2022 — with editor)
-- [**My personal productivity journey and history of Saent**](https://community.saent.com/c/saent-articles/my-personal-productivity-journey-and-history-of-saent-community-preview) (Saent community preview — 2022 — with editor)
+- [**My personal productivity journey and history of Saent**](/writing/personal-productivity-journey-and-history-of-saent/) (Saent community preview — 2022 — with editor)
 - [**From Docs to Blocks: 6 Note-Taking Tips to Overcome Writer’s Block**](https://www.animalz.co/blog/from-docs-to-blocks/) (Animalz blog — 2021 — with editor)
 - [**Enable tomorrow, the next phase for KaiOS**](https://medium.com/@kaiostech/enable-tomorrow-the-next-phase-for-kaios-ca392d47ed36) (Medium — 2020 — with editor)
 - [**Find Your Focus**](https://docs.google.com/document/d/1V8GbGY9P2cUdiwcpgQoZcRY9j3Y7d0M3LckkFOE4ywM/edit?usp=sharing) (eBook — 2017 — with editor)

@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/b80cd0dd1ecd34ddcf7eb9b1.webp)
+![Four Saent button prototypes in a row, from a rough blue foam model with Saent drawn on it to a smooth white final version](/images/medium/b80cd0dd1ecd34ddcf7eb9b1.webp)
 
 > *“Brinkmanship deliberately creates a situation that is slightly out of control. It’s often an effective device, but equally often it remains something of an adventure.”*
 
@@ -45,7 +45,7 @@ Perhaps even more critical is surrounding yourself with a good team; if you’re
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

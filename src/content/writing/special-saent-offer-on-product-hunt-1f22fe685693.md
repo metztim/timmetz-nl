@@ -15,7 +15,7 @@ tags: ["medium", "saent"]
 
 Instead of paying over $299, you can now get **two** of our productivity devices, plus **lifetime** Premium software, plus a bunch of other perks **for only $99** (excl. shipping). That’s a saving of hundreds of dollars!
 
-![](/images/medium/c97dc83fc614f4fcfd1a40e6.jpg)
+![Top-down view of hands typing on a MacBook and pressing the glowing Saent button on a marble desk](/images/medium/c97dc83fc614f4fcfd1a40e6.jpg)
 
 The [Saent button](https://www.producthunt.com/tech/saent-3) and companion software.
 

@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/how-to-be-less-distracted-w
 tags: ["medium", "saent"]
 ---
 
-![](/images/medium/4cb78fd76e091f9d40b9ad5f.jpg)
+![White Saent button on a wooden desk in front of a laptop showing the Saent app with a 6H time ring](/images/medium/4cb78fd76e091f9d40b9ad5f.jpg)
 
 The Saent product — a combination of software and a hardware device for on your desk.
 
@@ -23,7 +23,7 @@ Task switching looks something like this: work on a document for five minutes **
 
 David Allen knew a long time ago that this way of working doesn’t work. In recent years he’s been [proven right by (neuro)scientists](http://aeon.co/video/psychology/daniel-levitin-on-information-overload-a-case-for-daydreaming). Only 3% of the population are so called “[supertaskers](http://www.newyorker.com/science/maria-konnikova/multitask-masters),” people who thrive doing several activities at the same time. Everyone else suffers operating like that: you’re slower, make more mistakes and feel exhausted much faster from the constant switching of your attention.
 
-![](/images/medium/486e575950c42b05f99316df.jpg)
+![Row of silver stopwatches with one red stopwatch standing out in the middle](/images/medium/486e575950c42b05f99316df.jpg)
 
 Saent helps you work in sprints, one of the easiest and best ways to increase your productivity.
 
@@ -39,7 +39,7 @@ All these distractions are a form of task switching and degrade the quality of y
 
 In the end, all of this comes down to your willpower. Can you resist giving into that distraction?
 
-![](/images/medium/6de668d006830864456398b7.webp)
+![Shirtless man sitting in the dark with his head bowed against his clasped hands](/images/medium/6de668d006830864456398b7.webp)
 
 He’s clearly trying hard to concentrate. But how long will he be able to resist the urge to check his phone?
 
@@ -61,7 +61,7 @@ I never spun as far out of control as [Zoë Chance](https://www.youtube.com/watc
 
 How often have you installed an app which promises to make you more productive, smart, track your goals or change your habits? And which of them are you still using?
 
-![](/images/medium/76425c894a020b079ab698e1.jpg)
+![Close-up of a phone home screen full of social app icons: Instagram, Pinterest, YouTube, Twitter, LinkedIn, and more](/images/medium/76425c894a020b079ab698e1.jpg)
 
 Instead of sticking with the more productive apps, your mobile screen probably looks something like this.
 
@@ -89,7 +89,7 @@ This question led us to and through the four concepts we’ve explained above. W
 
 ## **1. Stop distractions**
 
-![](/images/medium/365d01da76598c72d391420e.webp)
+![Finger pressing the top of the white Saent button](/images/medium/365d01da76598c72d391420e.webp)
 
 You simply press the Saent button on your desk to launch a focused work session and block distractions.
 
@@ -99,7 +99,7 @@ Whenever you try to switch to an unproductive application, a friendly reminder w
 
 ## **2. Work in sprints**
 
-![](/images/medium/448e72cbed6819996a789404.jpg)
+![Saent app window on a Mac desktop showing 6H of focused time in a ring against a 2 hour target](/images/medium/448e72cbed6819996a789404.jpg)
 
 The Saent dashboard shows you data on previously completed sprints and how close you are to hitting your daily goal.
 
@@ -107,7 +107,7 @@ Saent helps you to work in 30, 50 or 90 minute blocks. Clear reports on the leng
 
 ## **3. Rewards good behavior**
 
-![](/images/medium/83ac2a8efe85245e0fd42524.jpg)
+![Saent app leaderboard ranking friends by score, beside rings for longest time and average time this month](/images/medium/83ac2a8efe85245e0fd42524.jpg)
 
 Saent allows you to create different leaderboards, so you can compare and compete with different groups of people at the same time: colleagues, friends and of course the global Saent community.
 
@@ -115,7 +115,7 @@ Just like the Jawbone UP, Saent awards you points for each ten-minute block of f
 
 ## **4. A physical device for on your desk**
 
-![](/images/medium/6efd477892df49912eb82ddc.webp)
+![Saent button with a glowing blue light ring on a desk in front of a laptop](/images/medium/6efd477892df49912eb82ddc.webp)
 
 As we’ve all experienced, it’s easy to forget about an app on your cluttered desktop or home screen. The Saent button is a physical reminder to stay focused. It shows your progress in a sprint and doubles as a *Do Not Disturb* sign for those around you. It also has a touch pad and gesture recognition, which allows you to program shortcuts to your favourite (productivity!) apps.
 
@@ -125,7 +125,7 @@ As we’ve all experienced, it’s easy to forget about an app on your cluttered
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

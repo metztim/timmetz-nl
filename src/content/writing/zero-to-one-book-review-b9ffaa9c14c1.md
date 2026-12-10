@@ -15,7 +15,7 @@ Rating: 3/5
 
 **In one sentence:** *very useful if you’re somehow involved in a (tech) startup, not so much for anyone else.*
 
-![](/images/medium/05e340e49e58f04a89357c34.webp)
+![Light blue cover of Zero to One: Notes on Startups, or How to Build the Future, by Peter Thiel with Blake Masters](/images/medium/05e340e49e58f04a89357c34.webp)
 
 As a founder of Paypal, first investor in Facebook and early venture backer of several multi-billion dollar businesses such as Palantir and LinkedIn, Peter Thiel knows a thing or two about (tech) startups. The good news? Thiel shares what he’s learned over the years in this book.
 

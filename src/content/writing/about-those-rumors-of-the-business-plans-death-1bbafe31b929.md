@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/fc97d340dada2ab105115cd4.webp)
+![Cover page and table of contents of the Saent Business Plan, version 1.06 from September 2015, page 2 of 43](/images/medium/fc97d340dada2ab105115cd4.webp)
 
 Thank God we startup founders are no longer expected to go through the ordeal of writing a 40+ page business plan. Imagine how much time it would take to put such a document together! Any self-respecting modern entrepreneur surely has more important things to do.
 
@@ -49,7 +49,7 @@ My advice to you? Discard the business plan at your own peril.
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

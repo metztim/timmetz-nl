@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/to-constrain-or-not-too-constrain-46f736
 tags: ["medium"]
 ---
 
-![](/images/medium/258cd64f66a589709f37b7b4.jpg)
+![Black and white pedestrian sign figure seen behind a chain-link fence](/images/medium/258cd64f66a589709f37b7b4.jpg)
 
 *Post #4, 2014.10.11 | Prologue*
 

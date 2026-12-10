@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/352352df7ece11ee1a26dd24.webp)
+![Side view of the smooth white Saent button against a gray background](/images/medium/352352df7ece11ee1a26dd24.webp)
 
 A few weeks ago, my co-founder Russell and me were having lunch with a former Creative Director of one of the biggest advertising agencies on the planet. As an early believer in Saent, he felt the positioning of our product during [our crowdfunding campaign](https://www.indiegogo.com/projects/saent-be-less-distracted) didn’t match the Saent message we preach in real life.
 
@@ -33,7 +33,7 @@ While this worked in practice (we [hit our campaign goal](http://saent.com/)), t
 
 > “You look for the solution to your problem not inside the product, not even inside your own mind. You look for the solution to the problem inside the prospect’s mind.” *- Al Ries in “*[*Positioning: The Battle for Your Mind*](http://www.amazon.com/gp/product/0071373586/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0071373586&linkCode=as2&tag=doctodisco-20&linkId=YDBE7NB6KDICFKZP)*”*
 
-![](/images/medium/9bd9460b308de52459a79b14.webp)
+![Laptop showing Saent app screens with a friends leaderboard and a 2015 data analysis chart, next to the white Saent button](/images/medium/9bd9460b308de52459a79b14.webp)
 
 Defining something entirely new is hard. With no frame of reference in the consumer’s mind, nor a huge marketing budget on our side, you need to find other products or existing terms people can relate to. In our case, that consisted of the term “productivity” and a comparison to another existing product, hence the tagline: “A *Fitbit* for work.”
 
@@ -47,7 +47,7 @@ We’re therefore heading back to where we originally started in November of las
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

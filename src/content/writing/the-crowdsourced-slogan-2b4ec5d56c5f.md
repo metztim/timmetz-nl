@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/acf2465d7475159d735b2abc.webp)
+![Saent button on a wooden desk in front of a laptop, with the orange words Be less distracted](/images/medium/acf2465d7475159d735b2abc.webp)
 
 Our “old” slogan, Be less distracted, on a Facebook cover image.
 
@@ -28,7 +28,7 @@ As we worked on that idea, we realized there was a larger opportunity in the wor
 
 That’s where we are now.
 
-![](/images/medium/23571d908636e9e9c214318a.jpg)
+![Stacks of turquoise and white Saent business cards held with rubber bands on a wooden table](/images/medium/23571d908636e9e9c214318a.jpg)
 
 Luckily our business cards don’t contain our tagline!
 
@@ -52,7 +52,7 @@ With this in mind, we started our internal brainstorming on possible taglines. S
 - Productivity, reinvented.
 - Productivity for procrastinators, social media junkies and other sinners.
 
-![](/images/medium/0b082ceeb1e82a6f4ac2bf66.jpg)
+![Saent box, a handwritten note reading for Saent's sinners and other productivity people, a cable tray, and the button](/images/medium/0b082ceeb1e82a6f4ac2bf66.jpg)
 
 This one seems to be going out with the a handwritten sinners variation.
 
@@ -68,7 +68,7 @@ While this *crowdsourcing* approach doesn’t necessarily make our choice easier
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

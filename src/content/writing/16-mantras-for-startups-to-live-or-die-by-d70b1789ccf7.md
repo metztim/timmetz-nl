@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *Disclaimer: this post is going to be a quotation bonanza. If you hate quotes, better move along right away; no offense taken. I’m also knowingly ignoring my self-imposed 500 word limit for this one. Sorry.*
 
-![](/images/medium/d5e892a5ab73769f61cf668b.jpg)
+![Hiker in a hat standing on a cliff edge above a fjord, looking out over the mountains](/images/medium/d5e892a5ab73769f61cf668b.jpg)
 
 While you should question everything and not blindly follow advice in the form of clichés, quotations exist for a reason. Often they come from people who have experienced a lot in life: hardship, grand success, love, heartbreak, faraway travel, war, staggering wealth, unbelievable power. Their sayings can hold timeless wisdom, provide guidance, or, at the very least, bring inspiration or a good laugh.
 
@@ -49,7 +49,7 @@ The natural inclination for an entrepreneur is to always want to go faster. Whil
 
 ---
 
-![](/images/medium/b59b7a1a0bc0e30a56acd569.jpg)
+![Rows of jagged mountain peaks rising one behind another above a sea of clouds at sunset](/images/medium/b59b7a1a0bc0e30a56acd569.jpg)
 
 > *3. “Behind mountains are more mountains.”* - Haitian proverb (found in Ryan Holiday’s “[The Obstacle is the Way](http://www.amazon.com/gp/product/1591846358/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1591846358&linkCode=as2&tag=doctodisco-20&linkId=RIDNXX4Q4VMX5WQW)”)
 
@@ -84,7 +84,7 @@ Such people are few and far between, and you also need to make sure they don’t
 
 ---
 
-![](/images/medium/5c1e5afb84d96c1d085e3305.jpg)
+![Stacks of banded 500 euro banknotes on a white surface](/images/medium/5c1e5afb84d96c1d085e3305.jpg)
 
 > 5. “Cash is king.”
 
@@ -110,7 +110,7 @@ With no plan in place, it’s hard to make the right decisions, to motivate peop
 
 ---
 
-![](/images/medium/76de38286c0777322db5e923.jpg)
+![Elderly man in a long coat standing alone in the middle of an empty street, in black and white](/images/medium/76de38286c0777322db5e923.jpg)
 
 > 7. *“The man who views the world at 50 the same as he did at 20 has wasted 30 years of his life.”* - Muhammad Ali
 
@@ -136,7 +136,7 @@ Remember there is hardly ever such a thing as a free lunch. Usually there is a h
 
 ---
 
-![](/images/medium/fb83977fab60fa7a8946132e.jpg)
+![View down at a pair of sneakers and jeans while sitting on the dry grass of a sunny park](/images/medium/fb83977fab60fa7a8946132e.jpg)
 
 > 9. *“Use thyself; as often, as thou seest any man do anything, presently (if it be possible) to say unto thyself, What is this man’s end in his action? But begin this course with thyself first of all, and diligently examine thyself concerning whatsoever thou doest.”* - Marcus Aurelius in [Meditations](http://www.amazon.com/gp/product/1503280462/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1503280462&linkCode=as2&tag=doctodisco-20&linkId=477DC5QDP6HZQILE)
 
@@ -166,7 +166,7 @@ As I’ve [said before](https://medium.com/en-route-to-saenthood/en-route-to-sae
 
 ---
 
-![](/images/medium/de3787cd824a291eaed5d183.jpg)
+![Father asleep with a newborn baby tucked against his face under a soft blanket](/images/medium/de3787cd824a291eaed5d183.jpg)
 
 > 11. *“We say, ‘A good father is not a good father.’ Do you understand? One who thinks he is a good father is not a good father; one who thinks he is a good husband is not a good husband. One who thinks he is one of the worst husbands may be a good one if he is always trying to be a good husband with a single-hearted effort.”* [- Zen Mind, Beginner’s Mind](http://www.amazon.com/gp/product/1590308492/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1590308492&linkCode=as2&tag=doctodisco-20&linkId=MIGIIUYQMBLRLO5X) by Shunryū Suzuki
 
@@ -197,7 +197,7 @@ While I can recommend anyone who struggles with productivity to read [Getting Th
 
 ---
 
-![](/images/medium/e884cf2db2797775b24cdba2.jpg)
+![Rusted shipwreck run aground in shallow water under a clear blue sky](/images/medium/e884cf2db2797775b24cdba2.jpg)
 
 > 13. *“Should you find yourself in a chronically-leaking boat, energy devoted to changing vessels is likely to be more productive than energy devoted to patching leaks.”* - Warren Buffett
 
@@ -228,7 +228,7 @@ This is a mistake. Of course you need to draw your lessons from the past, but yo
 
 ---
 
-![](/images/medium/d7cf5bd2e118923d2f14d66b.jpg)
+![Person in a knit hat and backpack, seen from behind, at a busy New York street crossing at night](/images/medium/d7cf5bd2e118923d2f14d66b.jpg)
 
 > 15. *“You’re going to come across people in your life who will say all the right words at all the right times. But in the end, it’s always their actions you should judge them by. It’s actions, not words, that matter.”* - Nicholas Sparks
 
@@ -259,7 +259,7 @@ There’s no simpler way to sum this up than the Scottish do, and it’s perhaps
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

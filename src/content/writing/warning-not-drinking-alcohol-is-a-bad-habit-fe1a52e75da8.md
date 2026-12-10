@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/warning-not-drinking-alcohol-is-a-bad-ha
 tags: ["medium"]
 ---
 
-![](/images/medium/38652d9b9c734be8bf910e56.webp)
+![Black and white photo of a bartender serving a man in a suit at a long bar under an ornate mirror](/images/medium/38652d9b9c734be8bf910e56.webp)
 
 *Post #17, 2014.12.13 | Roll With the Punches*
 

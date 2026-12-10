@@ -10,7 +10,7 @@ After weeks of tweaking to meet Apple's submission requirements, Lifeline is now
 
 💡 _If you're new to Saent or Lifeline, we recommend you first read_ [_What Lifeline can do for you (and what it looks like!)_](https://www.saent.com/2020/01/11/what-lifeline-can-do-for-you/)_._
 
-![](/images/saent/lifeline-now-available-on-the-macos-app-store/60852d775ee1a025c8d462b6_download-on-app-store-badge-_250.webp)
+![Download on the App Store badge](/images/saent/lifeline-now-available-on-the-macos-app-store/60852d775ee1a025c8d462b6_download-on-app-store-badge-_250.webp)
 
 ## Updates and improvements in this version
 

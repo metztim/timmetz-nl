@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/a9ce2cabd7c1"
 tags: ["medium"]
 ---
 
-![](/images/medium/ab801a915e47261de1e05cc2.jpg)
+![Woman in a bikini sunbathing face down on a rooftop towel, her head covered by an open Vogue magazine](/images/medium/ab801a915e47261de1e05cc2.jpg)
 
 *Post #8, 2014.10.21 | An Idiot’s Guide to the Future*
 

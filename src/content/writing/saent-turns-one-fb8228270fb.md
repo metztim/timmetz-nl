@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/c24231b6c38358202eb24225.webp)
+![White Saent button on a wooden desk with the slogan Less distraction, more action](/images/medium/c24231b6c38358202eb24225.webp)
 
 The header image of our first landing page from January 2015.
 
@@ -29,7 +29,7 @@ My personal interest in productivity was sparked by [*Getting Things Done*](http
 
 Originally published in 2010, it holds as true now as it did back then. The premise is at the core of what Saent is trying to do: develop focus, but also build more *gaps* into your day and life. Moments to think, refuel and enjoy meaningful time with others. If a book had to express our philosophy and “market opportunity,” as investors would call it, this would be it.
 
-![](/images/medium/da0ba0d76a089a2ec55f7272.webp)
+![Landing page sections on The Device, with a labeled Saent button diagram, and The Software, with a dashboard screenshot](/images/medium/da0ba0d76a089a2ec55f7272.webp)
 
 More greatness from that original landing page; this almost looks retro!
 
@@ -43,7 +43,7 @@ Titles like [The Future of Management](http://www.amazon.com/gp/product/14221025
 
 That’s all in the past and in the future. Sometimes it helps to look back to learn, and dreaming ahead can be good for inspiration and motivation; today is what matters most. Making sure every day we give it our best, move the pieces forward a bit, step by step, and then, then we will get where we are going.
 
-![](/images/medium/ab8ae9a9ab5c0fa3e5fd52c5.webp)
+![Features list on a wooden desk background beside the Saent button, from blocking distractions to an egg timer](/images/medium/ab8ae9a9ab5c0fa3e5fd52c5.webp)
 
 Last one then… the features overview from our original landing page!
 
@@ -53,7 +53,7 @@ Last one then… the features overview from our original landing page!
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

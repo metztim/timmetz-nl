@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/eed1b878a0ae"
 tags: ["medium"]
 ---
 
-![](/images/medium/b0745991cf6696314aba56b9.jpg)
+![Night panorama of a sprawling city glowing orange under a layer of haze, seen from dark hills](/images/medium/b0745991cf6696314aba56b9.jpg)
 
 *Post #14, 2014.11.24 | An Idiot’s Guide to the Future*
 

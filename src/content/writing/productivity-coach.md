@@ -41,7 +41,7 @@ The hard, outer game of productivity is well-known. Most productivity, managemen
 
 Inner productivity doesn't ignore those topics but believes that, in modern knowledge work, every idea, action, and creation starts within your mind. If we skip that arena of the inner game, we might get some results from improving our outer game, but they'll be suboptimal at best.
 
-![](/images/saent/productivity-coach/62302a77058bdb71015c802e_imgs-2Fapp-2Ftimmetz-2Fdx0Bj-gALp.webp)
+![Four Agile Manifesto values, starting with individuals and interactions over processes and tools](/images/saent/productivity-coach/62302a77058bdb71015c802e_imgs-2Fapp-2Ftimmetz-2Fdx0Bj-gALp.webp)
 
 _As the_ [_Agile Manifesto_](https://agilemanifesto.org/) _does with activities related to software development, our productivity approach sees value in hard, outer productivity skills but values the inner ones more._
 

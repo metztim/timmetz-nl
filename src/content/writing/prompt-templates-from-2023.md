@@ -514,7 +514,7 @@ Finally, you have to describe this still to someone at the other end of the worl
 “Creative @ desk, hand reaching hologram GPT-5. Mix optimism/determination face. Traditional/futuristic workspace. 3D animation, Unreal/Unity. Warm past/cool future light. Old tools, AI elements.”
 ```
 
-![](/images/we-eat-robots/prompt-templates-from-2023/a1313e4d-b5e5-409c-a9d1-6c4f9b0cebc7_2048x2048.jpg)
+![Four AI-generated images of a glowing holographic hand hovering over a desk](/images/we-eat-robots/prompt-templates-from-2023/a1313e4d-b5e5-409c-a9d1-6c4f9b0cebc7_2048x2048.jpg)
 
 ##### Tweaked prompt
 
@@ -522,7 +522,7 @@ Finally, you have to describe this still to someone at the other end of the worl
 “Creative professional at their desk with hand reaching for a hologram. Mix of optimism and determination on their face. Workspace is mix of traditional and futuristic; old tools in background + aI tools. Warm past/cool future light, 3D animation Unreal engine.”
 ```
 
-![](/images/we-eat-robots/prompt-templates-from-2023/943427b2-2aff-4c54-9785-47d0216e6e08_2048x2048.jpg)
+![Four AI-generated images of creative professionals at their desks reaching toward holograms](/images/we-eat-robots/prompt-templates-from-2023/943427b2-2aff-4c54-9785-47d0216e6e08_2048x2048.jpg)
 
 ##### The unaltered second step of prompt
 
@@ -530,7 +530,7 @@ Finally, you have to describe this still to someone at the other end of the worl
 “creative professional and AI technology together, symbolizing the collaboration and adaptability central to the scene's theme. The frame should convey the blend of realism and futurism, as well as the emotional journey of the creative. The still would depict the creative professional in their transformed workspace, with traditional creative tools seamlessly merged with futuristic AI enhancements. The creative could be seated at their desk, with their hand reaching out to interact with a holographic representation of the GPT-4 or GPT-5 algorithm. The hologram could feature a 3D visualization of code or data, hinting at the AI's advanced capabilities. The creative's facial expression should be a mix of optimism and determination, reflecting their willingness to adapt and collaborate with AI. In the background, the room could show remnants of the traditional creative tools, but also futuristic elements representing the AI's impact on their profession. The style of the still would be a combination of realism and futurism, employing the 3D animation techniques used in the scene. The lighting could have a slightly dramatic effect, emphasizing the contrast between the warm, nostalgic past and the cool, futuristic presence of the AI technology. The production technique would be in line with the render engine used for the scene, such as Unreal Engine or Unity, creating a visually appealing and impactful thumbnail for the YouTube audience.”
 ```
 
-![](/images/we-eat-robots/prompt-templates-from-2023/898a4a42-95d6-4ec3-bde0-0d422b566c45_2048x2048.jpg)
+![Four AI-generated images of sleek futuristic offices shared by people and humanoid robots](/images/we-eat-robots/prompt-templates-from-2023/898a4a42-95d6-4ec3-bde0-0d422b566c45_2048x2048.jpg)
 
 ------------------------------------------------------------------------
 
@@ -894,7 +894,7 @@ Version: 1.0 (April 12th, 2023)**
 
 I wrote this on Twitter at the start of 2022:
 
-[![](/images/we-eat-robots/prompt-templates-from-2023/8320ecda-0825-419d-a022-38fa61a6f92a_1166x318.jpg)](https://twitter.com/timmetz/status/1478508650880634880?s=20)
+[![Tweet by Tim Metz from January 5, 2022, saying he never expected finding the perfect emoji to be part of his job](/images/we-eat-robots/prompt-templates-from-2023/8320ecda-0825-419d-a022-38fa61a6f92a_1166x318.jpg)](https://twitter.com/timmetz/status/1478508650880634880?s=20)
 
 I also never expected AI to take over this part of my job, but here we are.
 
@@ -1002,7 +1002,7 @@ Improve your prompts with the Jiujitsu move
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 15 April 2023.
 
-![](/images/we-eat-robots/prompt-templates-from-2023/fb4ff40a-1b77-47f8-8952-95e8db8e45b0_1344x896.jpg)
+![Man in a white martial arts robe standing on a glowing circle in a high-tech dojo lined with screens](/images/we-eat-robots/prompt-templates-from-2023/fb4ff40a-1b77-47f8-8952-95e8db8e45b0_1344x896.jpg)
 
 Jiu-jitsu prompts take the power of GPT-4 and reflect it back on the model itself to help you craft better prompts. They're one of my favorite ways to use AI at the moment, and I've developed a set of five Jiu-jitsu-inspired moves to improve your prompts.
 
@@ -1071,7 +1071,7 @@ Hmmm, that’s not exactly what I’m looking for. Here are the issues:
 How should I adjust my original prompt so these issues don’t happen?
 ```
 
-![](/images/we-eat-robots/prompt-templates-from-2023/78d25300-9d64-4342-8a83-708a29fcdde1_1344x896.jpg)
+![Martial artist in a gi and brown belt taking a stance among holographic panels of fighting figures](/images/we-eat-robots/prompt-templates-from-2023/78d25300-9d64-4342-8a83-708a29fcdde1_1344x896.jpg)
 
 ### 3. **The Submission:** Extract characteristics from an example
 
@@ -1146,7 +1146,7 @@ The drawback of this approach is that GPT-4 usually doesn't get creative. In the
 If I want you to {insert objective}, what information should I provide? Can you create a template for a prompt that would allow me to give you the right info you need for {insert objective}?
 ```
 
-![](/images/we-eat-robots/prompt-templates-from-2023/790aa429-d699-4636-8cb5-baf9ba45487c_1344x896.jpg)
+![Woman in a white robe standing on a glowing tile surrounded by holographic sparring figures](/images/we-eat-robots/prompt-templates-from-2023/790aa429-d699-4636-8cb5-baf9ba45487c_1344x896.jpg)
 
 ### The holy grail of Jiu-jitsu prompting: Reverse engineering a prompt from any output
 
@@ -1294,7 +1294,7 @@ health behavior change 40 3600
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 15 May 2023.
 
-![](/images/we-eat-robots/prompt-templates-from-2023/0339a604-128f-4958-b8f8-54dea3611e0b_1344x896.jpg)
+![Carved white figurine holding up a small gold nugget to a blurred human face](/images/we-eat-robots/prompt-templates-from-2023/0339a604-128f-4958-b8f8-54dea3611e0b_1344x896.jpg)
 
 Working with AIs like ChatGPT often seems like a search for the perfect prompt—a magic command to solve a problem with just one instruction.
 
@@ -1352,7 +1352,7 @@ Adding this sentence is critical if you want to avoid the AI using patterns or i
 
 *⚠️ Traces of previous interactions sometimes remain even after you’ve used or included this command. Start a new chat in the left column if you want to be 100% sure ChatGPT doesn’t refer to any info from previous conversations.*
 
-![](/images/we-eat-robots/prompt-templates-from-2023/cac57677-ba92-40c1-8431-69af577f2524_2554x1222.jpg)
+![ChatGPT window with pixelated conversations and the New chat button at the top of the left column](/images/we-eat-robots/prompt-templates-from-2023/cac57677-ba92-40c1-8431-69af577f2524_2554x1222.jpg)
 
 #### Is the AI familiar with *X*?
 
@@ -1388,7 +1388,7 @@ You don't have to rewrite the entire text, just list the changes you’ve made.
 
 This will only give me an overview of suggested changes, like in the example below:
 
-![](/images/we-eat-robots/prompt-templates-from-2023/5382990a-8c39-4514-a8a5-a574d479f8e3_1462x1146.jpg)
+![ChatGPT listing six minor wording suggestions for a procedure instead of rewriting the whole text](/images/we-eat-robots/prompt-templates-from-2023/5382990a-8c39-4514-a8a5-a574d479f8e3_1462x1146.jpg)
 
 #### Making the AI explain its actions
 
@@ -1442,7 +1442,7 @@ This is a bit over the top. Can you find a nice middle ground between the origin
 
 Here’s an example of such an interaction:
 
-![](/images/we-eat-robots/prompt-templates-from-2023/aa3ef95c-3565-49e5-9199-fee14aeb9b29_1448x2724.png)
+![ChatGPT writing a bland paragraph on surveillance capitalism, spicing it up, then finding a middle ground](/images/we-eat-robots/prompt-templates-from-2023/aa3ef95c-3565-49e5-9199-fee14aeb9b29_1448x2724.png)
 
 #### Tweak text by increasing *X* with *Y*%
 
@@ -1479,7 +1479,7 @@ In the text below, does "{insert sentence or word(s) from that text}" work, or i
 
 Below is an example of the type of response you can expect when using this command. 🤩
 
-![](/images/we-eat-robots/prompt-templates-from-2023/7a5a437a-092a-4d5d-8964-e06aa1729b0f_1068x844.png)
+![ChatGPT flagging the word push in a sentence as ambiguous and suggesting a clearer alternative](/images/we-eat-robots/prompt-templates-from-2023/7a5a437a-092a-4d5d-8964-e06aa1729b0f_1068x844.png)
 
 #### Word replacement: Find alternative words
 
@@ -1527,7 +1527,7 @@ You can also ask it to use a specific styling, like markdown language:
 Please write your response in markdown language.
 ```
 
-![](/images/we-eat-robots/prompt-templates-from-2023/cc073c4e-a2e4-4119-a3da-22bdcfdcf630_4036x793.jpg)
+![Three ChatGPT outlines on consumer culture: plain text, formatted with headings and bullets, and Markdown code](/images/we-eat-robots/prompt-templates-from-2023/cc073c4e-a2e4-4119-a3da-22bdcfdcf630_4036x793.jpg)
 
 *Click the image for a larger version that shows the different styles you can ask ChatGPT to apply to its outputs.*
 
@@ -1556,7 +1556,7 @@ Here’s one I use often:
 Here’s a list of {insert topic}. These items will all be H3 sections in an article. Can you organize them in relevant, topical H2 sections in a way that's MECE?
 ```
 
-![](/images/we-eat-robots/prompt-templates-from-2023/e2d3e4d4-d87c-4ad5-abfe-209e496ab06b_704x1430.png)
+![Training routines grouped under four H2 headings: strength, cardiovascular, flexibility and balance, and specialized](/images/we-eat-robots/prompt-templates-from-2023/e2d3e4d4-d87c-4ad5-abfe-209e496ab06b_704x1430.png)
 
 *Example output of asking the AI to organize a list of training routines with the MECE command.*
 
@@ -1594,7 +1594,7 @@ You can also get a summary of the most essential point of a text by only saying:
 Please BLUF the text below.
 ```
 
-![](/images/we-eat-robots/prompt-templates-from-2023/715c129b-4868-41e2-86f9-a0c64b99ff4d_4406x1518.jpg)
+![Three ChatGPT texts on King Willem-Alexander's ruling style, each shorter and more direct than the one before](/images/we-eat-robots/prompt-templates-from-2023/715c129b-4868-41e2-86f9-a0c64b99ff4d_4406x1518.jpg)
 
 *Click the image for a larger version. On the left is a text that doesn’t follow the BLUF principle. In the middle is a version resulting from the first command, and on the right is the output of “Please BLUF the text below.”*
 

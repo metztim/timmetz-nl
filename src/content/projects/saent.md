@@ -4,6 +4,8 @@ description: "Productivity startup: a physical button and software for focused w
 status: completed
 role: "Co-founder & Product Manager"
 startDate: 2014-11-01
+# Year only: Tim gave 2025 as the end year, no month.
+endDate: 2025-06-01
 tags: ["hardware", "productivity", "startup"]
 sortOrder: 1
 relatedWork: ["saent"]

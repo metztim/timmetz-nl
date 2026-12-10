@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/a849e1e7e0e5c44756d6b347.jpg)
+![Man in a dark sweater seated at a round table in a hotel suite, with another man standing by the door behind him](/images/medium/a849e1e7e0e5c44756d6b347.jpg)
 
 Moment suprême… Me: “I need 100.000 euros.”\
 Investor: “What will I get for that?”\
@@ -65,7 +65,7 @@ Whether that’s a good deal or a bad deal and for whom, we’ll find out later.
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

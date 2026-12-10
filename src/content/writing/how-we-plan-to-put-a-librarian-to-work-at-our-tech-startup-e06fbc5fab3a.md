@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *Saent is a technology startup. We build hardware and software and have a distributed team located all over the world. And today we put up* [*a job vacancy notice*](http://authjo.bz/j/24390) *for a librarian. Let me explain why.*
 
-![](/images/medium/03b98a5e804788629f229bfe.jpg)
+![People lining up with books at a library information desk, served by a smiling librarian](/images/medium/03b98a5e804788629f229bfe.jpg)
 
 If you know someone like the woman on the right in this picture, we’d love to hear from you at join@saent.com.
 
@@ -47,7 +47,7 @@ Who’s ideally suitable to take on these tasks? You guessed it, a *librarian*.
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

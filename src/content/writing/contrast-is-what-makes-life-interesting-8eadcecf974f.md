@@ -9,7 +9,7 @@ tags: ["medium"]
 
 Within a matter of 24 hours, my wife and I have gone from relative luxury (a 6 day stay at the Hyatt Regency in Hong Kong) to relative poverty (staying in her hometown in the very rural Chinese countryside). The Hyatt had a hypermodern, 24 hour gym; her parental home literally has a hole in the earth for a toilet (see below picture).
 
-![](/images/medium/2c2fa18c4a721b5c9123cede.jpg)
+![Man with his pants down, censored by a black circle, at a squat toilet in a mud-walled outhouse in rural China](/images/medium/2c2fa18c4a721b5c9123cede.jpg)
 
 There are also large, flying insects on this toilet. I’m discovering one behind me, right at this moment.
 

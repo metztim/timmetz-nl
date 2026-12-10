@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/6689e64e13dc"
 tags: ["medium"]
 ---
 
-![](/images/medium/974951dc09dd8f6e5bacde63.jpg)
+![Brown paper origami gorilla standing on a blue-gray background](/images/medium/974951dc09dd8f6e5bacde63.jpg)
 
 *Post #2, 2014.10.08 | Prologue*
 

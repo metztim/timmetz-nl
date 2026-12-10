@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/f7373a72c586c0e1893d5870.webp)
+![Collage of photos of Tim at work over the years, from a Playboy TV booth and a team photo in China to tired selfies](/images/medium/f7373a72c586c0e1893d5870.webp)
 
 Putting a face to a struggle: moments of struggle from my career. Notice that sometimes The Struggle is obvious on the outside (bottom right), while sometimes it’s not (left top).
 
@@ -63,7 +63,7 @@ So remember, dear fellow entrepreneurs and readers: *The Struggle* is real, but 
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

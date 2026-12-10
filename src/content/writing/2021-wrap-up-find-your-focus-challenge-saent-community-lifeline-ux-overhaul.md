@@ -14,7 +14,7 @@ As some of you might remember, we launched Find Your Focus as a course many year
 
 I was surprised by how relevant all the materials still are today when I recently revisited the eBook and videos.
 
-![](/images/saent/2021-wrap-up-find-your-focus-challenge-saent-community-lifeline-ux-overhaul/61c34afc35a4b5783d2ee81e_imgs-2Fapp-2Ftimmetz-2FdB9yQCkMhX.webp)
+![Find Your Focus 10-day course book cover beside a laptop showing a Lifeline weekly timeline](/images/saent/2021-wrap-up-find-your-focus-challenge-saent-community-lifeline-ux-overhaul/61c34afc35a4b5783d2ee81e_imgs-2Fapp-2Ftimmetz-2FdB9yQCkMhX.webp)
 
 If you're looking for something to read during the holidays, a new year's resolution, or both, head over to [this page on the Saent blog](/find-your-focus-book) for more info and **immediate, free access to the Find Your Focus eBook.**
 
@@ -26,17 +26,17 @@ Our products are just one manifestation of that view, our content another, and *
 
 Now we've found a great solution in Circle, a community platform for creators. We've been setting up our community there over the past month **to create a space for inspiring each other on a shared journey to live more fulfilling, meaningful, and creative lives.**
 
-We've moved all [Lifeline support content](https://community.saent.com/c/knowledge-base/) to the community already. Besides that, we're launching sections for:
+We've moved all Lifeline support content to the community already. Besides that, we're launching sections for:
 
--   [💪 **Weekly workflow experiments and DIY challenges**](https://community.saent.com/c/diy-challenges/) to join or create yourself to inspire others or get support from them.
--   🎯 [**Saent-run challenges**](https://community.saent.com/c/find-your-focus-challenge-1/), like the Find Your Focus one we're running in January. We'll launch more of these themed challenges in 2022 and aim to integrate some of them more fully into the Lifeline app experience.
--   📚️ [**Inspiration & wisdom**](https://community.saent.com/s/inspiration/) is a place to discuss articles from the Saent blog and share other interesting articles, books, podcasts, and tools you've come across.
+-   💪 **Weekly workflow experiments and DIY challenges** to join or create yourself to inspire others or get support from them.
+-   🎯 **Saent-run challenges**, like the Find Your Focus one we're running in January. We'll launch more of these themed challenges in 2022 and aim to integrate some of them more fully into the Lifeline app experience.
+-   📚️ **Inspiration & wisdom** is a place to discuss articles from the Saent blog and share other interesting articles, books, podcasts, and tools you've come across.
 
 There's still work to do, and we're not doing a big push to our entire mailing list of 8,000 people until after the Find Your Focus challenge. But we'd love to see you around already while we fill up the sections and finalize the structure.
 
-**An easy way to start and get some value out of the community is to head over to the** [**💪 DIY challenges**](https://community.saent.com/c/diy-challenges/) **section or** [**😇 Articles by Saent**](https://community.saent.com/c/saent-articles/)**.** Select "Join space" and register for the community with your email. You'll then receive an email notification from the community whenever we share a workflow experiment, challenge, or new Saent blog article.
+**An easy way to start and get some value out of the community is to head over to the** **💪 DIY challenges** **section or** **😇 Articles by Saent****.** Select "Join space" and register for the community with your email. You'll then receive an email notification from the community whenever we share a workflow experiment, challenge, or new Saent blog article.
 
-![](/images/saent/2021-wrap-up-find-your-focus-challenge-saent-community-lifeline-ux-overhaul/61c34afd9281cd4ed399d513_imgs-2Fapp-2Ftimmetz-2FaE4fYQgn04.webp)
+![Saent community home page, then a click on DIY challenges in the sidebar and on its Join space button](/images/saent/2021-wrap-up-find-your-focus-challenge-saent-community-lifeline-ux-overhaul/61c34afd9281cd4ed399d513_imgs-2Fapp-2Ftimmetz-2FaE4fYQgn04.webp)
 
 ## 👩‍🎨 Lifeline UX overhaul: your feedback by survey or interview
 

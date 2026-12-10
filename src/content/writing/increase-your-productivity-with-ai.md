@@ -13,7 +13,7 @@ For this article, we’ll stay on the intriguing side of things and deal with th
 
 **The good news is that AI can help increase your productivity without much technological wizardry.** The current tools are already sophisticated enough that you can talk to them as you’d talk to anyone else, and they’ll understand what you want to do. *(Also see: [Prompt templates are overrated.](/writing/mastering-ai-prompting-shu-ha-ri-framework/))*
 
-![](/images/we-eat-robots/increase-your-productivity-with-ai/014a1012-834b-49cb-b06a-bc876df2f286_1792x1024.jpg)
+![Open metal briefcase on a desk holding a small robot, a tablet, and glowing screens](/images/we-eat-robots/increase-your-productivity-with-ai/014a1012-834b-49cb-b06a-bc876df2f286_1792x1024.jpg)
 
 Still, there are some fundamentals and practices that will improve your results and productivity:
 
@@ -81,7 +81,7 @@ The solution? **Create a simple system to store and organize your AI prompts.** 
 
 Within tools like ChatGPT and Claude, mark conversations you often return to with emojis. That way, you can quickly find them instead of searching through a wall of text.
 
-![](/images/we-eat-robots/increase-your-productivity-with-ai/3093da3d-383b-48af-8c44-f41c5889a396_1266x1532.png)
+![Claude conversation list with most titles pixelated and several marked with magnifying glass and memo emojis](/images/we-eat-robots/increase-your-productivity-with-ai/3093da3d-383b-48af-8c44-f41c5889a396_1266x1532.png)
 
 *I use different emojis for different types of tasks and conversations. For example, the 📝 indicates an article I’m working on.*
 
@@ -125,7 +125,7 @@ For example, Gregory Shove[, CEO at Section](https://www.linkedin.com/posts/greg
 
 The key is to identify the pain points in your workflow and experiment with different AI solutions until you find the ones that make the most significant difference in your productivity.
 
-![](/images/we-eat-robots/increase-your-productivity-with-ai/df55d6b4-c50c-4281-bb59-55e62435d4d4_1141x927.jpg)
+![xkcd table of how long you can spend making a routine task faster, by time saved and how often you do it](/images/we-eat-robots/increase-your-productivity-with-ai/df55d6b4-c50c-4281-bb59-55e62435d4d4_1141x927.jpg)
 
 *This overview from [Is It Worth the Time?](https://xkcd.com/1205/) shows when the time invested in making a task more efficient pays off. AI dramatically changes the stakes because the potential to shave off large amounts of time has increased exponentially.*
 

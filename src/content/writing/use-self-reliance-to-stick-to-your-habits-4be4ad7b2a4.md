@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/use-self-reliance-to-stick-to-your-habit
 tags: ["medium"]
 ---
 
-![](/images/medium/2369107d9fde1cd21cc5de65.jpg)
+![Hiker standing alone on a rocky peak overlooking misty mountain ridges at sunrise](/images/medium/2369107d9fde1cd21cc5de65.jpg)
 
 I recently started thinking about the external conditions I take as “requirements” to get certain things done. I know that sounds a bit vague, so here are some examples from my life:
 

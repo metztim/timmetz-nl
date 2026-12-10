@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *Our product to help you focus and be less distracted is now ~90% funded on Indiegogo, with 18 days left! It would be great if you can help us get to 100%. In exchange, we’ll give you tons of free stuff…*
 
-![](/images/medium/18b15802b102698a42a30f82.webp)
+![Hand pressing the white Saent button on a desk next to a laptop](/images/medium/18b15802b102698a42a30f82.webp)
 
 [Earn a free Saent](http://www.saent.co/referral/) by referring friends.
 

@@ -39,7 +39,7 @@ So you send a half-assed response.
 
 The message moves neither the conversation nor your relation in any meaningful direction. But hey, it _keeps the conversation going_.
 
-![https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Ftimmetz%2FN1pobwx3bX.png?alt=media&token=f1d96406-bafd-42a8-a00c-402e985d29d1](/images/saent/social-larping-substance-over-speed/63c109febfc4cdafa9898f34_imgs-2Fapp-2Ftimmetz-2FN1pobwx3bX.webp)
+![Man with closed eyes engulfed by a swarm of red notification icons, a phone held in his mouth](/images/saent/social-larping-substance-over-speed/63c109febfc4cdafa9898f34_imgs-2Fapp-2Ftimmetz-2FN1pobwx3bX.webp)
 
 ## Counter sLARPing with substance over speed
 
@@ -83,7 +83,7 @@ An interesting person you talked with at a party.
 
 We sLARK our way through too many message threads, keeping the conversation going, but for what purpose?
 
-![https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Ftimmetz%2FumsmW0JK7w.09.12%402x.png?alt=media&token=184b783b-ffee-43a9-97b7-aa7a0716be90](/images/saent/social-larping-substance-over-speed/63c109fd75ef4fbf0266997a_imgs-2Fapp-2Ftimmetz-2FumsmW0JK7w.09.12-402x.webp)
+![WhatsApp chat where a weekend meetup is put off to later, ending with Let's keep in touch](/images/saent/social-larping-substance-over-speed/63c109fd75ef4fbf0266997a_imgs-2Fapp-2Ftimmetz-2FumsmW0JK7w.09.12-402x.webp)
 
 Don't resent yourself or others for being slow in responding—or not keeping in touch. Appreciate you didn't sLARP each other.
 

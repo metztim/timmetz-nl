@@ -11,7 +11,7 @@ tags: ["medium"]
 
 While slightly exaggerated, this does reflect what the book comes down to. *Emergence* takes examples from ant colonies, cities, and online communities, to explain how this concept works.
 
-![](/images/medium/073636f6a35e74c6d507a06b.webp)
+![Blue cover of Emergence by Steven Johnson, with the title picked out in red letters from a grid of letter tiles](/images/medium/073636f6a35e74c6d507a06b.webp)
 
 [Emergence](http://amzn.to/2htbygw) book cover
 

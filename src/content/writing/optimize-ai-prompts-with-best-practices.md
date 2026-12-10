@@ -12,7 +12,7 @@ When I sat down to update the [About page](https://www.weeatrobots.com/about) fo
 
 **The internet has how-tos and tips for every task, job, or challenge imaginable. AI tools allow you to synthesize and ingest this knowledge into your work.**
 
-![](/images/we-eat-robots/optimize-ai-prompts-with-best-practices/50fd5b4f-fff0-4702-95df-3d8aadd39898_1792x1024.jpg)
+![Person typing at a computer while dozens of figures and speech bubbles stream out of the screen](/images/we-eat-robots/optimize-ai-prompts-with-best-practices/50fd5b4f-fff0-4702-95df-3d8aadd39898_1792x1024.jpg)
 
 This approach works for anything—creating a lesson plan, preparing for a job interview, making a workout plan—and takes just three steps. I'll walk you through them now, using my *We Eat Robots* Substack About page as an example.
 
@@ -24,7 +24,7 @@ A more powerful option is to use [Perplexity](https://perplexity.ai). Perplexity
 
 Both approaches work, but the Perplexity one is much, much faster.
 
-![](/images/we-eat-robots/optimize-ai-prompts-with-best-practices/2a2a0683-fe33-42a7-a063-823b80b03fed_1998x1396.jpg)
+![Perplexity Pro Search on writing a Substack About page, with sources above a bulleted answer](/images/we-eat-robots/optimize-ai-prompts-with-best-practices/2a2a0683-fe33-42a7-a063-823b80b03fed_1998x1396.jpg)
 
 *Perplexity’s synthesized answer from 16 sources on best practices and tips for writing a Substack About page.*
 

@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/a7ff7f5eecb270da96a4e16d.webp)
+![White Saent button with the Saent logo embossed in the center and a glowing blue halo](/images/medium/a7ff7f5eecb270da96a4e16d.webp)
 
 Brands usually feature their logos prominently on their products. Apple’s apple on their laptop covers. T-shirts with gigantic Nike swooshes. Mercedes cars and their [*standing star*](http://www.discountsnowing.com/wp-content/uploads/2015/03/Mercedes-Benz-Chrome-Standing-Star-Emblem-for-C-Class-E-Class-and-S-Class-0.jpg) hood emblem. And of course, millions of people toting designer handbags from the likes of Louis Vuitton or Coach, covered in tiny logo letters.
 
@@ -27,7 +27,7 @@ Naturally, we also slapped the Saent logo on top of our button. We didn’t even
 
 We are going to great lengths to truly serve the interest of our users; later this year, in our software, you will even have full control over in which part of the world your data will be stored. That same data can also be downloaded and deleted at all times, and data collection can be completely switched off (though that will cause certain personalization features to be disabled). We’re certainly not going to have any third-party advertising in the app, *and* we are considering turning Saent into a [*Benefit corporation*](https://en.wikipedia.org/wiki/Benefit_corporation) (or something similar), with a constitution to enshrine our ideas about treating our customers, employees and the world the right way.
 
-![](/images/medium/a055bbeb443dd27680fbdb06.webp)
+![Plain white round button with no markings, seen from above on a gray stone surface](/images/medium/a055bbeb443dd27680fbdb06.webp)
 
 *Here is the new, logo-less Saent button, switched off. When in use, the light halo will still be there, don’t worry!*
 
@@ -37,7 +37,7 @@ We are going to great lengths to truly serve the interest of our users; later th
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

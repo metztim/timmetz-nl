@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/awkward-shorts/the-girl-in-the-shop-e64a88c3667d"
 tags: ["medium"]
 ---
 
-![](/images/medium/6d42f81db378b8b9ac2af723.jpg)
+![Red oval OPEN sign hanging on chains in a shop window](/images/medium/6d42f81db378b8b9ac2af723.jpg)
 
 I dread the sound. Not that it’s particularly unpleasant. It just does what it’s supposed to do. “He entered,” it always seems to announce rather matter-of-factly. Still it gets to me, for it marks the starting point, blows my cover. No opportunity to enter gracefully, unnoticed. No chance to think, get used to my surroundings. “Find my bearings,” as my old man would have said. All gone, with that one sound.
 

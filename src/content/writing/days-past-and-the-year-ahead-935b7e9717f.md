@@ -17,7 +17,7 @@ When you’re not learning anything new, not trying out a different way of doing
 
 Part of the solution lies in *embracing change*, the way of the world. This doesn’t mean you need to completely overhaul your life every other day, nor that every new thing you try out should be a success and last forever. But come New Year’s, you want to be able to look back and realize you’ve learned something. For that, you’ll have to make some changes, big or small, and try out a few new things.
 
-![](/images/medium/a06afbcc614aedb52cd9592e.jpg)
+![Black and white photo of a cluttered work table with sketches, a laptop, glasses, a mug, and a Saent button prototype](/images/medium/a06afbcc614aedb52cd9592e.jpg)
 
 I’m a bit radical in this regard. My ideal year is one that unfolds completely different from the year before, even better if I have no idea what my life will look like one year from now. So far, I’ve mostly succeeded at this, and 2015 was no different…
 

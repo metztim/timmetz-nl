@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/9155068b276d9e336aee13ea.webp)
+![Product Hunt newsletter email about hoverboards, wakeboards, and unicycles, with a still of a sneaker on a hoverboard](/images/medium/9155068b276d9e336aee13ea.webp)
 
 Episode from the daily thriller called Product Hunt.
 
@@ -19,7 +19,7 @@ It’s not that I necessarily think a competitor coming out with a similar (or, 
 
 It signals the market is ready, as opposed to launching something too early. Then there’s the factor of execution, which can be summed up like this:
 
-![](/images/medium/35eaf0bf265389b0fa6feb5f.webp)
+![Illustration of Idea times Execution equals Business, scoring ideas from -1 to 20 and execution from $1 to $10,000,000](/images/medium/35eaf0bf265389b0fa6feb5f.webp)
 
 It seems the idea for this formula comes from [Derek Sivers](http://sivers.org/multiply), while [Crew](https://pickcrew.com/how-to-build-an-online-business/idea-vs-execution/) turned it into this nice illustration.
 
@@ -49,7 +49,7 @@ But as I’m writing this, I realise I’m fooling myself. Rather to have a *kno
 
 So here’s to you, my currently unknown competitor. I look forward to meeting some day in the future, to engage in a fierce competition based on execution!
 
-![](/images/medium/29feb8676c98ea2cab231630.jpg)
+![LinkedIn feed showing the article Latest Tech Trend: Products to Reduce Distraction and Boost Willpower by Nir Eyal](/images/medium/29feb8676c98ea2cab231630.jpg)
 
 This clearly isn’t Product Hunt, but provided a similar shock when [my friend Jaap](http://cn.linkedin.com/in/jaapvanetten) sent this through. Author Nir Eyal [uses almost exactly the same headline](https://www.linkedin.com/pulse/latest-tech-trend-products-reduce-distraction-boost-willpower-eyal) as we had on our product landing page.
 
@@ -59,7 +59,7 @@ This clearly isn’t Product Hunt, but provided a similar shock when [my friend 
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

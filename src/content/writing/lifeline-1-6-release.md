@@ -14,7 +14,7 @@ Now, you can enjoy a sleek, modern design that's visually appealing _and_ easier
 
 We've eliminated several annoying and confusing pop-ups and cleaned up the taskbar menu.
 
-![](/images/saent/lifeline-1-6-release/6430e0c052a859b6365737b1_04-Calendar-Integration.webp)
+![Lifeline Pro features: calendar integration showing a Daily Standup meeting and a meeting timer with an Extend option](/images/saent/lifeline-1-6-release/6430e0c052a859b6365737b1_04-Calendar-Integration.webp)
 
 ### What’s next?
 
@@ -22,10 +22,10 @@ You may still find some parts of the user experience (UX) that require a fresh l
 
 Currently, when you have the auto-launch feature enabled, Lifeline displays the session launch panel when you’ve been working for a while without starting a session.
 
-![](/images/saent/lifeline-1-6-release/6430e111d5e91942e33f1328_Lifeline-activity-detected.webp)
+![Small notification below the Lifeline menu bar icon reading Activity detected by Lifeline](/images/saent/lifeline-1-6-release/6430e111d5e91942e33f1328_Lifeline-activity-detected.webp)
 
 We’ll improve this experience in the next update. You’ll get a short notification similar to the one above. After this gentle reminder, Lifeline will open a launch panel with a snooze function.
 
-![](/images/saent/lifeline-1-6-release/6430e14298764df25dd6a608_Lifeline-auto-launch-snooze.webp)
+![Lifeline launch panel with a Snooze menu to pause auto-launch for 15 minutes, 1 hour, 3 hours, or until tomorrow](/images/saent/lifeline-1-6-release/6430e14298764df25dd6a608_Lifeline-auto-launch-snooze.webp)
 
 We hope you'll like this new UX as much as we do. We're constantly improving Lifeline, and your feedback is helpful to us. If you have questions, ideas, or suggestions, please [let us know](https://twitter.com/getsaent). We'd love to hear from you!

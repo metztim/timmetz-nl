@@ -51,7 +51,7 @@ The 🍅s add up, all spent working on your goal. But what happens outside of th
 
 -   You miraculously find time for more than one tomato on some days.
 
-![](/images/saent/pomodoro-power-one-daily-tomato-goal/63dfefd8e1b449c2f53d6dea_Untitled-1-.webp)
+![Woman with a knife reaching for flying tomatoes inside a circle lined with tomatoes](/images/saent/pomodoro-power-one-daily-tomato-goal/63dfefd8e1b449c2f53d6dea_Untitled-1-.webp)
 
 ## How to unleash the power of a daily Pomodoro
 
@@ -97,7 +97,7 @@ What's the dream, ambition, project, or goal you've put off for too long?
 
 Commit one daily tomato for the coming month, starting today.
 
-[Share your goal with the community](https://community.saent.com/c/diy-challenges/one-daily-tomato-challenge), or tell me [on Twitter](https://twitter.com/timmetz). We can discuss how to overcome obstacles or give support when you've missed a day and need some motivation.
+Share your goal with the community, or tell me [on Twitter](https://twitter.com/timmetz). We can discuss how to overcome obstacles or give support when you've missed a day and need some motivation.
 
 Give it a try, and experience the power of Pomodoro for yourself. 🚀
 

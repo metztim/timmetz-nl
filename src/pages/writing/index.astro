@@ -40,6 +40,12 @@ function formatDate(date: Date): string {
   const d = String(date.getDate()).padStart(2, "0");
   return `${m}.${d}`;
 }
+
+// A refreshed article keeps its original date; the list adds when it was refreshed.
+function formatRefreshed(published: Date, updated: Date): string {
+  const sameYear = published.getFullYear() === updated.getFullYear();
+  return sameYear ? formatDate(updated) : `${updated.getFullYear()}.${formatDate(updated)}`;
+}
 ---
 
 <Base title="Writing" description="Articles on productivity, AI, startups, and building software.">
@@ -90,6 +96,11 @@ function formatDate(date: Date): string {
               <span class="entry-title">
                 {post.data.title}
                 {isExternal && <span class="external-indicator" aria-label="External link">&#8599;</span>}
+                {post.data.updatedDate && (
+                  <span class="entry-refreshed">
+                    refreshed <time datetime={post.data.updatedDate.toISOString()}>{formatRefreshed(post.data.pubDate, post.data.updatedDate)}</time>
+                  </span>
+                )}
               </span>
               <time class="entry-date" datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
             </a>
@@ -241,6 +252,15 @@ function formatDate(date: Date): string {
     font-size: 12px;
     color: var(--color-text-muted);
     margin-left: 0.25rem;
+  }
+
+  .entry-refreshed {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--color-text-muted);
+    margin-left: 0.5rem;
+    white-space: nowrap;
   }
 
   .entry-date {

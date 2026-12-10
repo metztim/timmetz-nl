@@ -7,7 +7,7 @@ tags: ["saent"]
 mediumUrl: "https://medium.com/en-route-to-saenthood/saents-mission-and-lifeline-s-ux-overhaul-what-do-you-think-c28a2bece764"
 ---
 
-We're embarking on a critical new phase for Saent, and I'll involve you at every step by sharing regular updates here on the blog and in the [Saent community](https://community.saent.com).
+We're embarking on a critical new phase for Saent, and I'll involve you at every step by sharing regular updates here on the blog and in the Saent community.
 
 We're about to overhaul Lifeline's user experience (UX). Such a project matters if you're already using our app. But the impact of this undertaking reaches beyond Lifeline and touches all aspects of Saent.
 
@@ -41,7 +41,7 @@ No one ever produced a great work without these three elements. Or, put differen
 
 If you need an economic justification for this vision, here's one: In the future of work, individuals, teams, and companies that can consistently reach peak creativity will create the most value for themselves and others. As a bonus, they'll do so in a way that's more fulfilling and healthier than those who don't.
 
-![](/images/saent/saent-mission-post/Pk9DQmQpfPj-rNLCKuCIPv3x5GHnloznDcGq6Jfg1GUSzAetpUSWpww_cNjkQVTc2uFFDB3h9ZSyznwbFI6zGqhcurfNnrm14P9SMUo0A_sdUs2Wcg7W.webp)
+![Swirling trails of light over a rooftop at dusk under a starry sky](/images/saent/saent-mission-post/Pk9DQmQpfPj-rNLCKuCIPv3x5GHnloznDcGq6Jfg1GUSzAetpUSWpww_cNjkQVTc2uFFDB3h9ZSyznwbFI6zGqhcurfNnrm14P9SMUo0A_sdUs2Wcg7W.webp)
 
 _Photo by_ [_Federico Beccari_](https://unsplash.com/@federize?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) _on_ [_Unsplash_](https://unsplash.com/s/photos/energy?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
 
@@ -74,7 +74,7 @@ Sadly, that's precisely the situation for most creators, especially since the gl
 
 When you live together with a ravenous beast 24/7 (thanks, smartphone!), you have **no rest EVER**, and **all other areas of your life die** a slow and sure death.
 
-![](/images/saent/saent-mission-post/iK8vIbWrQsWJAs1pAfbyJBemdwE-ylDp3a1aaabzjFwlH31nzFYOJCNC6ggpoKy_QGpBfc0fWPYet7F1enLJS4ent4Ji6rZc66bd7j4Z6_2cWt58UDwx.webp)
+![Snarling wolf baring its teeth against a dark background](/images/saent/saent-mission-post/iK8vIbWrQsWJAs1pAfbyJBemdwE-ylDp3a1aaabzjFwlH31nzFYOJCNC6ggpoKy_QGpBfc0fWPYet7F1enLJS4ent4Ji6rZc66bd7j4Z6_2cWt58UDwx.webp)
 
 _Photo by_ [_Philipp Pilz_](https://unsplash.com/@buchstabenhausen?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) _on_ [_Unsplash_](https://unsplash.com/s/photos/beast?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
 
@@ -140,7 +140,7 @@ Saent is not:
 
 ## **Our mission - the change we want to see if we succeed**
 
-![](/images/saent/saent-mission-post/e9HkAbPJg8x8dybfD8pYrwgQNK6FinHyNfgpm0AlkJutlunTIR4L1PF-v6uvM3qYqg2RQ7MwMP_Urb-ker8t9sele7UZ1OW5OxAIkVDu2OG-ZR1gbV2q.webp)
+![Two pie charts: success measured by salary and job title, versus one that adds health, free time, and liking your work](/images/saent/saent-mission-post/e9HkAbPJg8x8dybfD8pYrwgQNK6FinHyNfgpm0AlkJutlunTIR4L1PF-v6uvM3qYqg2RQ7MwMP_Urb-ker8t9sele7UZ1OW5OxAIkVDu2OG-ZR1gbV2q.webp)
 
 We're taking a stand against busyness and growth as the main priorities and badges of honor for knowledge workers and creators specifically. Productivity is a means to an end, not the end.
 

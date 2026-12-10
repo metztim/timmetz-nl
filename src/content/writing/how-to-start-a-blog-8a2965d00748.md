@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/8a2965d00748"
 tags: ["medium"]
 ---
 
-![](/images/medium/3f21777f22057af47d57c7a2.jpg)
+![Black and white view of a wide beach with a lone surfer walking from the waves and a couple holding hands](/images/medium/3f21777f22057af47d57c7a2.jpg)
 
 *Post #1, 2014.10.06 | Prologue*
 

@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
-![](/images/medium/43460986c34fa56ac0a0ba38.webp)
+![Browser at www.saent.com showing the headline This is Saent, a magic button that blocks distractions](/images/medium/43460986c34fa56ac0a0ba38.webp)
 
 The Saent website happily running on [Saent.com](http://saent.com).
 
@@ -63,4 +63,4 @@ I don’t agree with Graham your company name should be based exclusively on the
 
 [Visit saent.com](http://saent.com) to learn more about our magical button that helps you focus and live a more balanced life.
 
-![](/images/medium/5e7e73bb410719883f8e301a.webp)
+![White Saent button sitting on top of a white box printed with saent.com](/images/medium/5e7e73bb410719883f8e301a.webp)

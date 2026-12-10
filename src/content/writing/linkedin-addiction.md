@@ -14,7 +14,7 @@ I’ve already banned Instagram, Twitter, Slack, email, and LinkedIn apps from m
 
 Still, LinkedIn has lured me in over the past months by turning into a Facebook for grown-ups who want to indulge in professional liking, sharing, and humble-bragging.
 
-![](/images/saent/linkedin-addiction/61cc52d5cbf49c8529e85a05_LinkedIn_addiction_mid.webp)
+![Silhouette of a person working late at a desk with two glowing monitors and a desk lamp](/images/saent/linkedin-addiction/61cc52d5cbf49c8529e85a05_LinkedIn_addiction_mid.webp)
 
 ### Here’s how we'll kick our LinkedIn addiction
 

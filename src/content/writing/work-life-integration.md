@@ -143,7 +143,7 @@ In our age of _everything, all the time_, creating clear boundaries and some fri
 
 Setting boundaries goes hand in hand with **embracing downtime**. In a world that’s always on, we shouldn’t worry about being _more_ productive and connected. Instead, the risk is that we become _too_ productive and active, with every minute of the day accounted for, every waking moment optimized, any moment of “idleness” eliminated. Connectivity is our highway to infinite choice, so disconnecting is the easiest route to calmer lands.
 
-![](/images/saent/work-life-integration/60852d71db95582f66fa310a_7_living-with-worklife-integration_city.webp)
+![Highway curving along a bay at night toward a lit suspension bridge and city skyline](/images/saent/work-life-integration/60852d71db95582f66fa310a_7_living-with-worklife-integration_city.webp)
 
 _Source:_ [_Pixabay_](https://pixabay.com/users/algrin25-3538884/)
 

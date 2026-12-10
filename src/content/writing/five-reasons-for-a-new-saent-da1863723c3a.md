@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/five-reasons-for-a-new-saen
 tags: ["medium", "saent"]
 ---
 
-![](/images/medium/cd99b27d79615c03cd883bc4.jpg)
+![White arrow painted on dark paving stones, pointing straight ahead, in black and white](/images/medium/cd99b27d79615c03cd883bc4.jpg)
 
 If you’ve followed along over the past twelve months, [you’ve probably noticed](/writing/stay-human-the-future-of-saent-7cabee5cbee6) we’ve been struggling to keep [Saent](http://saent.com/) in the air. Amidst this struggle, we’ve asked ourselves: why should we continue Saent, and if so, how?
 

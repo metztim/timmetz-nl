@@ -17,7 +17,7 @@ tags: ["medium", "saent"]
 
 The product is a connected productivity device and companion software application. Using the controller on your desk, the Saent software can block distractions, track focused work time and enable you to work in sprints (like the Pomodoro technique). In addition, you get points for completed work sessions so you can compete with friends and colleagues.
 
-![](/images/medium/8c65431b1d13b0d37ee7fb0f.webp)
+![Hands typing on a laptop with the white Saent button on the desk in front of it](/images/medium/8c65431b1d13b0d37ee7fb0f.webp)
 
 I could rave on about it forever, but [the page on Indiegogo](http://igg.me/at/saent) has all the details (and a video!). Oh, and you can also get the device at an early-bird discount the first 24 hours…
 

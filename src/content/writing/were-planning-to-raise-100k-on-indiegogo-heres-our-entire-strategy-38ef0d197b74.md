@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *(UPDATE: Our Indiegogo campaign is over, but you can still order your Saent:* [*http://igg.me/at/saent*](http://igg.me/at/saent) *or you can* [*download the free app here*](http://download.saent.com/)*.*)
 
-![](/images/medium/8c65431b1d13b0d37ee7fb0f.webp)
+![Hands typing on a laptop with a low, rounded white Saent button on the desk in front of it](/images/medium/8c65431b1d13b0d37ee7fb0f.webp)
 
 The shape of the [Saent device](http://getsaent.com) is based on a drop of honey.
 
@@ -35,7 +35,7 @@ He goes on to define *bad* strategy:
 
 With these definitions in mind, we’ll lay out our approach for reaching our goal: **raising at least $100,000 for** [**our upcoming product**](https://saent.com) **through crowdfunding.**
 
-![](/images/medium/abe46a335b78956195429b84.jpg)
+![Hands typing on a MacBook while the other hand presses the glowing Saent button on a marble desk](/images/medium/abe46a335b78956195429b84.jpg)
 
 A top down shot of the Saent productivity hardware and software in action.
 
@@ -65,7 +65,7 @@ Though we don’t have any best-selling authors on board to assist us, we do hav
 3. **Seed investment:** we were lucky enough to [convince an angel investor](/writing/en-route-to-saenthood-9-the-money-42a2a9e8f2a3) of the potential of Saent early on. This allowed us, amongst other things, to bring onboard a [Growth Hacker](https://www.linkedin.com/in/stephenmlevin), embark on a promotional and research [trip through the USA](/writing/en-route-to-saenthood-14-a-big-mistake-5f12cce0c32f) and have a huge head start on product and software development in advance of launching our campaign.
 4. **Personal networks:** several of us have pretty vast personal networks. According to the [six degrees of separation theory](http://en.wikipedia.org/wiki/Six_degrees_of_separation), we should be be able to reach a substantial part of our relevant target audience (see below) with a perfectly executed referral campaign.
 
-![](/images/medium/1db08b79cd986a9406db963e.jpg)
+![Indiegogo reception desk with a pink logo wall and the slogan Together do anything, people working behind it](/images/medium/1db08b79cd986a9406db963e.jpg)
 
 The Indiegogo offices in San Francisco (USA), where we further discussed our partnership.
 
@@ -110,7 +110,7 @@ From the product research we conducted over the past few months, two groups rate
 1. **Remote workers:** people who do “work completed in an environment other than the employer workplace.” Because they’re by themselves, remote workers tend to struggle more with productivity issues: there’s no boss to impose schedules, nobody to check whether you’re drifting off to Facebook again, and of course there’s your house to clean. In case they have colleagues back in the office, they also have a strong need to show they’re not “slacking off.”
 2. **Startups:** (young) people in startups suddenly become much more aware of both time and money being scarce resources. They need an edge to compete and productivity is one important ingredient to do so. Entrepreneurs are generally also interested in new products and technology, as evident by the popularity of sites such as Product Hunt. This makes it an excellent target audience for our productivity hardware and software solution.
 
-![](/images/medium/128edf0832e74c396eb8f5ac.jpg)
+![Man presenting beside a projected Saent logo to people with laptops around a meeting table](/images/medium/128edf0832e74c396eb8f5ac.jpg)
 
 A meeting with the team in Vietnam to discuss the Saent software development.
 
@@ -158,7 +158,7 @@ Here are the different lines we tossed out:
 
 ** You can review our detailed traffic strategy plan for points 2 and 3 in* [*this Google Doc*](https://docs.google.com/document/d/1Zf7iVPW94L7l-VuP8Ai0Y6BFtiZQHmH1FSphysRQ2yM/edit?usp=sharing)*.*
 
-![](/images/medium/b5c4b55ea4e43c68aa93fd62.jpg)
+![Group sharing open pizza boxes on a rooftop terrace with city towers in the background](/images/medium/b5c4b55ea4e43c68aa93fd62.jpg)
 
 The first Beijing Remote Workers Meetup we organised together with Remotive.io
 
@@ -175,7 +175,7 @@ During the 30-day campaign, we should be riding the wave created pre-launch to h
 4. **Partnerships:** depending on how successful our campaign will be, we can reach out to other productivity apps and blogs to provide special packages and promotion. (In fact, this is something we’ve begun doing already as part of our guest post outreach from the pre-campaign strategy.) Our solution is made to encourage use of other apps, not replace any of them. By showing there is sufficient interest in what we’re doing, others might be willing to come onboard halfway through the campaign and do cross-promotion.
 5. **Commission:** for a handpicked group of growth hackers and marketers, we will provide a commission of $2.50 per sold device through their referrals. This program is not open to the general public but can help us drive growth in countries and segments we would otherwise not have access to.
 
-![](/images/medium/d0a6ed919263537143241499.jpg)
+![White Saent button in an open box with an orange insert, the embossed Saent lid beside it](/images/medium/d0a6ed919263537143241499.jpg)
 
 A Saent device ready and waitingto be [backed by you](http://getsaent.com)!
 
@@ -212,7 +212,7 @@ In the meantime, I’d love to hear your feedback, good and bad, as well as any 
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

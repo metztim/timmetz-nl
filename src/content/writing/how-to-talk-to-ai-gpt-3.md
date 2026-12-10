@@ -33,7 +33,7 @@ Before we dive in, here's how to read these templates:
 
 Now, let’s look at the Expert Generator in action. The image below shows an example—I have a question about making prompts for AI image generators.
 
-![https://userlist-production.s3.amazonaws.com/70b75ca9e1e481a5ee76c351b3d01f4cedfff9dcadf2bc88f735768a5e6ea6f9.jpg](/images/saent/how-to-talk-to-ai-gpt-3/63d26a35ab81019d58c0f228_70b75ca9e1e481a5ee76c351b3d01f4cedfff9dcadf2bc88f735768a5e6ea6f9.webp)
+![Expert Generator output that picks a technical art director as expert, who then lists six steps for image prompts](/images/saent/how-to-talk-to-ai-gpt-3/63d26a35ab81019d58c0f228_70b75ca9e1e481a5ee76c351b3d01f4cedfff9dcadf2bc88f735768a5e6ea6f9.webp)
 
 To recap what’s happening above: First, we use the AI to determine the qualifications needed to answer the question. Then, we ask the AI who has such expertise. Finally, we ask that expert our question.
 
@@ -49,7 +49,7 @@ To understand the importance of this last point, we need more background on how 
 
 When you give GPT-3 an assignment, it looks through all the data it's been trained on (45 terabytes of text, the equivalent of ~5.6 million books or ~10 million Wikipedia articles). It searches for patterns in that information to produce the output it believes is most likely correct or desired.
 
-![https://userlist-production.s3.amazonaws.com/ebc20bd4c1874de82bcc447d03d483bf506ec0f3e1ba25a92a176eec12432ffb.jpg](/images/saent/how-to-talk-to-ai-gpt-3/63d26a35cd22060c4ff3d161_ebc20bd4c1874de82bcc447d03d483bf506ec0f3e1ba25a92a176eec12432ffb.webp)
+![Two people in white looking up at a tall white sculpture with a curving orange opening](/images/saent/how-to-talk-to-ai-gpt-3/63d26a35cd22060c4ff3d161_ebc20bd4c1874de82bcc447d03d483bf506ec0f3e1ba25a92a176eec12432ffb.webp)
 
 Depending on your question, the AI might take a kind of average of different possible answers. That approach can give a satisfying result, but the outcome can also be bland (or even false).
 
@@ -65,7 +65,7 @@ In this second example, we have feedback from someone on a piece of text (like a
 
 Here’s the template:
 
-![https://userlist-production.s3.amazonaws.com/853d952c82a976aeda824cacf2036d1629d2680e14f7584e290923ed4bdd9533.jpg](/images/saent/how-to-talk-to-ai-gpt-3/63d26a37ab81014008c0f500_853d952c82a976aeda824cacf2036d1629d2680e14f7584e290923ed4bdd9533.webp)
+![Prompt template with placeholders for reader feedback and a newsletter draft, and two Start AI blocks for the outputs](/images/saent/how-to-talk-to-ai-gpt-3/63d26a37ab81014008c0f500_853d952c82a976aeda824cacf2036d1629d2680e14f7584e290923ed4bdd9533.webp)
 
 [_See this template in action here_](https://www.timmetz.nl/Improve-draft-email-or-article-based-on-reader-feedback-basic-e86e5d3b3c46451fa250581a7b15e4b8)_. Scroll down to the Example section to see a draft I wrote, the extensive comments someone sent me, and how GPT-3 does a great job summarizing that feedback and rewriting the newsletter._
 
@@ -117,7 +117,7 @@ To use these templates or make your own, go to [OpenAI's GPT-3 Playground](https
 
 Click the image below to watch a video where I explain these steps using the Expert Generator template as an example. 👇️
 
-[![https://userlist-production.s3.amazonaws.com/83a1e0019e7c5e28fb164c57910b2485fe0016bddfc335e44eb43903dd1047b3.jpg](/images/saent/how-to-talk-to-ai-gpt-3/63d26a37615efb0188da498c_83a1e0019e7c5e28fb164c57910b2485fe0016bddfc335e44eb43903dd1047b3.webp)](https://youtu.be/1v7XWYrQSdc)
+[![Video of the Expert Generator template in the OpenAI Playground answering how to train for a marathon, with Tim on webcam](/images/saent/how-to-talk-to-ai-gpt-3/63d26a37615efb0188da498c_83a1e0019e7c5e28fb164c57910b2485fe0016bddfc335e44eb43903dd1047b3.webp)](https://youtu.be/1v7XWYrQSdc)
 
 I hope you're now inspired to try out these templates and create your own AI machines.
 

@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *We’re about to ship the Saent button to the 1,000+ people who gave us the initial backing we needed to make Saent a reality and we’ve been* [*rolling the software beta out*](http://download.saent.com) *to hundreds of people over the past few months. These are important milestones in our journey, and it’s worth looking ahead to the future and shedding some light on our Saent vision.*
 
-![](/images/medium/c8dadec8bf8f6d49ef50b0f1.webp)
+![Banner reading Hi, I’m Saent! I’m here to help you do great work and live a better life, beside a laptop running the app](/images/medium/c8dadec8bf8f6d49ef50b0f1.webp)
 
 > *“If you don’t know where you’re going, you might not get there.”*
 
@@ -27,7 +27,7 @@ At its core, Saent is devoted to empowering people to live better lives. Not jus
 
 When you hear about a laborer in a far-away factory being replaced by robots, you might not blink an eye. But what happens when all Uber drivers get [replaced by self-driving cars](http://www.popsci.com/uber-powerful)? When [cashiers in your local supermarket disappear](https://en.wikipedia.org/wiki/Self-checkout)? When your lawyer friend gets [fired in favor of a robot](http://www.techinsider.io/joshua-browder-bot-for-parking-tickets-2016-2) with an encyclopedic knowledge of case law? When most [accountants lose their jobs](http://www.accountantsdaily.com.au/latest-news/17-news/8188-accounting-jobs-most-at-risk-from-automation-warns-pwc)? [Mid-level managers](https://hbr.org/2015/04/heres-how-managers-can-be-replaced-by-software)? [Junior designers](http://www.webdesignerdepot.com/2014/12/is-the-grid-a-better-web-designer-than-you/)? [Police officers](http://time.com/65021/robot-cop/)? [Journalists](https://www.technologyreview.com/s/533976/robot-journalist-finds-new-work-on-wall-street/)? [Soldiers](https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle)? [Truck drivers](https://next.ft.com/content/66eab950-fdb0-11e5-b5f5-070dca6d0a0d)? [Stock brokers](https://en.wikipedia.org/wiki/Algorithmic_trading)? You get the idea.
 
-![](/images/medium/8d2d3a8f35170b4bee5b26a6.webp)
+![Small white Google self-driving car on a road with a sensor dome on its roof](/images/medium/8d2d3a8f35170b4bee5b26a6.webp)
 
 Image via [Michael Schick / Wikipedia](https://commons.wikimedia.org/wiki/File:Google_self_driving_car_at_the_Googleplex.jpg)
 
@@ -54,7 +54,7 @@ Saent.\
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

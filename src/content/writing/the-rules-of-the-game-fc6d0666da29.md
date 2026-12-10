@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/fc6d0666da29"
 tags: ["medium"]
 ---
 
-![](/images/medium/1ada913bfcdc4aa0054335a5.jpg)
+![Printed list of numbered rules beside a wall clock, with Rule 7 in large type: The only rule is work](/images/medium/1ada913bfcdc4aa0054335a5.jpg)
 
 *Post #5, 2014.10.13 | Prologue*
 

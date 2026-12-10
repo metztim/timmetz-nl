@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/b0e18a5be9d997ecb6440cee.jpg)
+![Rocket lifting off from a coastal launch pad in a cloud of exhaust, seen across the water](/images/medium/b0e18a5be9d997ecb6440cee.jpg)
 
 It takes quite a bit of “strategy” to get this rocket to liftoff.
 
@@ -27,7 +27,7 @@ That’s what Steve Jobs answered when he was asked about his strategy for *Appl
 
 *Wait But Why* has written a rather extensive series on Elon Musk. The [first part](http://waitbutwhy.com/2015/05/elon-musk-the-worlds-raddest-man.html) is about how Musk is building *Tesla*, which is impressive to say the least. But then [the second half](http://waitbutwhy.com/2015/08/how-and-why-spacex-will-colonize-mars.html) explains what he does with the other 50% of his time: *SpaceX*.
 
-![](/images/medium/25a0689e7557c4cb86cd9ed4.jpg)
+![Falcon rocket stage lying on its side in a SpaceX hangar, its engine nozzles in the foreground](/images/medium/25a0689e7557c4cb86cd9ed4.jpg)
 
 Elon Musk is in the space business with SpaceX in order to save the human race (I’m not kidding).
 
@@ -47,7 +47,7 @@ That’s it.
 
 In these few sentences, I’ve explained you the why, what and how of *SpaceX*.
 
-![](/images/medium/d218b4318f617e39b3e7e53f.webp)
+![Timeline in three phases: put things into space, cut the cost of space travel, colonize Mars with a million people](/images/medium/d218b4318f617e39b3e7e53f.webp)
 
 The SpaceX Business Plan visualised, courtesy of [Wait But Why](http://waitbutwhy.com/2015/08/how-and-why-spacex-will-colonize-mars.html).
 
@@ -77,7 +77,7 @@ Elon Musk needs a few sentences to explain how he’s going to save the human ra
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

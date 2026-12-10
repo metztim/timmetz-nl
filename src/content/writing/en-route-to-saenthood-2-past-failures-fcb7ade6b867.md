@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://getsaent.com/) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/e492d1c71f208b64eca0919d.jpg)
+![White Beijing taxi parked on a dirt road in a green valley below steep rocky cliffs](/images/medium/e492d1c71f208b64eca0919d.jpg)
 
 The cab which took us to the countryside, a few hours outside of Beijing. There my thinking would be sparked.
 
@@ -65,7 +65,7 @@ Past failure is for learning, and learning I’ve done. It’s time to get back 
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

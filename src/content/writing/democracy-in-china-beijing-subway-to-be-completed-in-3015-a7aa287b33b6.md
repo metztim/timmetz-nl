@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/democracy-in-china-beijing-subway-to-be-
 tags: ["medium"]
 ---
 
-![](/images/medium/b8c36f6deccdf06179f6c06e.jpg)
+![Person in a suit holding a yellow hard hat in front of a subway tunnel under construction](/images/medium/b8c36f6deccdf06179f6c06e.jpg)
 
 ---
 
@@ -20,7 +20,7 @@ There is no lack of mind-blowing statistics about China:
 - China has 64 million vacant homes, including entire cities that are empty;
 - China’s economy grew seven times as fast as America’s over the first decade of this millennium (316% growth vs. 43%).
 
-![](/images/medium/0f1d9e2ac2fdc57dfdd0d27b.gif)
+![Animated map of Beijing subway lines, growing from two lines in 2001 to a dense network of colored lines by 2016](/images/medium/0f1d9e2ac2fdc57dfdd0d27b.gif)
 
 The expansion of the Beijing subway over the years. Graphic created by Hilary Fung and Alissa Scheller for [this Huffington Post article](http://www.huffingtonpost.com/2014/12/29/beijing-subway-expansion_n_6389002.html?utm_content=buffer7dd7e&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer).
 
@@ -41,7 +41,7 @@ Are you ready?
 
 Yeah, you can read that again, it’s not a typo. It’s taking my country 20 years to do what the Chinese do *every 12 weeks*. Here’s what that looks like visually:
 
-![](/images/medium/e88ae983a94337f5a4322d95.gif)
+![Animated map of the Beijing network in grey spreading from 2001 to 2016, with one short line in blue at its eastern edge](/images/medium/e88ae983a94337f5a4322d95.gif)
 
 The blue line represents the line Amsterdam is building. The change in grey lines shows what the Chinese have added in the same time period.
 

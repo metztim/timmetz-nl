@@ -38,12 +38,12 @@ First, Gareth Davies, Content Lead at [Parabol](https://parabol.co/), shared [th
 
 > When someone gives Parabol a G2 review, I can confirm it means so much! It gets routed through a public channel so we can all see it. It helps us build credibility externally and it boosts morale internally.If there’s a tool out there you love, and it’s built by a small team, a 5 minute review can go a really long way! And it doesn’t cost you a penny.
 
-![](/images/saent/creator-motivation-and-productivity/64168c7ecb496d7f5897ef67_the-rise-of-AI.webp)
+![Receipt listing six free ways to support small businesses, from writing a positive review to joining their newsletter](/images/saent/creator-motivation-and-productivity/64168c7ecb496d7f5897ef67_the-rise-of-AI.webp)
 
 _Image by_ [_Tomas Gorny_](https://www.linkedin.com/in/ACoAABHj4RUBFsYyyNr5qj8Qll9yxMIdd5olnoM)_._
 
 Then, I found the lovely message below in our Saent inbox.
 
-![https://userlist-production.s3.amazonaws.com/40565763c3096ae3765f19d8a0664d0ff2079e1ccda876dd18059fe18709304e.png](/images/saent/creator-motivation-and-productivity/641689b108936791ffe41645_40565763c3096ae3765f19d8a0664d0ff2079e1ccda876dd18059fe18709304e.webp)
+![Email from a Lifeline user who loves the app, asking to limit the timeline to work hours and to account for iPad work](/images/saent/creator-motivation-and-productivity/641689b108936791ffe41645_40565763c3096ae3765f19d8a0664d0ff2079e1ccda876dd18059fe18709304e.webp)
 
 I can’t tell you how many times I’ve questioned my sanity for still working on Saent and Lifeline after all these years—messages like these keep me going. So, if there’s a product you ❤️, follow the five steps above and let that team know; your support means more than you realize.

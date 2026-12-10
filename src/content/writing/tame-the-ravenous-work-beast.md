@@ -10,7 +10,7 @@ _This is the ninth and last article in a series about Saent cofounder Tim's pers
 
 I've believed for a long time that the usual take on productivity—do more more more—is foolish. What's the point of always being busy and investing increased _Return on Attention_ into more work? The topic of one of my first public posts on productivity asked this question [back in 2014](https://timmetz.medium.com/why-not-busy-is-the-new-black-234e936c721e). So did a guest I wrote for Buffer in 2015 titled "[A Startup Founder's Secret Confession: I'm Not So Busy.](https://buffer.com/resources/be-less-busy/)"
 
-![](/images/saent/tame-the-ravenous-work-beast/302KryxNnqSg8s57re6CjtBAlqPcqfOLlcsHy3v8BI9T2F33EaaPSPGnqvg0OPpPvQsfdLsrnbRB0G9wt4F6mwlgQ6DoGcJwnTEK-UlNoOcmW94vnCNg.webp)
+![Two of Tim's posts with dates highlighted: Why Not Busy is the New Black (2014) and I'm Not So Busy (2015)](/images/saent/tame-the-ravenous-work-beast/302KryxNnqSg8s57re6CjtBAlqPcqfOLlcsHy3v8BI9T2F33EaaPSPGnqvg0OPpPvQsfdLsrnbRB0G9wt4F6mwlgQ6DoGcJwnTEK-UlNoOcmW94vnCNg.webp)
 
 Over the years, these thoughts evolved further. I now see working less not only as healthy and sane but _critical_ for succeeding in the future of work.
 
@@ -30,9 +30,9 @@ This shift is not easy. It clashes with cultural norms that glorify busyness and
 
 To do less, find balance, and rediscover your human strengths, you need all the support you can get—methods, tools, training, even coaches.
 
-I've been [experimenting with 30-hour workweeks](https://community.saent.com/c/diy-challenges/weekly-workflow-experiment-stay-sub-30-working-hours) myself for a while now. Staying _sub-30_ isn't an act of laziness. It requires everything I've learned on my personal productivity journey, like focus, prioritizing, balance, plus Saent's products [Lifeline](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-circle_posts&mt=8) and our [phone box](https://youtu.be/xHpxBcnkJkA).
+I've been experimenting with 30-hour workweeks myself for a while now. Staying _sub-30_ isn't an act of laziness. It requires everything I've learned on my personal productivity journey, like focus, prioritizing, balance, plus Saent's products [Lifeline](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-circle_posts&mt=8) and our [phone box](https://youtu.be/xHpxBcnkJkA).
 
-![](/images/saent/tame-the-ravenous-work-beast/ZTLni9ZIsjeCwOht7MyCBb6KiXe3vNJE8uX3n5TPJiDj9bNvgoyYjYF_pt0FTW6WcLz7H8RWtLO0mnaE-H3phbqRjQlx3JHduyBrwA7rav3RpnHg6DA.webp)
+![Concepts for a wooden Saent box that holds phones, with an app showing whose phone is in the box](/images/saent/tame-the-ravenous-work-beast/ZTLni9ZIsjeCwOht7MyCBb6KiXe3vNJE8uX3n5TPJiDj9bNvgoyYjYF_pt0FTW6WcLz7H8RWtLO0mnaE-H3phbqRjQlx3JHduyBrwA7rav3RpnHg6DA.webp)
 
 Saent and I hope to support many others in making this shift. The excerpt below from our recent [mission post](/writing/saent-mission-post) sums up where I'd love to see our productivity journeys lead from here.
 

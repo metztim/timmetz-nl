@@ -15,7 +15,7 @@ Rating: 4/5
 
 **In one sentence:** *learn why the customer is not king plus many other surprising insights and strategies to achieve service excellence.*
 
-![](/images/medium/2c7c266821ae68d912a6ea0f.webp)
+![Green cover of Uncommon Service by Frances Frei and Anne Morriss, scattered with yellow smiley faces](/images/medium/2c7c266821ae68d912a6ea0f.webp)
 
 In a book about service, you expect a message along the lines of “customer is king”: make service the number one priority in your company; ensure all employees spend as much time time with your customers as necessary; and excellence all the time and everywhere.
 

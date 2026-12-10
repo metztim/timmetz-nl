@@ -44,7 +44,7 @@ Your brain can only sustain attention for 60 - 90 minutes at a time. Work in spr
 
 Information is like food. What you take in affects you and shapes you. Living on a diet of Facebook updates, tweets, apps, and snaps is like eating junk food all day. It will corrupt your thinking and mental well-being. Just as in the real world, consuming healthy information is the more difficult path. But if you’re willing to put in the effort, it brings fulfillment, happiness, and wisdom.
 
-![](/images/saent/digital-diet-plan/60852d600067e31656aa9685_phone-app-icons-shutterstock_186292982-750x517.webp)
+![Close-up of a phone screen full of social media app icons, including LinkedIn, Facebook, YouTube, and Twitter](/images/saent/digital-diet-plan/60852d600067e31656aa9685_phone-app-icons-shutterstock_186292982-750x517.webp)
 
 ### 4\. Stop before you’re full.
 

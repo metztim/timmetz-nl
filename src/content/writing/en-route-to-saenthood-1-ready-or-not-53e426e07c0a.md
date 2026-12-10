@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://getsaent.com/) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/7fe890357fa98dc5498db494.jpg)
+![Whitewashed brick wall covered in dozens of staff photos in colorful frames, above a staircase](/images/medium/7fe890357fa98dc5498db494.jpg)
 
 The team-wall at the Happylatte office, the mobile gaming company I was working. Until I got fired.
 
@@ -49,7 +49,7 @@ I think you know which one I picked.
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

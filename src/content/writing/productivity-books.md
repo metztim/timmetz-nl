@@ -146,7 +146,6 @@ Are you still looking for more productivity books and other reading-related arti
 -   [5 Tips to Read More and Forget Less](/writing/read-more-and-forget-less)
 -   [A Deadly Wandering book summary](/writing/a-deadly-wandering-matt-richtel-book-summary)
 -   [How to read more, today](/writing/reading-tips)
--   [Saent's favorite reads of 2016](/writing/favorite-reads-2016)
 -   [The Coaching Habit: quick reference guide](/writing/the-coaching-habit-michael-bungay-stanier-book-summary)
 -   [The Rise of Superman](/writing/bimonthly-productivity-top-5-sunrise-rise-superman#:~:text=3.-,The%20Rise%20of%20Superman,-\(book\))
 

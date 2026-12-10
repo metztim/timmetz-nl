@@ -62,7 +62,7 @@ Then another option struck me during a run: _"Double my annual income to $200k."
 
 Aiming to earn twice as much should stop my financial carelessness and lead to a more balanced approach.
 
-![https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Ftimmetz%2FPVWUdSrLef.png?alt=media&token=7ca8c596-e4fc-422b-acf5-e34f38bac055](/images/saent/uncomfortable-annual-goal-setting/63ba9e25d3a068bac72c8a01_imgs-2Fapp-2Ftimmetz-2FPVWUdSrLef.webp)
+![Winding road through forested mountains ending at a huge pile of dollar bills topped by a red flag](/images/saent/uncomfortable-annual-goal-setting/63ba9e25d3a068bac72c8a01_imgs-2Fapp-2Ftimmetz-2FPVWUdSrLef.webp)
 
 ## 🎯 How I'm going to hit my goal
 

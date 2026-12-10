@@ -14,7 +14,7 @@ It wasn’t a great success.
 
 As we were planning my week together on Monday, ChatGPT promised all kinds of support. For example, it would remind me of meetings and keep me on track with tasks.
 
-![](/images/saent/chatgpt-productivity-experiment/6423dbe310fff0e46c20a16c_Untitled.webp)
+![ChatGPT laying out a weekly plan and promising reminders for planning, daily tasks, and meetings](/images/saent/chatgpt-productivity-experiment/6423dbe310fff0e46c20a16c_Untitled.webp)
 
 Of course, it did none of those things.
 

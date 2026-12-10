@@ -33,7 +33,7 @@ Taking a break after 90-minutes is essential for maintaining optimal focus throu
 
 _Keep going | End session | Take a break_
 
-![](/images/saent/lifeline-feature-overheat-warning/60f8b91c74ffa72b142e891e_end_session_notification.webp)
+![Lifeline pop-up reading Well done! You've finished your session, with Keep going, End session, and Take a break buttons](/images/saent/lifeline-feature-overheat-warning/60f8b91c74ffa72b142e891e_end_session_notification.webp)
 
 _The standard end session notification of Lifeline_
 
@@ -41,7 +41,7 @@ _The standard end session notification of Lifeline_
 
 We'll add an option to turn on and off the overheat warning in Preferences under Sessions > "During sessions, show..." We'll place it below "end of session label confirmation" and label it "overheat warning." By default, we will turn it **on**.
 
-![](/images/saent/lifeline-feature-overheat-warning/60f8b95378f461179460c420_preferences.webp)
+![Lifeline Preferences Sessions tab with a red circle marking the end of session label confirmation checkbox](/images/saent/lifeline-feature-overheat-warning/60f8b95378f461179460c420_preferences.webp)
 
 ##### **Data tracking requirements**
 

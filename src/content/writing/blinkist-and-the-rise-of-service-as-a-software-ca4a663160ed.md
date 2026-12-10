@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/ca4a663160ed"
 tags: ["medium"]
 ---
 
-![](/images/medium/063c0148ee8cdfe44569f2eb.jpg)
+![Wooden letter tiles spelling SERVICE in front of a blurred computer keyboard](/images/medium/063c0148ee8cdfe44569f2eb.jpg)
 
 *Post #13, 2014.11.12 | An Idiot’s Guide to the Future*
 

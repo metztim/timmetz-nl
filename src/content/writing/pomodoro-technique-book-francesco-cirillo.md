@@ -46,7 +46,7 @@ Starting a new exercise routine with excessive ambition can lead to injury and a
 
 I've practiced focus and the Pomodoro Technique for over a decade. Here’s an overview of my progress during one week in March, with total Pomodoros on the left, those for my Animalz writing work in the middle, and Saent tomatoes on the right.
 
-![https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Ftimmetz%2FzmurTQkNGM.png?alt=media&token=4c1476b4-414f-4802-8edd-b55facfe8050](/images/saent/pomodoro-technique-book-francesco-cirillo/643be19fffe6f92beb9c427e_imgs-2Fapp-2Ftimmetz-2FzmurTQkNGM.webp)
+![Spreadsheet of daily Pomodoros in week 10 of 2023: 68 in total, 40 for Animalz writing, and 20 for Saent](/images/saent/pomodoro-technique-book-francesco-cirillo/643be19fffe6f92beb9c427e_imgs-2Fapp-2Ftimmetz-2FzmurTQkNGM.webp)
 
 While I have few meetings and management responsibilities now—leaving plenty of time for focus—any day with over 10 tomatoes is a success. (I should mention we have a 3-year-old—he consumes quite some tomatoes. 😂)
 

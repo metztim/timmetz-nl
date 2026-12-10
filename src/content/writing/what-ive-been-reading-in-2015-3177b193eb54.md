@@ -9,7 +9,7 @@ tags: ["medium"]
 
 This post is as much selfish as it is altruistic. Some of the books listed in this post changed my life this year, and I’d love to share with you the insights I gained. But it is equally an exercise to help me recall and comprehend what I learned.
 
-![](/images/medium/37de2d4a627c87f6f949f1c3.jpg)
+![Person in a plaid skirt carrying a tall stack of books tied with string through an autumn field](/images/medium/37de2d4a627c87f6f949f1c3.jpg)
 
 To *think* you understand something is one thing. To truly do so quite another. Anyone who has ever tried to teach something to another person knows this, and something similar occurs while writing; it’s easy to trick your own mind into believing you totally understand a concept, but only when you try to put those thoughts to paper will you know for sure whether you really *got* it.
 
@@ -25,7 +25,7 @@ There are three leading “rules” for which book I pick up next:
 
 What has become especially clear to me in this past year, is that reading is akin to traveling in at least one regard: the more you travel, the more you realize you will never be able to see it all. A similar thing goes on while reading.
 
-![](/images/medium/4ec54a55b7c1e34e6b5ad07c.webp)
+![Woman with her feet up holding a cup of tea and a pencil over an open book](/images/medium/4ec54a55b7c1e34e6b5ad07c.webp)
 
 Few (good) writers arrive at their ideas in complete isolation. Each at least starts off from existing ideas from other authors, scientists, philosophers and so on. With every book I read, I run into at least two or three other books being quoted I might be interested in. This is why my *tickler file* is growing exponentially the more I read, and I [have to accept](http://saentproductivity.com/letting-go/) I’ll never be able to read it all, meaning proper selection of what to pick next becomes even more important.
 
@@ -48,7 +48,7 @@ You’ll find the entire list of everything I read this year at the end of this 
 **5.** **The latecomers: *Destiny Disrupted*, *The Impulse Society* and *Mastery\***
 I’m reluctant to add books I’ve read in the past few weeks; they’re still so fresh in my mind, I’m probably giving them more weight than those from earlier in the year. Nevertheless, I happen to have read three amazing books in the last weeks of 2015, therefore I’m giving these three a shared fifth spot on this list.
 
-![](/images/medium/ee02a902a0b76e8061808f32.jpg)
+![Cover of Destiny Disrupted by Tamim Ansary, showing a Persian miniature painting of a battle on horseback](/images/medium/ee02a902a0b76e8061808f32.jpg)
 
 [*Destiny Disrupted*](http://www.amazon.com/gp/product/1586488139/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1586488139&linkCode=as2&tag=doctodisco-20&linkId=HKJCLDH5IFD2CSZT)*: A History of the World Through Islamic Eyes*
 
@@ -58,7 +58,7 @@ I was already aware the history of the world doesn’t match up with what I was 
 
 If you’re truly interested in what’s currently happening in the world, and especially if you want to have an informed opinion on current events, this book should be required reading. Added bonus: it reads extremely well and is funny at the right moments too.
 
-![](/images/medium/ed8d31ee750fb66f8d027d87.jpg)
+![Cover of The Impulse Society by Paul Roberts, with yellow and gray concentric circles on white](/images/medium/ed8d31ee750fb66f8d027d87.jpg)
 
 [*The Impulse Society*](http://www.amazon.com/gp/product/1620407663/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1620407663&linkCode=as2&tag=doctodisco-20&linkId=GTAZOKE2BYKONI7X)*\*
 Author Paul Roberts does the impossible: he combines all the current problems American individuals, society and politics face, dissects them, provides possible solutions and does it all in a compelling and relatively easy to read narrative.
@@ -67,7 +67,7 @@ This title is definitely not for everyone. It’s heavy on politics, economics a
 
 I’m not well-versed enough in any of these topics to judge how accurate and realistic the assessment and proposed solutions are. But either way, it’s a fascinating read that gets your brain fired up to look at the workings of modern day (American) society with different eyes.
 
-![](/images/medium/ba765a8ca61ea3ed03a5f28e.webp)
+![Black cover of Mastery by Robert Greene with two tall gold triangles](/images/medium/ba765a8ca61ea3ed03a5f28e.webp)
 
 [*Mastery*](http://www.amazon.com/gp/product/014312417X/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=014312417X&linkCode=as2&tag=doctodisco-20&linkId=PC4KTTHD5VTRDXEZ)*\*
 While another book by the same author will feature prominently on this list later on, I feel compelled to add this one too. Perhaps it’s because I’m a sucker for his writing style; deeply researched stories with compelling and inspirational personalities from both classic times and the modern day. Or perhaps it’s the clear structure and grand, venerable tone of voice. Whatever it is, I find Robert Greene’s books fascinating and impossible to put down.
@@ -76,7 +76,7 @@ While his other title on this list dissects the inner workings of power mechanis
 
 A lot of what Greene says isn’t backed up with facts and figures, but supported by anecdotal evidence and personal stories. Of course not everything in life can be explained away by science and math, and, like when learning from a true Master, sometimes you should just heed his advice and not question why.
 
-![](/images/medium/0b8ce4817202cce6770acf7a.jpg)
+![Dark blue cover of the novel Remember Me This Way by Sabine Durrant, with car headlights in a misty wood](/images/medium/0b8ce4817202cce6770acf7a.jpg)
 
 **4.** [**Remember Me This Way**](http://www.amazon.com/gp/product/1476716323/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1476716323&linkCode=as2&tag=doctodisco-20&linkId=YVHVE2FLLXALRD3S)**\**
 A novel. Different in that regard from all the other titles on this list. Sometimes one needs to relax the mind and read a good story, especially before going to sleep.
@@ -85,7 +85,7 @@ A novel. Different in that regard from all the other titles on this list. Someti
 
 It’s about love, murder, madness, lust and unsolved mysteries, themes that have been explored by others so many times before. But this story grabs you, it sucks you into the characters’ heads and you will surely go to sleep later than planned at least a few times when this is the book on your bedside table.
 
-![](/images/medium/18508d55d8d6dca422724c2d.jpg)
+![Penguin Classics cover of Meditations by Marcus Aurelius, showing a bronze bust of the emperor](/images/medium/18508d55d8d6dca422724c2d.jpg)
 
 **3.** [**Meditations**](http://www.amazon.com/gp/product/1503280462/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1503280462&linkCode=as2&tag=doctodisco-20&linkId=6NHXTJK64U5YZ5KZ)**\**
 This book, by the former Roman emperor Marcus Aurelius, is one of the classics of [Stoicism](http://www.urbandictionary.com/define.php?term=stoic). Written as a personal diary, it provides amazing insights into the pondering and motivations of a man in such a position in ancient times.
@@ -94,7 +94,7 @@ The reason his book is still around today is because of the timelessness of his 
 
 If you’re new to Stoicism, Ryan Holiday’s [*The Obstacle is The Way*](http://www.amazon.com/gp/product/1591846358/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1591846358&linkCode=as2&tag=doctodisco-20&linkId=OPARX6O7DVRHKAIK) (one of my favorite books of 2014) is perhaps a better and easier starting point. If that one sizzles your bacon, *Meditations* is a great follow-up to hear things from the horse’s mouth.
 
-![](/images/medium/1aeae19e46d69719e6c71976.jpg)
+![Cover of Reinventing Organizations by Frederic Laloux, with teal butterflies rising from a keyboard](/images/medium/1aeae19e46d69719e6c71976.jpg)
 
 **2.** [**Reinventing Organizations**](http://www.amazon.com/gp/product/2960133501/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=2960133501&linkCode=as2&tag=doctodisco-20&linkId=YT4DAIWMI7UHLGCU)**\**
 You might not have heard of *Teal*, but you probably have heard of Holacracy. It’s a self-management framework (or “operating system”) for organizations, which truly allows individual employees to make their own decisions by taking most power away from the middle and top management layers.
@@ -108,7 +108,7 @@ Because of the these issues, and the way traditional management methodologies tr
 
 While this book doesn’t provide a clear and readymade framework for running your organization (that’s what Holacracy attempts to do, for example), it is the source of the Teal movement, the underlying philosophy, if you will. And since this is still such a new model, starting off by understanding the core ideas is probably more important than immediately choosing for a specific system. There is still plenty of room and time for other pioneers to define their own ways of implementing and running Teal in their organizations; maybe you will be one of them?
 
-![](/images/medium/fb00a84c5e3fc28e4c1488ea.webp)
+![Cover of The 48 Laws of Power by Robert Greene, a blue band with gold lettering on an orange background](/images/medium/fb00a84c5e3fc28e4c1488ea.webp)
 
 **1.** [**The 48 Laws of Power**](http://www.amazon.com/gp/product/0140280197/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0140280197&linkCode=as2&tag=doctodisco-20&linkId=KYXALRXOFKRZBAWN)**\**
 Once I finished this book, I swore to myself I wouldn’t tell anyone I read it. But I couldn’t compile this list and look at myself in the mirror with a straight face without putting this book at number one.
@@ -125,7 +125,7 @@ Once you’ve read this book, you’ll fear anyone who is familiar with this wor
 
 Those titles did the most for me in the past year. But there were many more great reads, below an overview with a one sentence recommendation for each (or not).
 
-![](/images/medium/a226da8533799e2177f2712c.jpg)
+![Rows of old books standing at angles on a secondhand book stall](/images/medium/a226da8533799e2177f2712c.jpg)
 
 ### *Business (management, strategy, productivity)*
 
@@ -175,7 +175,7 @@ Those titles did the most for me in the past year. But there were many more grea
 - [Don’t Sleep, There are Snakes](http://www.amazon.com/gp/product/0307386120/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0307386120&linkCode=as2&tag=doctodisco-20&linkId=KO4RNZH3RR3ZLRYU) - Fascinating read about the Pirahã people, who live deep inside the Amazon rainforest in Brazil, by an American linguist who spent decades living amongst them.
 - [Kissinger](http://www.amazon.com/gp/product/0743286979/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0743286979&linkCode=as2&tag=doctodisco-20&linkId=MU3Z3Q5DVTSGRE7Z) - This was intriguing and shocking at the same time; a rare glimpse into the inner workings of the highest realms of modern (political) power.
 
-![](/images/medium/db17b38707a56856a2ea00de.jpg)
+![Stack of old hardcover books on a wooden table, the top one open with its pages fanned](/images/medium/db17b38707a56856a2ea00de.jpg)
 
 ### *Fiction*
 

@@ -11,11 +11,11 @@ tags: ["medium", "saent"]
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
-![](/images/medium/b76d294f93b59e6b43411aa9.jpg)
+![Overhead view of a man at a desktop computer whose screen reads Data Privacy, with coffee and papers around it](/images/medium/b76d294f93b59e6b43411aa9.jpg)
 
 How many times have you been assured your privacy is important to Tech Company X, only to realize it has been greatly violated? Privacy policies of the services we use are now so long and dense, it takes the average person [*76 days to read*](http://www.theatlantic.com/technology/archive/2012/03/reading-the-privacy-policies-you-encounter-in-a-year-would-take-76-work-days/253851/) them all! And even if you can decipher them, they don’t always mean much — last year, Facebook’s dubious privacy practices were found to [be violating EU law](https://www.theguardian.com/technology/2015/mar/31/facebook-tracks-all-visitors-breaching-eu-law-report).
 
-![](/images/medium/c28023b76b1eb393601abaca.jpg)
+![Sleazy-looking man in a brown blazer with a cigarette in his mouth, giving two thumbs up](/images/medium/c28023b76b1eb393601abaca.jpg)
 
 When it comes to your privacy and data in the world of tech, “Your Privacy is Important to Us” sounds like a used car dealer who says he has your best interest in mind; yeah, right.
 
@@ -30,7 +30,7 @@ We believe we *can* build this trust through actions, not just words. And action
 2. **Peer-to-peer encryption:** you have the option to turn on peer-to-peer encryption. This means a unique key gets generated to lock up your data. That key only exists on your local computer(s), so *nobody except you* can access your data.
 3. **Out of session activity:** by default, Saent only stores data about what happens *during* a Saent session. Anything outside of that is off limits. For certain Challenges and features you will need to turn on *out-of-session-activity-tracking*, but, most importantly, that choice is yours, not ours.
 
-![](/images/medium/6256ef542ef8217496634249.webp)
+![Settings panel with toggles for sharing data, a global leaderboard, a data export request, and peer-to-peer encryption](/images/medium/6256ef542ef8217496634249.webp)
 
 Saent’s current Privacy & Data settings panel.
 
@@ -49,6 +49,6 @@ Eventually, we want Saent to become a role model for how to do privacy & data th
 
 [**Download the free app**](http://download.saent.com/) to start working smarter, be more focused, and develop better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.

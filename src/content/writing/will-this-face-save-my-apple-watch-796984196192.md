@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/will-this-face-save-my-apple-watch-79698
 tags: ["medium"]
 ---
 
-![](/images/medium/83fcd148193972772a6ac35a.webp)
+![Watch app preview of a face showing 10:09, Brighton weather at 11AM, and an 11:30 meeting, with an Add button](/images/medium/83fcd148193972772a6ac35a.webp)
 
 The new Siri Watch face.
 

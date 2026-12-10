@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/c1ae84e7c06"
 tags: ["medium"]
 ---
 
-![](/images/medium/2309191a68a07cf902a6e6d5.jpg)
+![Black and white photo of a man on a rock with arms spread wide, head tilted back, above a vast salt flat](/images/medium/2309191a68a07cf902a6e6d5.jpg)
 
 *Post #10, 2014.10.27 | Roll With the Punches*
 

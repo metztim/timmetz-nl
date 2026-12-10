@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/just-finished/a-year-in-books-my-full-2016-readin
 tags: ["medium"]
 ---
 
-![](/images/medium/862332ac3b21a69e83416153.jpg)
+![Row of worn old books seen from the top of their spines against a dark wooden background](/images/medium/862332ac3b21a69e83416153.jpg)
 
 December 2016 was very straightforward when it came to my reading: every free minute I had went into reading the four book series [*The Years of Lyndon Johnson*](http://amzn.to/2iRjXH2) by Robert Cato. It’s also the best book I read in 2016, so this post is both a wrap-up of 2016 and covers my reading list for December.
 
@@ -15,7 +15,7 @@ December 2016 was very straightforward when it came to my reading: every free mi
 
 The year is officially over and I was, in fact, reading right up till the end of the year. After recommending [*The 48 Laws of Power*](http://amzn.to/2iRftQJ) to a friend ([my favorite book of 2015](https://medium.com/just-finished/what-i-ve-been-reading-in-2015-3177b193eb54#.c9w8ar30n)), he countered with [*The Years of Lyndon Johnson*](http://amzn.to/2iRjXH2). This work spans over 3,000 pages across four books. Astonishingly the author has worked on this series for over 30 years now *and* a fifth book is still in the making!
 
-![](/images/medium/96e9dbcd4fbb59cb4c160359.webp)
+![Covers of the four Robert A. Caro volumes: The Path to Power, Means of Ascent, Master of the Senate, and The Passage of Power](/images/medium/96e9dbcd4fbb59cb4c160359.webp)
 
 *LBJ, Mount Everest of readers\*
 [Ryan Holiday](http://ryanholiday.net) called finishing this series “one of my proudest reading achievements”. [Shane Parrish](https://www.farnamstreetblog.com), another amazing reader and seeker of wisdom, listed the series as part of the great works he hopes to get to *in his lifetime*.
@@ -30,7 +30,7 @@ Be warned though: this truly is the Mount Everest of reading. Ever since picking
 
 ### **The full overview, in order of preference**
 
-![](/images/medium/6e91e39ef786386b639e70d2.jpg)
+![Bookshelves full of old leather-bound books, with a model sailing ship on the middle shelf](/images/medium/6e91e39ef786386b639e70d2.jpg)
 
 I spent all my time with Lyndon B. Johnson, but I did get lots of other reading done in the other months of 2016. Below the full overview, organized from favorite to least favorite (this is hard, especially mixing up fiction and non-fiction):
 
@@ -92,7 +92,7 @@ I spent all my time with Lyndon B. Johnson, but I did get lots of other reading 
 56. [Zen and the Art of Motorcycle Maintenance](http://amzn.to/2i2JqA1) (unfinished): this is the second time I tried to get through this book, and again I failed. I’m going to give it another try in 2017.
 57. [Originals](http://amzn.to/2i2AZEI) (unfinished): ironically I found this book not very original, with lots of ideas and concepts that have been covered much better in other books.
 
-![](/images/medium/4d9cdab22a2f5c67d4583ddf.jpg)
+![Grid of 25 still-life photos of stacked and open books in different colors and settings](/images/medium/4d9cdab22a2f5c67d4583ddf.jpg)
 
 And… that’s a wrap for 2016! Let me say on parting that, while this list might suggest differently, quality is what really matters in my opinion, not quantity. It’s better to read one book and fully comprehend and apply it, than to read ten and not do anything with the wisdom in them.
 

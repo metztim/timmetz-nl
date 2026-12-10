@@ -6,7 +6,7 @@ sourceName: "Saent"
 tags: ["saent"]
 ---
 
-Registration for our first challenge of 2022 is now closed. [**Join our community here**](https://community.saent.com/c/mission-and-guidelines/) **or leave your email address below if you'd like to know when registration for similar challenges opens in the future.**
+Registration for our first challenge of 2022 is now closed. **Join our community here** **or leave your email address below if you'd like to know when registration for similar challenges opens in the future.**
 
      Submit
 
@@ -32,4 +32,4 @@ The challenge complements each step of the eBook—one day for each chapter. It 
 
 By the end, **you'll have a lasting habit of focus**, along with a network of peers and supporters.
 
-To join the challenge, head over to [community.saent.com](https://community.saent.com/c/find-your-focus-challenge-1/), use your email to register as a member, and join the _Find Your Focus_ space from the left menu.
+To join the challenge, head over to community.saent.com, use your email to register as a member, and join the _Find Your Focus_ space from the left menu.

@@ -14,7 +14,7 @@ Auto-launch now instantly starts a session after detecting keyboard or mouse act
 
 ### **🕓 A 5-second grace to cancel auto-launched sessions**
 
-![](/images/saent/lifeline-1-6-4-release-notes/64795105caa1097a123d5853_auto-launch-Free.webp)
+![Lifeline notice Activity detected by Lifeline, then a locked 25-minute session with a Cancel Session button](/images/saent/lifeline-1-6-4-release-notes/64795105caa1097a123d5853_auto-launch-Free.webp)
 
 Easily cancel an auto-launched session, just in case you're not ready to start. Click **Cancel Session** before the button turns completely grey, then select “Cancel without snooze.”
 
@@ -22,7 +22,7 @@ Easily cancel an auto-launched session, just in case you're not ready to start. 
 
 You can now quickly disable auto-launch for five minutes, 15 minutes, one hour, or until tomorrow, allowing you to relax, surf the web, or chat with friends without interruption. Simply select your desired period from the _Cancel Session_ button’s dropdown menu.
 
-![](/images/saent/lifeline-1-6-4-release-notes/6479517a0425a3ea119249e8_auto-launch-snooze-options-TINY.webp)
+![Cancel Session menu offering to snooze Lifeline for 5 minutes, 15 minutes, 1 hour, or until tomorrow](/images/saent/lifeline-1-6-4-release-notes/6479517a0425a3ea119249e8_auto-launch-snooze-options-TINY.webp)
 
 Remember, auto-launch doesn't override manual control of Lifeline; you can still start and stop sessions whenever you like.
 

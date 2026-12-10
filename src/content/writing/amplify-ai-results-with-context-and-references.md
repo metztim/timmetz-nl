@@ -8,7 +8,7 @@ draft: false
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 30 March 2023.
 
-![](/images/we-eat-robots/amplify-ai-results-with-context-and-references/82351976-ff07-47f4-8a74-30b9e92d89c2_1344x896.jpg)
+![Man in glasses standing in a futuristic round library lined with glowing bookshelves](/images/we-eat-robots/amplify-ai-results-with-context-and-references/82351976-ff07-47f4-8a74-30b9e92d89c2_1344x896.jpg)
 
 How to spot a beginner working with an AI tool? They’ll ask direct questions without context.
 
@@ -72,7 +72,7 @@ You: "Write an engaging introduction for a 1,000-word article about urban garden
 
 You can apply this approach to any deliverable, task, or skill you want to use AI for.
 
-![](/images/we-eat-robots/amplify-ai-results-with-context-and-references/6ca8f031-dcca-4d1b-9c1c-aafb46b1de81_1462x708.jpg)
+![ChatGPT replying that context, references, and clear expectations in prompts generally lead to better results](/images/we-eat-robots/amplify-ai-results-with-context-and-references/6ca8f031-dcca-4d1b-9c1c-aafb46b1de81_1462x708.jpg)
 
 *Just making sure… 😊*
 
@@ -102,7 +102,7 @@ The solution is to create reference cards, ideally using a note-taking app like 
 
 I structure my cards as in the image below. Here's a fantastic example of [a style reference guide](https://www.notion.so/52ac9968a8da4003a825039022561a30) someone has made for Midjourney.
 
-![](/images/we-eat-robots/amplify-ai-results-with-context-and-references/dfb2fea3-f115-48ea-90d5-49b774b2b066_1674x1244.jpg)
+![Notion reference card for We Eat Robots with toggles for target reader, outline examples, style, and canned messages](/images/we-eat-robots/amplify-ai-results-with-context-and-references/dfb2fea3-f115-48ea-90d5-49b774b2b066_1674x1244.jpg)
 
 *Whenever I finish a new prompt template for *We Eat Robots*, I let ChatGPT write a draft introduction based on this example.*
 

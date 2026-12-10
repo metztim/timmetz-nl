@@ -7,11 +7,11 @@ mediumUrl: "https://medium.com/@timmetz/march-tools-pocket-and-zero-94c76e2c7a55
 tags: ["medium"]
 ---
 
-![](/images/medium/ae0cbae80c82afc03ba9a00d.webp)
+![Pocket app logo above a band of four color blocks](/images/medium/ae0cbae80c82afc03ba9a00d.webp)
 
 To clip articles I want to read, I’ve switched from Evernote to [Pocket](http://bit.ly/2odGhl9). The new Evernote mobile app introduced changes that made reading and archiving a lot harder and slower, which caused me to read fewer articles. Pocket provides a much faster and more seamless experience across devices. Most importantly, it has really increased the number of articles I’m reading (you can see [my article recommendations here](http://getpocket.com/@metztim)).
 
-![](/images/medium/bc80f29ab63220d48ef007c5.webp)
+![Zero fasting app on an iPhone with a Start fasting button, a 13-hour fasting goal, and last 7 days stats](/images/medium/bc80f29ab63220d48ef007c5.webp)
 
 I’ve also been using the fasting app [Zero](http://apple.co/2obaCA7) since January. It’s a simple idea: every evening after dinner I start fasting for 13 hours. The app helps you keep track of when you’ve started your fast and notifies you when you can eat again. It’s not too hard, but it has a really interesting effect on my eating habits:
 

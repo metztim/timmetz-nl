@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/b24368ad36763dbe90e3587f.jpg)
+![Overhead view of a desk strewn with wires, breadboards, tools, tape, component boxes, and a white button prototype](/images/medium/b24368ad36763dbe90e3587f.jpg)
 
 Typical hardware startup desk.
 
@@ -48,7 +48,7 @@ So remember, **ignorance can sometimes be your friend!**
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 

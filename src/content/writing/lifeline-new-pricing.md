@@ -18,7 +18,7 @@ Lifeline is becoming popular in new markets and with different audience segments
 
 ## Free vs Pro feature overview
 
-![](/images/saent/lifeline-new-pricing/63dcc887976a277824ee4e0e_Lifeline-free-vs-Pro-features.webp)
+![Two columns of Lifeline features: five Free ones such as Pomodoro rewards and nine Pro ones such as session labels](/images/saent/lifeline-new-pricing/63dcc887976a277824ee4e0e_Lifeline-free-vs-Pro-features.webp)
 
 ### Pro features
 
@@ -36,7 +36,7 @@ These are Lifeline’s most important Pro features:
 
 ## Lifeline’s ratings and testimonials in the macOS App Store
 
-![](/images/saent/lifeline-new-pricing/63dcc923136d700fcf1a5f41_ratings.webp)
+![App Store rating of 4.8 out of 5 from 65 ratings, 58 of them five stars](/images/saent/lifeline-new-pricing/63dcc923136d700fcf1a5f41_ratings.webp)
 
 #### User testimonials
 
@@ -62,11 +62,11 @@ Prices in all other markets derive from one of these two prices, depending on th
 
 ### I’m already a subscriber. What happens to my subscription fee?
 
-We'll charge you the new price on your next billing cycle. [Please get in touch](https://community.saent.com/c/knowledge-base/about-saent) if you’re on an annual plan and want a pro-rated refund based on the new price (calculated from today until the end of your billing cycle).
+We'll charge you the new price on your next billing cycle. Please get in touch if you’re on an annual plan and want a pro-rated refund based on the new price (calculated from today until the end of your billing cycle).
 
 ### I bought the lifetime tier at the old, higher pricing. 😿 What can you do for me?
 
-We don’t want to punish you with a higher price for being an early supporter! [Please get in touch](https://community.saent.com/c/knowledge-base/about-saent), and we’ll happily refund the difference between the old and the new price.
+We don’t want to punish you with a higher price for being an early supporter! Please get in touch, and we’ll happily refund the difference between the old and the new price.
 
 ### **How can I upgrade to Lifeline Pro?**
 

@@ -20,7 +20,7 @@ After some [fuzzy thinking about AI](https://timmetz.medium.com/who-controls-the
 
 Those "hacks" and an unexplainable devotion among my Beijing friends to reach 10,000 daily steps on a virtual leaderboard led to my next idea: an app called SANTT. (An acronym for words like sane, saint, ants, and a few others I can't recall.)
 
-![](/images/saent/timeboxing-distraction-blocking-gamification/lS5kFmtDUJKjlFslWxEM9hLIFW6jcn4ozQNPnKBWXKhYTDHTr2G58M617Db6lbuuE-22Qz3IhTa-ETFPW8FLy4-njvSLwfzR25tu4vV67IibLxW5m-bg.webp)
+![Slide titled SANNT 1.0: rewards uninterrupted blocks of work, discourages distracting apps, offers curated content](/images/saent/timeboxing-distraction-blocking-gamification/lS5kFmtDUJKjlFslWxEM9hLIFW6jcn4ozQNPnKBWXKhYTDHTr2G58M617Db6lbuuE-22Qz3IhTa-ETFPW8FLy4-njvSLwfzR25tu4vV67IibLxW5m-bg.webp)
 
 _A slide from the deck I created to pitch the idea to a few people. More mockups at the bottom of the article. The full, original presentation is_ [_accessible here_](https://www.dropbox.com/s/14u1uw5oq6s0t78/20140907_SANNT_concept.pdf?dl=0)_._
 
@@ -40,12 +40,12 @@ SANTT was born, or, at least, its idea.
 
 SANNT early mockups 👇️
 
-![](/images/saent/timeboxing-distraction-blocking-gamification/JFjcKwdsphibxX1GEGHY97PSs2w8AFqYNjkwi4h_1yj8Id45V8cHwIUlxRvffOFDOVKOZ5EXNxZk1J13N4ptAiStAOGyBjWi74eI6CvTt28Ev3RYB9ZA.webp)
+![Sketched mockup of a menu bar menu showing time worked, time till the next break, seeds earned, and Break now](/images/saent/timeboxing-distraction-blocking-gamification/JFjcKwdsphibxX1GEGHY97PSs2w8AFqYNjkwi4h_1yj8Id45V8cHwIUlxRvffOFDOVKOZ5EXNxZk1J13N4ptAiStAOGyBjWi74eI6CvTt28Ev3RYB9ZA.webp)
 
-![](/images/saent/timeboxing-distraction-blocking-gamification/6Gyiq8cmZuVI8qrIhGYsuXCYpmr5ydlBxYDxHrKeneJ7a0tSp3c1Zad23JSE5-nxuKHo6Kp2z0sr4ODzyFbi6k7G2-D3DdHsr1Dh-XgkiYMMMkb7afXg.webp)
+![Sketched mockup of a green SANNT pop-up with a clock reading 20 mins completed](/images/saent/timeboxing-distraction-blocking-gamification/6Gyiq8cmZuVI8qrIhGYsuXCYpmr5ydlBxYDxHrKeneJ7a0tSp3c1Zad23JSE5-nxuKHo6Kp2z0sr4ODzyFbi6k7G2-D3DdHsr1Dh-XgkiYMMMkb7afXg.webp)
 
-![](/images/saent/timeboxing-distraction-blocking-gamification/Ps5BiavqbH9CXqNOIBirGH5oDzhqUJrw8avhTsl80kwbvowmK9gNlHpcKvCd3lKLLpqMRsT7Ls1U0-xWuaQY-P6G5HePHlfdZws32cDK3wzCz4zGEC_A.webp)
+![Mockup pop-up asking You sure you want to break your session? with stay SANNT and start Tweetdeck buttons](/images/saent/timeboxing-distraction-blocking-gamification/Ps5BiavqbH9CXqNOIBirGH5oDzhqUJrw8avhTsl80kwbvowmK9gNlHpcKvCd3lKLLpqMRsT7Ls1U0-xWuaQY-P6G5HePHlfdZws32cDK3wzCz4zGEC_A.webp)
 
-![](/images/saent/timeboxing-distraction-blocking-gamification/zB9dkn6Mds46EsUU8YIVQlhmKCCqXPA2JlfG891yNraZwTJPKs8xf1ToXrWN8pPKXjDb40XWWQ24vjnTBmUl_q7KE9oRr-xp6w_LHg4Ins-98TfIj63w.webp)
+![Mockup break pop-up asking what to do this break: go offline, hang around online, or get inspired](/images/saent/timeboxing-distraction-blocking-gamification/zB9dkn6Mds46EsUU8YIVQlhmKCCqXPA2JlfG891yNraZwTJPKs8xf1ToXrWN8pPKXjDb40XWWQ24vjnTBmUl_q7KE9oRr-xp6w_LHg4Ins-98TfIj63w.webp)
 
 _Read next 👉️_ [_2015: Press a button for focus_](/writing/focus-button)

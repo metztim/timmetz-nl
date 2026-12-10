@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@timmetz/losing-sight-of-the-shore-d831f7c9dbb1"
 tags: ["medium"]
 ---
 
-![](/images/medium/a759a4d05dafd05e78e6eea9.webp)
+![Small white rowboat floating in calm shallow water under a wide sky, with distant boats on the horizon](/images/medium/a759a4d05dafd05e78e6eea9.webp)
 
 *Post #6, 2014.10.16 | Roll With the Punches*
 

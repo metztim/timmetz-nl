@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
-![](/images/medium/c14fad76a727455499bf7733.jpg)
+![Disassembled Saent button on a wooden table: white casing halves, the Saent top, a green circuit board, and a battery](/images/medium/c14fad76a727455499bf7733.jpg)
 
 Here’s what I got to focus on: [the Saent product](http://getsaent.com) (this is the first sample from our factory in Shenzhen).
 
@@ -57,7 +57,7 @@ That’s all there is to it; be calm, keep moving forward and focus.
 
 [**Download the free app now**](http://download.saent.com/) to start working smarter, being more focused, and developing better work habits.
 
-![](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
+![Laptop showing the Saent app after a focus session, with buttons to categorize apps, take a break, or start a new session](/images/medium/23424b1e180cb2b2e2c8d613.jpg)
 
 You can download the free version of the Saent app now by clicking the image above.
 
