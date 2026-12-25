@@ -1,74 +1,117 @@
 ---
-import "../styles/global.css";
-import SEOHead from "../components/SEOHead.astro";
-import Sidebar from "../components/Sidebar.astro";
-import MobileNav from "../components/MobileNav.astro";
-import MobileFooter from "../components/MobileFooter.astro";
+import '../styles/global.css';
+import SEOHead from '../components/SEOHead.astro';
+import type { ComponentProps } from 'astro/types';
 
-interface Props {
-  title?: string;
-  description?: string;
-  ogImage?: string;
-  ogType?: string;
-  jsonLd?: object;
-}
+type Props = ComponentProps<typeof SEOHead> & { wide?: boolean };
+const { wide, ...seo } = Astro.props;
+const path = Astro.url.pathname;
 
-const { title, description, ogImage, ogType, jsonLd } = Astro.props;
-const currentPath = Astro.url.pathname;
+const nav = [
+  ['Timeline', '/timeline/'], ['Writing', '/writing/'], ['Projects', '/projects/'], ['Media', '/media/'], ['About', '/about/'],
+];
+const elsewhere = [
+  ['GitHub', 'https://github.com/metztim'],
+  ['LinkedIn', 'https://www.linkedin.com/in/metztim'],
+  ['We Eat Robots', 'https://www.weeatrobots.com'],
+  ['RSS', '/rss.xml'],
+];
+const current = (href: string) => (path === href ? 'page' : path.startsWith(href) ? 'true' : undefined);
 ---
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="alternate" type="application/rss+xml" title="Tim Metz: Writing" href="/rss.xml" />
-  <SEOHead title={title} description={description} ogImage={ogImage} ogType={ogType} jsonLd={jsonLd} />
-  <script is:inline>
-    (function() {
-      var saved = localStorage.getItem('theme');
-      if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-        document.documentElement.classList.add('dark');
-      }
-    })();
-  </script>
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  <MobileNav currentPath={currentPath} />
-  <div class="layout">
-    <Sidebar currentPath={currentPath} />
-    <main class="main" id="main-content" tabindex="-1">
-      <slot />
-    </main>
-  </div>
-  <MobileFooter />
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      (function () {
+        var saved;
+        try { saved = localStorage.getItem('theme'); } catch (e) {}
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.add('js');
+        document.documentElement.classList.toggle('dark', dark);
+      })();
+    </script>
+    <SEOHead {...seo} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="application/rss+xml" title="Tim Metz: Writing" href="/rss.xml" />
+    <link rel="preload" href="/fonts/instrument-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="side">
+      <a class="name" href="/" aria-current={path === '/' ? 'page' : undefined}>Tim Metz</a>
+      <nav aria-label="Main">
+        {nav.map(([label, href]) => <a href={href} aria-current={current(href)}>{label}</a>)}
+      </nav>
+      <ul class="elsewhere">
+        {elsewhere.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
+      </ul>
+      <button class="theme" type="button" aria-label="Dark theme" aria-pressed="false">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.25" /><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" /></svg>
+      </button>
+    </header>
+    <main id="main" class:list={{ wide }}><slot /></main>
+    <footer class="foot">
+      <ul class="elsewhere">
+        {elsewhere.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
+      </ul>
+    </footer>
+  </body>
 </html>
 
+<script>
+  const root = document.documentElement;
+  const button = document.querySelector<HTMLButtonElement>('.theme')!;
+  const show = () => button.setAttribute('aria-pressed', String(root.classList.contains('dark')));
+  show();
+  button.addEventListener('click', () => {
+    const dark = root.classList.toggle('dark');
+    try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch {}
+    show();
+  });
+</script>
+
 <style>
-  .layout {
-    display: flex;
-    min-height: 100vh;
+  .skip:focus { position: fixed; z-index: 9; top: 12px; left: 12px; background: var(--ink); color: var(--paper); padding: 10px 14px; }
+  .side { padding: 18px var(--pad) 0; position: relative; }
+  .name { font-weight: 700; font-size: 18px; letter-spacing: -.01em; line-height: 28px; }
+  nav { display: flex; justify-content: space-between; gap: 6px 10px; margin-top: 10px; border-bottom: 1px solid var(--rule); }
+  nav a { font-size: 15px; line-height: 20px; padding: 12px 0 13px; margin-bottom: -1px; color: var(--ink-2); border-bottom: 2px solid transparent; }
+  nav a:hover { color: var(--ink); }
+  nav a[aria-current] { color: var(--ink); font-weight: 600; border-color: var(--ink); }
+  .elsewhere { font-size: 14px; color: var(--ink-2); }
+  .elsewhere a { display: inline-block; padding: 4px 0; }
+  .elsewhere a:hover { color: var(--ink); }
+  .side .elsewhere { display: none; }
+  .theme { position: absolute; top: 10px; right: calc(var(--pad) - 13px); width: 44px; height: 44px; border: 0; background: none; padding: 0; cursor: pointer; display: grid; place-items: center; }
+  .theme svg { width: 18px; height: 18px; }
+  .theme circle { fill: none; stroke: currentColor; stroke-width: 1.5; }
+  .theme path { fill: currentColor; }
+  main { padding: 32px var(--pad) 72px; max-width: 1240px; }
+  .foot { padding: 16px var(--pad) 36px; border-top: 1px solid var(--rule); }
+  .foot .elsewhere { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+  @media (max-width: 350px) { nav a { font-size: 14px; } }
+  @media (min-width: 640px) { nav { justify-content: flex-start; gap: 28px; } }
+  @media (min-width: 1000px) {
+    body { padding-left: var(--side); }
+    .side { position: fixed; inset: 0 auto 0 0; width: var(--side); padding: 40px 0 28px 32px; display: flex; flex-direction: column; align-items: flex-start; overflow-y: auto; }
+    nav { flex-direction: column; gap: 0; margin: 26px 0 32px; border: 0; }
+    nav a { font-size: 16px; padding: 6px 0; margin: 0; border: 0; position: relative; }
+    /* The current page sits on its own piece of the line. */
+    nav a[aria-current]::before { content: ""; position: absolute; left: -32px; top: 50%; width: 20px; height: 5px; margin-top: -2.5px; background: var(--ink); }
+    .side .elsewhere { display: block; margin-top: auto; }
+    .theme { position: static; margin: 10px 0 0 -13px; flex: none; }
+    .foot { display: none; }
+    main { padding-block: 44px 110px; }
   }
-
-  .main {
-    flex: 1;
-    min-width: 0;
-    max-width: 640px;
-    padding: 2.5rem 2rem 4rem;
-  }
-
-  @media (max-width: 767px) {
-    .layout {
-      flex-direction: column;
-      min-height: auto;
-    }
-
-    .main {
-      max-width: 100%;
-      padding: 1.5rem 1.25rem 2rem;
-    }
+  @media (min-width: 1500px) {
+    .side { padding-left: 44px; }
+    nav a[aria-current]::before { left: -44px; width: 32px; }
+    main { max-width: 1340px; }
   }
 </style>

@@ -8,10 +8,9 @@ startDate: 2014-11-01
 endDate: 2025-06-01
 tags: ["hardware", "productivity", "startup"]
 sortOrder: 1
-topic: startup
 image:
   src: /images/projects/saent.webp
-  alt: "The Saent button, a round white device with a blue ring of light, beside its box and pouch"
+  alt: "A worker at the factory packs trays full of round white Saent buttons"
 relatedWork: ["saent"]
 ---
 

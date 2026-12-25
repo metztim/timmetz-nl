@@ -58,7 +58,7 @@ Depending on your question, the AI might take a kind of average of different pos
 
 Asking GPT-3 to simulate an individual or a particular method can ensure a focused answer from that unique perspective.
 
-## Template #2: [Improve a draft email or article based on feedback](https://www.timmetz.nl/Improve-draft-email-or-article-based-on-reader-feedback-basic-e86e5d3b3c46451fa250581a7b15e4b8)
+## Template #2: Improve a draft email or article based on feedback
 
 In this second example, we have feedback from someone on a piece of text (like a draft article or email newsletter) and let GPT-3:
 
@@ -70,7 +70,7 @@ Here’s the template:
 
 ![Prompt template with placeholders for reader feedback and a newsletter draft, and two Start AI blocks for the outputs](/images/saent/how-to-talk-to-ai-gpt-3/63d26a37ab81014008c0f500_853d952c82a976aeda824cacf2036d1629d2680e14f7584e290923ed4bdd9533.webp)
 
-[_See this template in action here_](https://www.timmetz.nl/Improve-draft-email-or-article-based-on-reader-feedback-basic-e86e5d3b3c46451fa250581a7b15e4b8)_. Scroll down to the Example section to see a draft I wrote, the extensive comments someone sent me, and how GPT-3 does a great job summarizing that feedback and rewriting the newsletter._
+_See this template in action here. Scroll down to the Example section to see a draft I wrote, the extensive comments someone sent me, and how GPT-3 does a great job summarizing that feedback and rewriting the newsletter._
 
 Takeaways from this second template:
 

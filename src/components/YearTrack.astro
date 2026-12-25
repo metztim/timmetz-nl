@@ -1,0 +1,105 @@
+---
+// One year on its own line. On an article page, `highlight` picks out that article and the marks stop being links.
+import { barsIn, forkPath, projects, ticksIn, part, type Tick } from '../lib/timeline';
+import { year as yearOf, yearRange } from '../lib/dates';
+
+interface Props { year: number; highlight?: string }
+const { year, highlight } = Astro.props;
+const LANE = 28;
+
+const ticks = ticksIn(year);
+const bars = barsIn(year);
+const rings = projects.filter(project => yearOf(project.start) === year);
+const twoLanes = bars.some(bar => bar.lane === 1);
+// Phones leave out the label of a job that starts here, so there may be nothing under the line.
+const unlabeled = !highlight && bars.every(bar => bar.starts || bar.to - bar.from < .3);
+const height = (tick: Tick) => (tick.words ? Math.round(9 + Math.min(tick.words, 3600) / 3600 * 39) : 9);
+
+// Marks too close to tell apart are nudged until they are `gap` percent apart.
+function spread(gap: number) {
+  const x = ticks.map(tick => tick.at * 100);
+  for (let pass = 0; pass < 60; pass++) {
+    for (let i = 1; i < x.length; i++) {
+      const push = (gap - (x[i] - x[i - 1])) / 2;
+      if (push > 0) { x[i - 1] -= push; x[i] += push; }
+    }
+  }
+  const over = Math.max(0, (x.at(-1) ?? 0) - 99.6);
+  return x.map(value => Math.max(.2, value - over).toFixed(2));
+}
+const wide = spread(.36);
+const narrow = spread(1.05);
+const ringsAt = new Map<number, number>();
+const Mark = highlight ? 'span' : 'a';
+const link = (href: string) => (highlight ? {} : { href, tabindex: -1 });
+---
+
+<div class:list={['track', { two: twoLanes, tall: ticks.length > 0, still: highlight, unlabeled }]} aria-hidden="true">
+  {ticks.map((tick, i) => (
+    <Mark class:list={['tick', tick.kind, { here: tick.id === highlight }]} {...link(tick.href)}
+      data-date={highlight ? undefined : tick.date.slice(5).replace('-', '.')} data-title={highlight ? undefined : tick.title}
+      style={`--x:${wide[i]}%;--m:${narrow[i]}%;--h:${height(tick)}px`}></Mark>
+  ))}
+  <i class="base"></i>
+  {bars.map(bar => (
+    <Fragment>
+      {bar.forks && <svg class="fork" style={`--a:${(bar.from * 100).toFixed(2)}%`} width="17" height={LANE + 5} viewBox={`0 0 17 ${LANE + 5}`}><path d={forkPath(LANE)} /></svg>}
+      <i class:list={['bar', { low: bar.lane, starts: bar.starts && bar.from > 0, forked: bar.forks }]} style={`--a:${(bar.from * 100).toFixed(2)}%;--w:${((bar.to - bar.from) * 100).toFixed(2)}%`}></i>
+      {(() => {
+        const span = bar.to - bar.from;
+        // A job that starts late in the year is labeled from its end, so the text stays inside.
+        const right = bar.starts && span < .34;
+        const full = bar.starts || highlight;
+        if (!bar.starts && !highlight && span < .3) return;
+        if (highlight && !bar.starts && span < .2) return;
+        const beside = !right && !bar.forks && bars.some(other => other.forks && other.from === bar.from);
+        const shift = beside || (!right && bar.from === 0 && rings.some(ring => part(ring.start) < .02)) ? 16 : 0;
+        return (
+          <span class:list={['label', { low: bar.lane, starts: bar.starts, right }]} style={right ? `right:${((1 - bar.to) * 100).toFixed(2)}%` : `--l:calc(${(bar.from * 100).toFixed(2)}% + ${shift + (bar.forks ? 16 : 0)}px)`}>
+            <b>{full ? bar.job.company : bar.job.short}</b>{full && <span class="more"> {bar.job.title}{!highlight && ` ${yearRange(bar.job.start, bar.job.endDate)}${bar.job.place ? `, ${bar.job.place}` : ''}`}</span>}
+          </span>
+        );
+      })()}
+    </Fragment>
+  ))}
+  {rings.map(ring => {
+    const x = Math.round(part(ring.start) * 1000) / 10;
+    const n = ringsAt.get(x) ?? 0;
+    ringsAt.set(x, n + 1);
+    return <Mark class="ring" {...link(ring.href)} data-date={highlight ? undefined : String(year)} data-title={highlight ? undefined : ring.title} style={`--x:max(${x}%, 6px);--n:${n}`}></Mark>;
+  })}
+</div>
+
+<style>
+  .track { position: relative; --y: 20px; height: calc(var(--y) + 28px); }
+  .track.tall { --y: 58px; }
+  .track.two { height: calc(var(--y) + 56px); }
+  .track > * { position: absolute; }
+  .base { left: 0; right: 0; top: var(--y); height: 1px; background: var(--axis); }
+  .bar { left: var(--a); width: var(--w); top: calc(var(--y) - 2px); height: 5px; background: var(--ink); }
+  .bar.low { top: calc(var(--y) + 26px); }
+  .bar.forked { left: calc(var(--a) + 15px); width: calc(var(--w) - 15px); }
+  .bar.starts { border-left: 2px solid var(--paper); }
+  .fork { left: var(--a); top: calc(var(--y) - 2px); fill: none; stroke: var(--ink); stroke-width: 5; }
+  .label { top: calc(var(--y) + 8px); font-size: 12px; line-height: 16px; color: var(--ink-2); white-space: nowrap; padding-right: 6px; left: var(--l); max-width: calc(100% - var(--l)); overflow: hidden; text-overflow: ellipsis; }
+  .label.low { top: calc(var(--y) + 36px); }
+  .label b { font-weight: 400; }
+  .label.starts b, .still .label b { color: var(--ink); font-weight: 600; }
+  .label.right { padding: 0; left: auto; max-width: none; }
+  .more { display: none; }
+  .tick { left: var(--m); bottom: calc(100% - var(--y) + 5px); width: 2px; height: var(--h); background: var(--mark); }
+  .tick.media { background: var(--ink); }
+  a.tick::before { content: ""; position: absolute; inset: -6px -1px -4px; }
+  .still .tick { background: var(--axis); }
+  .still .tick.here { background: var(--mark); width: 4px; margin-left: -1px; }
+  .still .ring { border-color: var(--axis); }
+  .ring { left: var(--x); top: calc(var(--y) - 5.5px); width: 12px; height: 12px; margin-left: calc(-6px + var(--n) * 11px); border-radius: 50%; border: 2.5px solid var(--ink); background: var(--paper); }
+  @media (hover: none) { .tick, .ring { pointer-events: none; } }
+  @media (hover: hover) { a.tick:hover { background: var(--ink); } a.tick.media:hover, a.ring:hover { background: var(--mark); } }
+  @media (max-width: 639px) { .track.unlabeled:not(.two) { height: calc(var(--y) + 8px); } }
+  @media (min-width: 640px) {
+    .tick { left: var(--x); }
+    .label { font-size: 13px; }
+    .more { display: inline; }
+  }
+</style>

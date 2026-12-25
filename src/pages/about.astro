@@ -1,113 +1,67 @@
 ---
-import Base from "../layouts/Base.astro";
-import { getCollection } from "astro:content";
+import '../styles/prose.css';
+import Base from '../layouts/Base.astro';
+import Glyph from '../components/Glyph.astro';
+import { yearRange } from '../lib/dates';
+import { breadcrumbs, graph, person } from '../lib/schema';
+import { jobs } from '../lib/timeline';
 
-const allWork = await getCollection("work");
-const sortedWork = allWork.sort(
-  (a, b) => b.data.startDate.getTime() - a.data.startDate.getTime()
-);
-
-function formatYear(date: Date): string {
-  return date.getFullYear().toString();
-}
+const elsewhere = [
+  ['LinkedIn', 'https://www.linkedin.com/in/metztim'],
+  ['GitHub', 'https://github.com/metztim'],
+  ['X', 'https://x.com/timmetz'],
+  ['Medium', 'https://timmetz.medium.com'],
+  ['We Eat Robots', 'https://www.weeatrobots.com'],
+  ['Strava', 'https://www.strava.com/athletes/25581404'],
+];
 ---
 
-<Base title="About" description="Bio, work history, and background of Tim Metz.">
+<Base title="About" description="Tim Metz builds AI systems at Animalz, makes the focus timer Lifeline, and writes We Eat Robots. The route there ran through television, Beijing, and a hardware startup."
+  ogType="profile" jsonLd={graph(person, breadcrumbs(['Tim Metz', '/'], ['About', '/about/']))}>
   <h1 class="page-title">About</h1>
-
-  <div class="prose bio">
+  <div class="prose">
     <p>
-      I lead marketing and AI innovation at <a href="https://www.animalz.co" target="_blank" rel="noopener noreferrer">Animalz</a>,
-      a B2B content marketing agency, where I build AI systems for research, writing,
-      and editing. On the side I make <a href="/projects/lifeline">Lifeline</a>, a macOS
-      focus timer, and write <a href="/projects/we-eat-robots">We Eat Robots</a>, a newsletter
-      about AI, productivity, and thinking for yourself.
+      I build AI systems for research, writing, and editing at <a href="https://www.animalz.co">Animalz</a>, a B2B content marketing agency, where I’m Director of AI &amp; Product. On the side I make <a href="/projects/lifeline/">Lifeline</a>, a focus timer for the Mac, and write <a href="/projects/we-eat-robots/">We Eat Robots</a>, a newsletter about AI, productivity, and thinking for yourself.
     </p>
     <p>
-      I started building websites in 1998, during the first dot-com wave, then spent years
-      in video and television: producing electronic
-      music TV for DanceTrippin between Amsterdam and Ibiza, making an award-winning daily
-      video blog, and traveling the continent for Inside Africa, an internet documentary
-      project.
+      I didn’t get here in a straight line. I started out building websites in 1998, during the first dot-com wave, and then left the web for television: electronic music at DanceTrippin, filmed between Amsterdam and Ibiza. In 2006 I shot a documentary in Kenya, <a href="/writing/series/inside-africa/">Inside Africa</a>, and wrote a diary along the way. After that I co-founded a video production company, where we made a daily video blog that won a Dutch Bloggies award.
     </p>
     <p>
-      In 2008 I moved to Beijing to build the China office of a Dutch digital agency, and
-      Asia has been home base for most of the years since: running DanceTrippin, publishing
-      mobile games at Happylatte, co-founding <a href="/projects/saent">Saent</a> (a physical
-      button plus software for focused work), and leading global marketing at KaiOS, the
-      mobile OS named one of TIME's 100 Best Inventions of 2019.
+      In 2008 I moved to Beijing to set up the China office of a Dutch digital agency. I returned to Europe to run DanceTrippin from Amsterdam and Sofia, and went back to Beijing to publish mobile games at Happylatte.
     </p>
     <p>
-      Along the way I've lived in the Netherlands, Barcelona, Ibiza, Nairobi, Beijing, Sofia,
-      and Hong Kong. These days I'm on Koh Samui, Thailand, with my wife and two kids.
+      In 2014 I co-founded <a href="/projects/saent/">Saent</a>, a button and an app for focused work. We shipped 2,000 buttons, made at least <a href="/writing/34-mistakes-we-made-during-our-crowdfunding-campaign-8fdf877015d1/">34 mistakes</a> in the crowdfunding campaign alone, and <a href="/writing/productive-in-the-real-world/">ran out of money</a>. So I took a job at KaiOS, the operating system for smart feature phones that TIME named one of the 100 Best Inventions of 2019, and kept working on the software. That software became Lifeline.
     </p>
     <p>
-      This site collects my projects, writing, videos, and experiments.
+      Along the way I’ve lived in the Netherlands, Barcelona, Ibiza, Nairobi, Beijing, Sofia, and Hong Kong. These days I’m on Koh Samui, Thailand, with my wife and two kids.
     </p>
   </div>
 
   <section class="section">
     <h2>Work</h2>
-    <ul class="work-list">
-      {sortedWork.map(entry => (
-        <li>
-          <span class="work-company">{entry.data.company}</span><span>: {entry.data.title} </span>
-          <span class="work-dates">
-            ({formatYear(entry.data.startDate)}&ndash;{entry.data.endDate ? formatYear(entry.data.endDate) : "present"})
-          </span>
-          {entry.data.location && (
-            <span class="work-location"> &middot; {entry.data.location}</span>
-          )}
-        </li>
+    <ul class="work ruled">
+      {[...jobs].reverse().map(job => (
+        <li><Glyph kind="work" /><b>{job.company}</b><span>{job.title}</span><span class="place">{job.place}</span><span class="date">{yearRange(job.start, job.endDate)}</span></li>
       ))}
     </ul>
+    <a class="link" href="/timeline/">Timeline</a>
+  </section>
+
+  <section class="section">
+    <h2>Elsewhere</h2>
+    <ul class="link-list">{elsewhere.map(([label, href]) => <li><a href={href} rel="me">{label}</a></li>)}</ul>
   </section>
 </Base>
 
 <style>
-  .page-title {
-    font-size: 30px;
-    margin-bottom: 2rem;
-  }
-
-  .bio {
-    margin-bottom: 3rem;
-  }
-
-  .section {
-    margin-bottom: 3rem;
-  }
-
-  .section h2 {
-    font-size: 20px;
-    margin-bottom: 1rem;
-  }
-
-  .work-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    padding: 0;
-  }
-
-  .work-list li {
-    line-height: 1.5;
-  }
-
-  .work-company {
-    font-weight: 600;
-    color: var(--color-text-primary);
-  }
-
-  .work-dates {
-    font-family: var(--font-mono);
-    font-size: 13px;
-    color: var(--color-text-muted);
-  }
-
-  .work-location {
-    font-size: 14px;
-    color: var(--color-text-muted);
+  .work li { display: grid; grid-template-columns: 16px 1fr auto; gap: 0 12px; padding: 11px 0 12px; align-items: baseline; }
+  .work :global(.glyph) { align-self: start; margin-top: 4.5px; }
+  .work span { color: var(--ink-2); grid-column: 2; }
+  .work .date { grid-column: 3; grid-row: 1; }
+  @media (min-width: 640px) {
+    .work li { grid-template-columns: 16px 190px minmax(0, 1fr) 160px 90px; }
+    .work span { grid-column: auto; }
+    .work .place { grid-column: 4; }
+    .work .date { grid-column: 5; text-align: right; }
   }
 </style>

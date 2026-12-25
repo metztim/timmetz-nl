@@ -1,0 +1,35 @@
+---
+import Out from './Out.astro';
+import { isoDay, monthDay, year } from '../lib/dates';
+import { topics } from '../lib/topics';
+import { hrefOf, isHosted, readingMinutes, type Post } from '../lib/writing';
+
+interface Props { post: Post; fullDate?: boolean }
+const { post, fullDate = false } = Astro.props;
+const { title, pubDate, updatedDate, sourceName, tags, minor, lang } = post.data;
+const refreshed = updatedDate && (year(updatedDate) === year(pubDate) ? monthDay(updatedDate) : `${year(updatedDate)}.${monthDay(updatedDate)}`);
+// What the archive search should find beyond the visible text.
+const extra = [...tags.map(tag => tag.replaceAll('-', ' ')), ...post.data.topics.map(topic => topics[topic].label)].join(' ').toLowerCase();
+---
+<li class:list={['entry', { minor }]} data-extra={extra}>
+  <a href={hrefOf(post)}>
+    <time datetime={isoDay(pubDate)}>{fullDate ? `${year(pubDate)}.${monthDay(pubDate)}` : monthDay(pubDate)}</time>
+    <span class="title" lang={lang}>{title}{refreshed && <span class="refreshed"> refreshed <time datetime={isoDay(updatedDate)}>{refreshed}</time></span>}</span>
+    {isHosted(post)
+      ? <span class="source">{readingMinutes(post)} min</span>
+      : <span class="source">{sourceName}<Out /></span>}
+  </a>
+</li>
+<style>
+  a { display: grid; grid-template-columns: 50px 1fr; gap: 0 8px; align-items: baseline; padding: 6px 0; }
+  .title { font-size: 17px; line-height: 1.35; }
+  .minor .title { color: var(--ink-2); }
+  .source { grid-column: 2; font-size: 13px; color: var(--ink-2); }
+  .refreshed { margin-left: 6px; font: 13px/1 var(--sans); color: var(--ink-2); white-space: nowrap; }
+  .refreshed time { font-size: 12px; }
+  @media (min-width: 640px) {
+    a { grid-template-columns: 56px minmax(0, 1fr) auto; gap: 0 14px; }
+    .title { font-size: 18px; }
+    .source { grid-column: auto; text-align: right; }
+  }
+</style>

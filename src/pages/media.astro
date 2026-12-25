@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Out from '../components/Out.astro';
+import { partialMonthDay, year } from '../lib/dates';
+import { breadcrumbs, graph } from '../lib/schema';
+import { media } from '../lib/timeline';
+
+const label = { interview: 'Interview', podcast: 'Podcast', talk: 'Talk', press: 'Press', award: 'Award', video: 'Video' };
+const groups = [...Map.groupBy(media, item => year(item.start))];
+---
+
+<Base title="Media" description="Interviews, podcasts, talks, press, and videos with or by Tim Metz."
+  jsonLd={graph(breadcrumbs(['Tim Metz', '/'], ['Media', '/media/']))}>
+  <h1 class="page-title">Media <em>{media.length}</em></h1>
+  {groups.map(([y, items]) => (
+    <section class="year">
+      <h2>{y}</h2>
+      <ul>
+        {items.map(item => (
+          <li><a href={item.url}>
+            <span class="date">{partialMonthDay(item.date)}</span>
+            <span class="what"><b lang={item.lang}>{item.title}</b>{item.description && <span>{item.description}</span>}</span>
+            <span class="where">{item.publication}<Out /></span>
+            <span class="kind">{label[item.type]}</span>
+          </a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>
+
+<style>
+  .year { border-top: 1px solid var(--rule); padding: 14px 0 18px; }
+  .year h2 { font: 700 22px/1 var(--sans); letter-spacing: -.025em; margin-bottom: 6px; }
+  a { display: grid; grid-template-columns: 50px minmax(0, 1fr) auto; gap: 2px 8px; padding: 9px 0; align-items: baseline; }
+  .what { grid-column: 2 / -1; }
+  .what b { display: block; line-height: 1.35; }
+  .what span { display: block; color: var(--ink-2); font-size: 15px; margin-top: 2px; text-wrap: pretty; }
+  .where, .kind { font-size: 14px; color: var(--ink-2); }
+  .where { grid-column: 2; }
+  @media (min-width: 800px) {
+    a { grid-template-columns: 56px minmax(0, 1fr) 190px 72px; gap: 0 20px; padding: 10px 0; }
+    .what, .where { grid-column: auto; }
+    .what b { font-size: 17px; }
+  }
+  @media (min-width: 1000px) {
+    .year { display: grid; grid-template-columns: 112px minmax(0, 1fr); }
+    .year h2 { padding-top: 12px; font-size: 24px; }
+  }
+</style>

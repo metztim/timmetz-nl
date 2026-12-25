@@ -3,7 +3,7 @@ title: "Director of AI & Product"
 company: "Animalz"
 description: "Building the AI systems of a B2B content marketing agency."
 startDate: 2024-01-01
-location: "Remote (Koh Samui, Thailand)"
+location: "Koh Samui, Thailand (remote)"
 highlights:
   - "Built Animalz Intelligence OS, the agency's AI content operations platform"
   - "Published Claude Code plugins for content work"

@@ -1,0 +1,13 @@
+---
+import Out from './Out.astro';
+import { isoDay, monthDay } from '../lib/dates';
+import { hrefOf, isHosted, type Post } from '../lib/writing';
+interface Props { post: Post }
+const { post } = Astro.props;
+---
+<li>
+  <a href={hrefOf(post)}>
+    <time datetime={isoDay(post.data.pubDate)}>{monthDay(post.data.pubDate)}</time>
+    <span class="title" lang={post.data.lang}>{post.data.title}{!isHosted(post) && <Out />}</span>
+  </a>
+</li>

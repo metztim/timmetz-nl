@@ -1,27 +1,128 @@
 ---
-import Post from "../../layouts/Post.astro";
-import { getCollection, render } from "astro:content";
+import '../../styles/prose.css';
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Out from '../../components/Out.astro';
+import YearTrack from '../../components/YearTrack.astro';
+import { isoDay, monthDay, year } from '../../lib/dates';
+import { article, breadcrumbs, graph, person } from '../../lib/schema';
+import { topics } from '../../lib/topics';
+import { allWriting, hrefOf, isHosted, readingMinutes, related, seriesOf, summaryOf } from '../../lib/writing';
 
-export async function getStaticPaths() {
-  // Pointer entries (originalUrl set) live on their canonical external site —
-  // the index links straight out, so no detail page is generated for them.
-  const writing = await getCollection("writing", ({ data }) => !data.draft && !data.originalUrl);
-  return writing.map(post => ({
-    params: { slug: post.id },
-    props: { post },
-  }));
-}
+// Pointer entries (originalUrl set) live on their own site, so they get no page here.
+export const getStaticPaths = () => allWriting.filter(isHosted).map(post => ({ params: { slug: post.id }, props: { post } }));
 
 const { post } = Astro.props;
-const { Content } = await render(post);
+const { title, pubDate, updatedDate, sourceName, saentEnded, mediumUrl, lang } = post.data;
+const { Content, headings } = await render(post);
+const contents = headings.filter(heading => heading.depth === 2 && heading.slug !== 'footnote-label');
+const inSeries = seriesOf(post);
+const previous = inSeries?.posts[inSeries.part - 2];
+const next = inSeries?.posts[inSeries.part];
+const topic = post.data.topics[0];
+const more = related(post);
+const dotted = (date: Date) => `${year(date)}.${monthDay(date)}`;
+const path = `/writing/${post.id}/`;
+const image = `/og/writing/${post.id}.png`;
 ---
 
-<Post
-  title={post.data.title}
-  description={post.data.description}
-  pubDate={post.data.pubDate}
-  updatedDate={post.data.updatedDate}
-  mediumUrl={post.data.mediumUrl}
->
-  <Content />
-</Post>
+<Base title={title} description={summaryOf(post)} ogType="article" ogImage={image} published={isoDay(pubDate)} modified={updatedDate && isoDay(updatedDate)}
+  jsonLd={graph(article(post, image), person, breadcrumbs(['Tim Metz', '/'], ['Writing', '/writing/'], [title, path]))}>
+  <link slot="head" rel="alternate" type="text/markdown" href={`/writing/${post.id}.md`} />
+  <article>
+    <header>
+      <p class="facts">
+        <time datetime={isoDay(pubDate)}>{dotted(pubDate)}</time>
+        {updatedDate && <span>refreshed <time datetime={isoDay(updatedDate)}>{dotted(updatedDate)}</time></span>}
+        {sourceName && <span>{sourceName}</span>}
+        <span>{readingMinutes(post)} min</span>
+      </p>
+      <h1 lang={lang}>{title}</h1>
+      <a class="where" href={`/timeline/#${year(pubDate)}`} aria-label={`${year(pubDate)} on the timeline`}>
+        <span class="on">{year(pubDate)}</span>
+        <YearTrack year={year(pubDate)} highlight={post.id} />
+      </a>
+      {saentEnded && <p class="note">Saent ended in 2025. The button, app, and community mentioned here are no longer available; the software continues as <a href="/projects/lifeline/">Lifeline</a>.</p>}
+    </header>
+    <div class="columns">
+      <div class="prose" lang={lang}><Content /></div>
+      {contents.length >= 4 && (
+        <nav class="contents" aria-label="Contents"><ol>{contents.map(heading => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></nav>
+      )}
+    </div>
+    <footer>
+      {mediumUrl && <p class="medium"><a class="link" href={mediumUrl}>Read on Medium<Out /></a></p>}
+      {inSeries && (
+        <section>
+          <h2><a href={`/writing/series/${inSeries.series.slug}/`}>{inSeries.series.title}</a></h2>
+          <div class="steps">
+            {previous && <a href={hrefOf(previous)}><span>Previous</span><span class="title">{previous.data.title}</span></a>}
+            {next && <a href={hrefOf(next)}><span>Next</span><span class="title">{next.data.title}</span></a>}
+          </div>
+        </section>
+      )}
+      {more.length > 0 && (
+        <section>
+          <h2>More on <a href={`/writing/topics/${topic}/`}>{topics[topic].label}</a></h2>
+          <ul class="more ruled">
+            {more.map(other => <li><a href={hrefOf(other)}><span class="date">{year(other.data.pubDate)}</span><span class="title">{other.data.title}</span><span class="min">{readingMinutes(other)} min</span></a></li>)}
+          </ul>
+        </section>
+      )}
+    </footer>
+  </article>
+</Base>
+
+<script>
+  // Marks the section being read in the contents list.
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.contents a')];
+  const targets = links.map(link => document.getElementById(decodeURIComponent(link.hash.slice(1))));
+  if (links.length) {
+    const update = () => {
+      const now = targets.findLastIndex(target => target && target.getBoundingClientRect().top < 140);
+      links.forEach((link, i) => { if (i === now) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current'); });
+    };
+    addEventListener('scroll', update, { passive: true });
+    update();
+  }
+</script>
+
+<style>
+  .facts { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; font-size: 14px; color: var(--ink-2); }
+  h1 { font: 600 34px/1.1 var(--serif); letter-spacing: -.028em; text-wrap: balance; margin-top: 12px; max-width: 16em; overflow-wrap: break-word; }
+  .where { display: grid; grid-template-columns: 50px 1fr; margin: 22px 0 30px; }
+  .on { font-weight: 700; font-size: 15px; line-height: 20px; padding-top: 48.5px; }
+  .where:hover .on { color: var(--mark); }
+  .note { background: var(--wash); padding: 14px 16px 15px; font-size: 15px; max-width: 644px; margin-bottom: 28px; }
+  .note a { text-decoration: underline; text-decoration-color: var(--mark); text-decoration-thickness: 1.5px; text-underline-offset: .18em; }
+  .contents { display: none; }
+  footer { margin-top: 64px; border-top: 2px solid var(--ink); padding-top: 26px; display: grid; gap: 44px; max-width: 780px; }
+  .medium .link { margin: 0; }
+  footer h2 { font: 700 20px/1.2 var(--sans); letter-spacing: -.015em; margin-bottom: 12px; }
+  footer h2 a { text-decoration: underline; text-decoration-color: var(--mark); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  footer h2 a:hover { color: var(--mark); }
+  .steps { display: grid; gap: 20px 40px; }
+  .steps a > span:first-child { display: block; font-size: 14px; color: var(--ink-2); margin-bottom: 4px; }
+  .steps .title { display: block; font-size: 22px; line-height: 1.22; font-weight: 500; letter-spacing: -.012em; text-wrap: balance; }
+  .more a { display: grid; grid-template-columns: 50px 1fr auto; gap: 0 12px; padding: 12px 0 13px; align-items: baseline; }
+  .more .title { font-size: 18px; line-height: 1.3; }
+  .min { font-size: 13px; color: var(--ink-2); }
+  @media (min-width: 640px) {
+    h1 { font-size: 48px; line-height: 1.05; }
+    .where { grid-template-columns: 76px 1fr; }
+    .on { font-size: 24px; letter-spacing: -.03em; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    .more .title { font-size: 20px; }
+  }
+  @media (min-width: 1000px) {
+    h1 { font-size: 60px; line-height: 1.02; letter-spacing: -.034em; }
+    .where { margin: 30px 0 44px; }
+  }
+  @media (min-width: 1200px) {
+    .columns { display: grid; grid-template-columns: minmax(0, 644px) 1fr; gap: 80px; }
+    .contents { display: block; position: sticky; top: 48px; align-self: start; font-size: 14px; line-height: 1.35; color: var(--ink-2); max-height: calc(100vh - 96px); overflow-y: auto; }
+    .contents a { display: block; padding: 6px 0; }
+    .contents a:hover, .contents [aria-current] { color: var(--ink); }
+    .contents [aria-current] { font-weight: 600; }
+  }
+</style>

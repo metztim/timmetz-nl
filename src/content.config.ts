@@ -51,16 +51,6 @@ const writing = defineCollection({
   }),
 });
 
-const posts = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
-  schema: z.object({
-    pubDate: z.coerce.date(),
-    linkedinUrl: z.url().optional(),
-    tags: z.array(z.string()).default([]),
-    draft: z.boolean().default(false),
-  }),
-});
-
 const work = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/work' }),
   schema: z.object({
@@ -101,9 +91,11 @@ const media = defineCollection({
     publication: z.string(),
     description: z.string().optional(),
     youtubeId: z.string().optional(),
+    // Id of the project it is about; lists it on that project's page.
+    project: z.string().optional(),
     // Language of the page itself, when it isn't English.
     lang: z.string().optional(),
   }),
 });
 
-export const collections = { projects, writing, work, media, workflows, posts };
+export const collections = { projects, writing, work, media, workflows };

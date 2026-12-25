@@ -63,7 +63,8 @@
     "url": "https://www.youtube.com/watch?v=uAnMcfGpGuk",
     "publication": "Saent",
     "description": "Four minutes on asking ChatGPT and Claude questions about your Lifeline data.",
-    "youtubeId": "uAnMcfGpGuk"
+    "youtubeId": "uAnMcfGpGuk",
+    "project": "lifeline"
   },
   {
     "id": "fit-nl-podcast-168",
@@ -83,7 +84,8 @@
     "url": "https://www.youtube.com/playlist?list=PL_qRK9nRKM_lJQ09W94fRSR3Ccz24ti7_",
     "publication": "Saent",
     "description": "Explainer videos for Lifeline’s Pro features.",
-    "youtubeId": "76erVon19L8"
+    "youtubeId": "76erVon19L8",
+    "project": "lifeline"
   },
   {
     "id": "chatgpt-prompt-templates",
@@ -113,7 +115,8 @@
     "url": "https://www.youtube.com/playlist?list=PL_qRK9nRKM_lvoyAfpOcBwTWOMfg44P1k",
     "publication": "Saent",
     "description": "Short videos on the features of the Lifeline focus timer.",
-    "youtubeId": "TUg0VVYmidM"
+    "youtubeId": "TUg0VVYmidM",
+    "project": "lifeline"
   },
   {
     "id": "how-our-tools-shape-our-days",
@@ -255,7 +258,8 @@
     "url": "https://www.youtube.com/watch?v=bJ_V9J_prpM",
     "publication": "Saent",
     "description": "One-minute preview of Lifeline, the macOS focus timer that grew out of Saent.",
-    "youtubeId": "bJ_V9J_prpM"
+    "youtubeId": "bJ_V9J_prpM",
+    "project": "lifeline"
   },
   {
     "id": "app-developer-magazine-kaios",
@@ -274,7 +278,8 @@
     "url": "https://www.youtube.com/watch?v=l3N-GKR2fxE",
     "publication": "Saent",
     "description": "One-minute product video for the Saent device and desktop app.",
-    "youtubeId": "l3N-GKR2fxE"
+    "youtubeId": "l3N-GKR2fxE",
+    "project": "saent"
   },
   {
     "id": "saent-box-kickstarter-draft",
@@ -284,7 +289,8 @@
     "url": "https://www.youtube.com/watch?v=xHpxBcnkJkA",
     "publication": "Saent",
     "description": "Draft Kickstarter video for the Saent Box, shared to collect feedback.",
-    "youtubeId": "xHpxBcnkJkA"
+    "youtubeId": "xHpxBcnkJkA",
+    "project": "saent"
   },
   {
     "id": "laughing-squid-saent-button",
@@ -293,7 +299,8 @@
     "date": "2017-02-20",
     "url": "https://laughingsquid.com/saent-a-magic-button-that-helps-boost-productivity-by-blocking-digital-and-physical-distractions/",
     "publication": "Laughing Squid",
-    "description": "Post by Justin Page on the Saent button and its app."
+    "description": "Post by Justin Page on the Saent button and its app.",
+    "project": "saent"
   },
   {
     "id": "meet-saent-button",
@@ -303,7 +310,8 @@
     "url": "https://www.youtube.com/watch?v=N2h6moWXWAA",
     "publication": "Saent",
     "description": "One-minute product video for the Saent button.",
-    "youtubeId": "N2h6moWXWAA"
+    "youtubeId": "N2h6moWXWAA",
+    "project": "saent"
   },
   {
     "id": "beijing-vlog-2017",
@@ -342,7 +350,8 @@
     "url": "https://www.youtube.com/watch?v=2BiHyrXNdtw",
     "publication": "Saent",
     "description": "The 75-second video we made for our Y Combinator application.",
-    "youtubeId": "2BiHyrXNdtw"
+    "youtubeId": "2BiHyrXNdtw",
+    "project": "saent"
   },
   {
     "id": "emergent-leader-podcast-14",
@@ -351,7 +360,8 @@
     "date": "2015-10-29",
     "url": "https://web.archive.org/web/20160107071637/http://www.mikestpierre.com:80/blog/2015/10/29/emergent-leader-podcast-episode-14-interview-with-tim-metz",
     "publication": "Emergent Leader Podcast",
-    "description": "Host Mike St. Pierre and I talk about Getting Things Done, focus, and Saent."
+    "description": "Host Mike St. Pierre and I talk about Getting Things Done, focus, and Saent.",
+    "project": "saent"
   },
   {
     "id": "slashgear-saent-button",
@@ -360,7 +370,8 @@
     "date": "2015-09-04",
     "url": "https://www.slashgear.com/saent-smart-device-aims-to-make-you-more-productive-at-the-office-04401662/",
     "publication": "SlashGear",
-    "description": "Short article on the Saent device while it was on Indiegogo."
+    "description": "Short article on the Saent device while it was on Indiegogo.",
+    "project": "saent"
   },
   {
     "id": "new-atlas-saent-button",
@@ -369,7 +380,8 @@
     "date": "2015-08-18",
     "url": "https://newatlas.com/saent-productivity-device/38969/",
     "publication": "New Atlas",
-    "description": "Article on the Saent controller and its companion app during the crowdfunding campaign."
+    "description": "Article on the Saent controller and its companion app during the crowdfunding campaign.",
+    "project": "saent"
   },
   {
     "id": "quartz-saent-button",
@@ -378,7 +390,8 @@
     "date": "2015-08-04",
     "url": "https://web.archive.org/web/20150806162944/http://qz.com:80/470306/this-new-product-wants-to-make-you-work-even-harder-and-give-you-points-when-you-do/",
     "publication": "Quartz",
-    "description": "By Thu-Huong Ha, on Saent’s focus sessions and points system."
+    "description": "By Thu-Huong Ha, on Saent’s focus sessions and points system.",
+    "project": "saent"
   },
   {
     "id": "citylab-saent-button",
@@ -387,7 +400,8 @@
     "date": "2015-07-30",
     "url": "https://web.archive.org/web/20150731200511/http://www.citylab.com/navigator/2015/07/mute-your-distractions/399989/",
     "publication": "CityLab",
-    "description": "Article on how Saent blocks preselected apps and sites and adapts to a user's work patterns."
+    "description": "Article on how Saent blocks preselected apps and sites and adapts to a user's work patterns.",
+    "project": "saent"
   },
   {
     "id": "tech-times-saent-button",
@@ -396,7 +410,8 @@
     "date": "2015-07-30",
     "url": "https://www.techtimes.com/articles/73255/20150730/saents-real-life-mute-button-promises-block-out-distractions.htm",
     "publication": "Tech Times",
-    "description": "Article on Saent's Bluetooth button as a distraction blocker and input device."
+    "description": "Article on Saent's Bluetooth button as a distraction blocker and input device.",
+    "project": "saent"
   },
   {
     "id": "profhacker-saent",
@@ -405,7 +420,8 @@
     "date": "2015-07-30",
     "url": "https://web.archive.org/web/20150801041209/http://chronicle.com:80/blogs/profhacker/defend-against-disruption-and-distraction/60629",
     "publication": "The Chronicle of Higher Education (ProfHacker)",
-    "description": "Blog post on distraction that covers Saent and my interview on the Productivityist Podcast."
+    "description": "Blog post on distraction that covers Saent and my interview on the Productivityist Podcast.",
+    "project": "saent"
   },
   {
     "id": "fast-company-saent-button",
@@ -414,7 +430,8 @@
     "date": "2015-07-29",
     "url": "https://web.archive.org/web/20180730213618/https://www.fastcompany.com/3049129/this-big-white-button-mutes-your-life-so-you-can-get-work-done",
     "publication": "Fast Company",
-    "description": "Article by Mark Wilson on the Saent button and its timed work sessions."
+    "description": "Article by Mark Wilson on the Saent button and its timed work sessions.",
+    "project": "saent"
   },
   {
     "id": "ubergizmo-saent-button",
@@ -423,7 +440,8 @@
     "date": "2015-07-29",
     "url": "https://www.ubergizmo.com/2015/07/saent-button-focus-on-work/",
     "publication": "Ubergizmo",
-    "description": "Short article on how the Saent button starts sessions of 30, 50, or 90 minutes."
+    "description": "Short article on how the Saent button starts sessions of 30, 50, or 90 minutes.",
+    "project": "saent"
   },
   {
     "id": "deep-house-amsterdam-saent",
@@ -432,7 +450,8 @@
     "date": "2015-07-27",
     "url": "https://web.archive.org/web/20180110144700/http://www.deephouseamsterdam.com/saent-is-the-magic-button-to-eliminate-online-distractions/",
     "publication": "Deep House Amsterdam",
-    "description": "What Saent could do for music producers."
+    "description": "What Saent could do for music producers.",
+    "project": "saent"
   },
   {
     "id": "dj-mag-saent-interview",
@@ -441,7 +460,8 @@
     "date": "2015-07-24",
     "url": "https://web.archive.org/web/20150917071321/http://djmag.com:80/content/button-could-help-you-finish-your-tracks",
     "publication": "DJ Mag",
-    "description": "Q&A by Charlie Small about using Saent in the music studio."
+    "description": "Q&A by Charlie Small about using Saent in the music studio.",
+    "project": "saent"
   },
   {
     "id": "productivityist-podcast-saent",
@@ -450,7 +470,8 @@
     "date": "2015-07-14",
     "url": "https://aproductiveconversation.transistor.fm/s1/47",
     "publication": "The Productivityist Podcast",
-    "description": "Host Mike Vardy and I talk about distractions and the Saent device."
+    "description": "Host Mike Vardy and I talk about distractions and the Saent device.",
+    "project": "saent"
   },
   {
     "id": "newsweek-japan-saent-button",
@@ -460,7 +481,8 @@
     "url": "https://www.newsweekjapan.jp/articles/-/846",
     "publication": "Newsweek Japan",
     "description": "Japanese edition of the Newsweek article on the Saent button.",
-    "lang": "ja"
+    "lang": "ja",
+    "project": "saent"
   },
   {
     "id": "newsweek-saent-button",
@@ -469,7 +491,8 @@
     "date": "2015-07-08",
     "url": "https://www.newsweek.com/anti-distraction-button-seeks-increase-productivity-online-329971",
     "publication": "Newsweek",
-    "description": "On the Saent button, and why a physical cue helps people stay focused."
+    "description": "On the Saent button, and why a physical cue helps people stay focused.",
+    "project": "saent"
   },
   {
     "id": "mashable-saent-button",
@@ -478,7 +501,8 @@
     "date": "2015-07-08",
     "url": "https://mashable.com/archive/saent-button",
     "publication": "Mashable",
-    "description": "On the Saent button and app at the start of the Indiegogo campaign."
+    "description": "On the Saent button and app at the start of the Indiegogo campaign.",
+    "project": "saent"
   },
   {
     "id": "thrillist-saent-button",
@@ -487,7 +511,8 @@
     "date": "2015-07-08",
     "url": "https://www.thrillist.com/tech/saent-work-productivity-device-on-indiegogo",
     "publication": "Thrillist",
-    "description": "Article by Brett Williams on the Saent button, first published on sister site Supercompressor."
+    "description": "Article by Brett Williams on the Saent button, first published on sister site Supercompressor.",
+    "project": "saent"
   },
   {
     "id": "techbloke-podcast-saent",
@@ -496,7 +521,8 @@
     "date": "2015-07-07",
     "url": "https://soundcloud.com/techbloke/s01e00",
     "publication": "TechBloke",
-    "description": "The idea for Saent and the plan to raise $100,000 on Indiegogo."
+    "description": "The idea for Saent and the plan to raise $100,000 on Indiegogo.",
+    "project": "saent"
   },
   {
     "id": "saent-crowdfunding-video",
@@ -506,7 +532,8 @@
     "url": "https://www.youtube.com/watch?v=wOgA2yK61iE",
     "publication": "Saent",
     "description": "Campaign video for Saent's 2015 crowdfunding on Indiegogo.",
-    "youtubeId": "wOgA2yK61iE"
+    "youtubeId": "wOgA2yK61iE",
+    "project": "saent"
   },
   {
     "id": "pajamas-remote-work-interview",
@@ -515,7 +542,8 @@
     "date": "2015-04-20",
     "url": "https://pajamas.io/tim-metz-saent/",
     "publication": "Pajamas",
-    "description": "On remote work and building Saent as a distributed team."
+    "description": "On remote work and building Saent as a distributed team.",
+    "project": "saent"
   },
   {
     "id": "ibz-gems-promo",

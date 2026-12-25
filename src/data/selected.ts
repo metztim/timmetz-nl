@@ -1,12 +1,12 @@
 /** The best of the archive, in display order. The first six also go on the home page. */
 export const selected: { id: string; line: string }[] = [
   {
-    id: 'ai-addiction',
-    line: 'AI wrote drafts I took credit for. I wrote this confession by hand, to find out whether I still could.',
-  },
-  {
     id: '34-mistakes-we-made-during-our-crowdfunding-campaign-8fdf877015d1',
     line: 'We asked for $100,000 on Indiegogo and had to halve the goal. I numbered everything we got wrong.',
+  },
+  {
+    id: 'ai-addiction',
+    line: 'AI wrote drafts I took credit for. I wrote this confession by hand, to find out whether I still could.',
   },
   {
     id: 'the-adventures-of-idiot',
@@ -47,5 +47,9 @@ export const selected: { id: string; line: string }[] = [
   {
     id: 'what-only-you-can-tell-ai',
     line: 'AI raises the floor for everyone. To rise above it you still have to be good at something.',
+  },
+  {
+    id: 'my-ai-mess-has-a-fixer',
+    line: 'I built too much with AI, as a non-engineer. How two new releases are helping me clean it up.',
   },
 ];

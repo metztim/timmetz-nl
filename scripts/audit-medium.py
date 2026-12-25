@@ -37,6 +37,9 @@ for entry in manifest['newPosts']:
     assert hashlib.sha256(raw).hexdigest() == record['sha256']
     source = html.fromstring(raw).xpath('//*[@data-field="body"]')[0]
     fragments = source.xpath('.//text()[not(ancestor::*[contains(concat(" ",normalize-space(@class)," ")," graf--title ")]) and not(ancestor::script) and not(ancestor::style)]')
+    # The website drops a heading that only repeats the title, with or without its episode number.
+    title = normalized(parsed.xpath('//h1')[0].text_content()).lower()
+    fragments = [t for t in fragments if normalized(re.sub(r'^#\d+[\s-]*', '', str(t).strip())).lower() not in ('', title)]
     # Ordered-list numbers are rendered markers rather than DOM text.
     missing = [str(t).strip() for t in fragments if len(str(t).strip()) > 30 and normalized(re.sub(r'^\d+\.\s+', '', str(t).strip())) not in saved]
     if missing:

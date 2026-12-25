@@ -1,0 +1,18 @@
+---
+import Glyph from './Glyph.astro';
+import { jobs, media, projects } from '../lib/timeline';
+import { allWriting } from '../lib/writing';
+const items = [
+  ['work', jobs.length, 'jobs'], ['project', projects.length, 'projects'],
+  ['writing', allWriting.length, 'articles'], ['media', media.length, 'media'],
+] as const;
+---
+<ul>
+  {items.map(([kind, count, label]) => <li><a href={`/timeline/#${kind}`}><Glyph kind={kind} /><span>{count} {label}</span></a></li>)}
+</ul>
+<style>
+  ul { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 14px; font-size: 14px; }
+  a { display: flex; align-items: center; gap: 7px; padding: 6px 0; }
+  a:hover { color: var(--mark); }
+  @media (min-width: 640px) { ul { gap: 4px 24px; font-size: 15px; } }
+</style>

@@ -1,0 +1,41 @@
+---
+import Base from '../../../layouts/Base.astro';
+import WritingRow from '../../../components/WritingRow.astro';
+import { breadcrumbs, graph } from '../../../lib/schema';
+import { topicIds, topics, type Topic } from '../../../lib/topics';
+import { byYear, hrefOf, onTopic, selectedWriting } from '../../../lib/writing';
+
+export const getStaticPaths = () => topicIds.map(topic => ({ params: { topic } }));
+const id = Astro.params.topic as Topic;
+const { label, description } = topics[id];
+const posts = onTopic(id);
+const picks = selectedWriting.filter(({ post }) => post.data.topics.includes(id));
+---
+
+<Base title={label} description={`${description} ${posts.length} articles by Tim Metz.`}
+  jsonLd={graph(breadcrumbs(['Tim Metz', '/'], ['Writing', '/writing/'], [label, `/writing/topics/${id}/`]))}>
+  <a class="up" href="/writing/">Writing</a>
+  <h1 class="page-title">{label} <em>{posts.length}</em></h1>
+  <p class="lead-in">{description}</p>
+  {picks.length > 0 && (
+    <ul class="picks">
+      {picks.map(({ post, line }) => <li><a href={hrefOf(post)}><h2 class="title">{post.data.title}</h2><p>{line}</p></a></li>)}
+    </ul>
+  )}
+  {byYear(posts).map(([y, group]) => (
+    <section class="year"><h2>{y}</h2><ul>{group.map(post => <WritingRow post={post} />)}</ul></section>
+  ))}
+</Base>
+
+<style>
+  .picks { display: grid; gap: 26px 40px; margin-bottom: 44px; }
+  .picks .title { font: 500 24px/1.2 var(--serif); letter-spacing: -.015em; text-wrap: balance; }
+  .picks p { margin-top: 6px; color: var(--ink-2); max-width: 32em; text-wrap: pretty; }
+  .year { border-top: 1px solid var(--rule); padding: 16px 0 20px; }
+  .year h2 { font: 700 22px/1 var(--sans); letter-spacing: -.025em; margin-bottom: 8px; }
+  @media (min-width: 640px) { .picks { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 1000px) {
+    .year { display: grid; grid-template-columns: 112px minmax(0, 1fr); }
+    .year h2 { padding-top: 10px; font-size: 24px; }
+  }
+</style>

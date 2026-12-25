@@ -1,0 +1,14 @@
+---
+// The four marks of the line, used wherever a kind needs an icon.
+interface Props { kind: 'work' | 'project' | 'writing' | 'media' }
+const { kind } = Astro.props;
+---
+<i class:list={['glyph', kind]} aria-hidden="true"></i>
+<style>
+  .glyph { display: inline-block; flex: none; position: relative; width: 16px; height: 14px; }
+  .glyph::before { content: ""; position: absolute; }
+  .work::before { left: 0; right: 0; top: 4.5px; height: 5px; background: var(--ink); }
+  .project::before { left: 3px; top: 2px; width: 10px; height: 10px; border: 2px solid var(--ink); border-radius: 50%; }
+  .writing::before { left: 7px; top: 0; width: 2.5px; height: 14px; background: var(--mark); }
+  .media::before { left: 4px; top: 3px; width: 8px; height: 8px; background: var(--ink); }
+</style>

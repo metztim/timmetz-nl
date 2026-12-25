@@ -1,0 +1,191 @@
+---
+import Base from '../layouts/Base.astro';
+import Glyph from '../components/Glyph.astro';
+import Line from '../components/Line.astro';
+import Out from '../components/Out.astro';
+import TimelineArticle from '../components/TimelineArticle.astro';
+import YearTrack from '../components/YearTrack.astro';
+import { partialMonthDay, year, yearRange } from '../lib/dates';
+import { breadcrumbs, graph } from '../lib/schema';
+import { firstYear, highlights, jobs, lastYear, media, projects, years } from '../lib/timeline';
+import { allWriting } from '../lib/writing';
+
+const filters = [
+  ['work', 'Work', jobs.length], ['project', 'Projects', projects.length],
+  ['writing', 'Writing', allWriting.length], ['media', 'Media', media.length],
+] as const;
+
+const rows = years.map(y => {
+  const data = {
+    y,
+    work: jobs.filter(job => year(job.start) === y),
+    project: projects.filter(project => year(project.start) === y),
+    writing: allWriting.filter(post => year(post.data.pubDate) === y),
+    media: media.filter(item => year(item.start) === y),
+  };
+  // Up to six are named outright; a fuller year names its best four.
+  const top = data.writing.length > 6 ? highlights(data.writing, 4) : data.writing;
+  return { ...data, top, has: (['work', 'project', 'writing', 'media'] as const).filter(kind => data[kind].length > 0) };
+});
+const FEW = 4;
+---
+
+<Base title="Timeline" description={`Everything on one line: Tim Metz’s jobs, projects, articles, and media appearances from ${firstYear} to ${lastYear}.`}
+  jsonLd={graph(breadcrumbs(['Tim Metz', '/'], ['Timeline', '/timeline/']))}>
+  <h1 class="page-title">Timeline <em>{firstYear}–{lastYear}</em></h1>
+  <Line />
+
+  <div class="bar">
+    <div class="filters" role="group" aria-label="Show">
+      <button type="button" aria-pressed="true" data-kind=""><span>All</span></button>
+      {filters.map(([kind, label, count]) => (
+        <button type="button" aria-pressed="false" data-kind={kind}><Glyph kind={kind} /><span>{label}</span><em>{count}</em></button>
+      ))}
+    </div>
+    <div class="months" aria-hidden="true">{Array.from({ length: 12 }, (_, i) => <span>{String(i + 1).padStart(2, '0')}</span>)}</div>
+  </div>
+
+  <div class="years">
+    {rows.map(row => (
+      <section id={String(row.y)} class:list={['row', row.has.map(kind => `has-${kind}`), { empty: !row.has.length, tall: row.writing.length > 0 || row.media.some(item => item.date.length > 4) }]}>
+        <h2>{row.y}</h2>
+        <div class="body">
+          <YearTrack year={row.y} />
+          {row.has.length > 0 && (
+            <div class:list={['events', { bare: row.has.length === 1 && row.work.length > 0 }]}>
+              {row.work.length > 0 && (
+                <ul class="things" data-kind="work">
+                  {row.work.map(job => <li><Glyph kind="work" /><span><b>{job.company}</b> {job.title}{job.place && `, ${job.place}`}</span><span class="date">{yearRange(job.start, job.endDate)}</span></li>)}
+                </ul>
+              )}
+              {row.project.length > 0 && (
+                <ul class="things" data-kind="project">
+                  {row.project.map(project => <li><Glyph kind="project" /><span><a href={project.href}><b>{project.title}</b></a> {project.description}</span></li>)}
+                </ul>
+              )}
+              {row.media.length > 0 && (
+                <div data-kind="media">
+                  <ul class="list">
+                    {row.media.slice(0, FEW).map(item => <li><a href={item.url}><span class="date">{partialMonthDay(item.date)}</span><span class="name" lang={item.lang}>{item.title}<Out /></span></a></li>)}
+                  </ul>
+                  {row.media.length > FEW && (
+                    <details><summary>{row.media.length - FEW} more<span class="vh"> media items from {row.y}</span></summary>
+                      <ul class="list">{row.media.slice(FEW).map(item => <li><a href={item.url}><span class="date">{partialMonthDay(item.date)}</span><span class="name" lang={item.lang}>{item.title}<Out /></span></a></li>)}</ul>
+                    </details>
+                  )}
+                </div>
+              )}
+              {row.writing.length > 0 && (
+                <div data-kind="writing">
+                  <ul class="list top">{row.top.map(post => <TimelineArticle post={post} />)}</ul>
+                  {row.top.length !== row.writing.length && (
+                    <details><summary><span class="closed">All {row.writing.length}<span class="vh"> articles from {row.y}</span></span><span class="opened">Fewer</span></summary>
+                      <ul class="list">{row.writing.map(post => <TimelineArticle post={post} />)}</ul>
+                    </details>
+                  )}
+                </div>
+              )}
+            </div>
+          )}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>
+
+<script>
+  import { tooltips } from '../scripts/tooltip';
+  const years = document.querySelector<HTMLElement>('.years')!;
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('.filters button')];
+  tooltips(years);
+
+  function show(kind: string) {
+    if (kind) years.dataset.show = kind; else delete years.dataset.show;
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.kind === kind)));
+  }
+  buttons.forEach(button => button.addEventListener('click', () => {
+    show(button.dataset.kind!);
+    history.replaceState(null, '', button.dataset.kind ? `#${button.dataset.kind}` : location.pathname);
+  }));
+  // The legend links to #work, #project, #writing, and #media.
+  function fromAddress() {
+    const kind = location.hash.slice(1);
+    if (!buttons.some(button => button.dataset.kind && button.dataset.kind === kind)) return;
+    show(kind);
+    document.querySelector('.bar')!.scrollIntoView();
+  }
+  addEventListener('hashchange', fromAddress);
+  fromAddress();
+</script>
+
+<style>
+  .bar { position: sticky; top: 0; z-index: 5; background: var(--paper); margin: 40px calc(var(--pad) * -1) 0; padding: 10px var(--pad) 0; border-bottom: 1px solid var(--rule); --years: 50px; }
+  .filters { display: none; gap: 6px; }
+  :global(.js) .filters { display: flex; }
+  .filters button { height: 40px; padding: 0 10px; border: 1px solid var(--rule); background: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer; font-size: 14px; font-weight: 600; line-height: 1; }
+  .filters em { font-weight: 400; color: var(--ink-2); display: none; }
+  .filters button:hover { border-color: var(--ink); }
+  .filters [aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+  .months { display: grid; grid-template-columns: repeat(12, 1fr); font: 12px/16px var(--mono); color: var(--ink-2); padding: 8px 0 5px; margin-left: var(--years); }
+  .years { --years: 50px; }
+  .row { display: grid; grid-template-columns: var(--years) minmax(0, 1fr); padding-top: 14px; scroll-margin-top: 92px; }
+  .row h2 { font: 700 15px/20px var(--sans); letter-spacing: -.01em; padding-top: 10.5px; }
+  .row.tall h2 { padding-top: 48.5px; }
+  .row.empty { padding-top: 0; }
+  .row.empty :global(.track:not(.two)) { height: 36px; }
+  .events { padding: 12px 0 16px; display: grid; gap: 14px; }
+  .things li { display: grid; grid-template-columns: 16px 1fr auto; gap: 0 10px; padding: 4px 0; color: var(--ink-2); font-size: 15px; line-height: 20px; }
+  .things :global(.glyph) { margin-top: 3px; }
+  .things b { color: var(--ink); }
+  .list :global(a) { display: grid; grid-template-columns: 50px 1fr; align-items: baseline; padding: 5px 0; }
+  .list :global(.title) { font-size: 17px; line-height: 1.35; }
+  .list .name { font-size: 15px; line-height: 1.35; }
+  .list a:hover .name { color: var(--mark); }
+  summary { display: inline-block; margin-left: 50px; padding: 8px 0; font-weight: 600; font-size: 14px; text-decoration: underline; text-decoration-color: var(--mark); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  summary:hover { color: var(--mark); }
+  .opened, [open] > summary .closed { display: none; }
+  [open] > summary .opened { display: inline; }
+  [data-kind="writing"]:has([open]) .top { display: none; }
+  [data-kind="media"] details[open] summary { display: none; }
+
+  /* Filters */
+  .years[data-show="work"] .row:not(.has-work), .years[data-show="project"] .row:not(.has-project),
+  .years[data-show="writing"] .row:not(.has-writing), .years[data-show="media"] .row:not(.has-media) { display: none; }
+  .years[data-show="work"] .events > :not([data-kind="work"]), .years[data-show="project"] .events > :not([data-kind="project"]),
+  .years[data-show="writing"] .events > :not([data-kind="writing"]), .years[data-show="media"] .events > :not([data-kind="media"]) { display: none; }
+  .years:is([data-show="work"], [data-show="project"]) :global(.tick), .years[data-show="writing"] :global(.tick.media),
+  .years[data-show="media"] :global(.tick.writing), .years:is([data-show="work"], [data-show="writing"], [data-show="media"]) :global(.ring) { display: none; }
+  .years:is([data-show="work"], [data-show="project"]) :global(.track) { --y: 20px; }
+  .years:is([data-show="work"], [data-show="project"]) .row.tall h2 { padding-top: 10.5px; }
+  .years[data-show]:not([data-show="work"]) :global(:is(.bar, .fork)) { opacity: .3; }
+
+  @media (max-width: 639px) {
+    .filters { gap: 4px; }
+    .filters button { flex: 1 1 auto; padding: 0 6px; }
+    .filters button :global(.glyph) { display: none; }
+    .years:not([data-show]) .top :global(li:nth-child(n + 4)) { display: none; }
+    /* The list below names the job that starts, so the track doesn't have to. */
+    .row :global(.label.starts) { display: none; }
+  }
+  @media (min-width: 640px) {
+    .bar, .years { --years: 88px; }
+    .filters button { padding: 0 12px; gap: 7px; }
+    .filters em { display: inline; }
+    .row h2 { font-size: 26px; letter-spacing: -.035em; }
+    /* The track itself names the job, so its row is for screen readers only. */
+    [data-kind="work"].things, .events.bare { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); padding: 0; }
+    .body { position: relative; }
+  }
+  @media (min-width: 1000px) {
+    .events { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 16px 48px; padding-bottom: 28px; align-items: start; }
+    .events > * { grid-column: 1; }
+    .events > [data-kind="writing"] { grid-column: 2; grid-row: 1 / span 4; }
+    .events:not(:has([data-kind="project"], [data-kind="media"])) > [data-kind="writing"], .years[data-show] .events > * { grid-column: 1 / -1; }
+    .events:not(:has([data-kind="project"], [data-kind="media"])) .list { columns: 2; column-gap: 48px; }
+    .list :global(li) { break-inside: avoid; }
+  }
+</style>
+<style is:global>
+  .tooltip { position: absolute; z-index: 6; max-width: min(70vw, 420px); padding: 9px 12px 10px; background: var(--ink); color: var(--paper); font-size: 15px; line-height: 1.3; pointer-events: none; }
+  .tooltip .date { display: block; color: inherit; opacity: .75; margin-bottom: 2px; }
+</style>

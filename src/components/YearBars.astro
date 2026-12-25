@@ -1,0 +1,14 @@
+---
+// How many of these pieces came out in each year, on the scale of the whole line.
+import { year } from '../lib/dates';
+import { years } from '../lib/timeline';
+import type { Post } from '../lib/writing';
+interface Props { posts: Post[]; max: number }
+const { posts, max } = Astro.props;
+const counts = years.map(y => posts.filter(post => year(post.data.pubDate) === y).length);
+---
+<span class="bars" aria-hidden="true">{counts.map(count => <i style={count ? `height:${Math.max(3, Math.round(Math.sqrt(count / max) * 26))}px` : undefined}></i>)}</span>
+<style>
+  .bars { display: flex; align-items: flex-end; height: 26px; border-bottom: 1px solid var(--axis); }
+  i { flex: 1; margin-right: 2px; background: var(--mark); }
+</style>

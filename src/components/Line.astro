@@ -1,0 +1,144 @@
+---
+// All years on one line: jobs are bars, projects rings, writing and media bricks stacked by month.
+import { barsIn, forkPath, jobs, part, projects, ticksIn, years } from '../lib/timeline';
+import { allWriting } from '../lib/writing';
+import { year } from '../lib/dates';
+
+const BRICK = 8;
+const LANE = 14;
+const rowOf = (columns: number) => Math.ceil(years.length / columns);
+
+// Labels that would run into their neighbor at 35px a year drop one tier.
+const wide = (text: string) => text.length * 5.4 + 10;
+let freeFrom = -Infinity;
+const labels = jobs.filter((job, i) => jobs[i - 1]?.company !== job.company).map((job, i, list) => {
+  const x = (year(job.start) - years[0] + part(job.start)) * 35;
+  const room = ((list[i + 1] ? year(list[i + 1].start) - years[0] + part(list[i + 1].start) : years.length) * 35) - x;
+  const low = x < freeFrom || wide(job.short) > room;
+  if (!low) freeFrom = x + wide(job.short);
+  return { job, low, place: !low && job.place && wide(job.place) < room ? job.place : undefined };
+});
+
+const cells = years.map((y, i) => {
+  const stacks = new Map<number, number>();
+  // Writing first, so appearances sit on top of the month's writing.
+  const bricks = [...ticksIn(y)].sort((a, b) => b.kind.localeCompare(a.kind)).map(tick => {
+    const level = stacks.get(tick.month) ?? 0;
+    stacks.set(tick.month, level + 1);
+    return { ...tick, level, x: (tick.month + .5) / 12 };
+  });
+  const columns = [0, 0, 0];
+  const rings = projects.filter(project => year(project.start) === y).map(project => {
+    const column = Math.min(2, Math.floor(part(project.start) * 3));
+    return { ...project, column, row: columns[column]++ };
+  });
+  return {
+    y, bricks, rings, bars: barsIn(y), up: Math.max(0, ...stacks.values()) * BRICK + 8,
+    labels: labels.filter(({ job }) => year(job.start) === y),
+    writing: allWriting.filter(post => year(post.data.pubDate) === y).length,
+    major: i % 4 === 0,
+    // Last cell of a wrapped row: its label opens to the left.
+    end4: (i + 1) % rowOf(4) === 0, end2: (i + 1) % rowOf(2) === 0,
+  };
+});
+---
+
+<div class="wrap">
+  <p class="readout" aria-hidden="true"></p>
+  <ol class="line" style={`--n:${years.length};--n2:${rowOf(2)};--n4:${rowOf(4)}`}>
+    {cells.map(cell => (
+      <li class="cell" style={`--up:${cell.up}px`}>
+        <a class:list={['year', { major: cell.major }]} href={`/timeline/#${cell.y}`}>{cell.y}{cell.writing > 0 && <span class="vh">, {cell.writing} {cell.writing === 1 ? 'article' : 'articles'}</span>}</a>
+        <div class="marks" aria-hidden="true">
+          <i class="base"></i>
+          {cell.bars.map(bar => (
+            <Fragment>
+              {bar.forks && <svg class="fork" style={`--a:${bar.from.toFixed(4)}`} width="17" height={LANE + 5} viewBox={`0 0 17 ${LANE + 5}`}><path d={forkPath(LANE)} /></svg>}
+              <i class:list={['bar', { low: bar.lane, starts: bar.starts && bar.from > 0, forked: bar.forks }]} style={`--a:${bar.from.toFixed(4)};--b:${bar.to.toFixed(4)}`}></i>
+            </Fragment>
+          ))}
+          {cell.bricks.map(brick => (
+            <a class:list={['brick', brick.kind]} tabindex="-1" href={brick.href} data-date={brick.date.replaceAll('-', '.')} data-title={brick.title} style={`--x:${brick.x.toFixed(4)};--l:${brick.level}`}></a>
+          ))}
+          {cell.rings.map(ring => (
+            <a class="ring" tabindex="-1" href={ring.href} data-date={String(year(ring.start))} data-title={ring.title} style={`--c:${ring.column};--r:${ring.row}`}></a>
+          ))}
+          {cell.labels.map(({ job, low, place }) => (
+            <span class:list={['label', { low, end4: cell.end4, end2: cell.end2 }]} style={`--a:${part(job.start).toFixed(4)}`}><b>{job.short}</b>{place && <Fragment><br />{place}</Fragment>}</span>
+          ))}
+        </div>
+      </li>
+    ))}
+  </ol>
+</div>
+
+<script>
+  // Shows date and title of the mark under the pointer, in the empty years at the start of the line.
+  document.querySelectorAll<HTMLElement>('.wrap').forEach(wrap => {
+    const readout = wrap.querySelector<HTMLElement>('.readout')!;
+    wrap.addEventListener('pointerover', event => {
+      const mark = (event.target as Element).closest<HTMLElement>('[data-title]');
+      readout.replaceChildren();
+      if (!mark || event.pointerType === 'touch') return;
+      const date = document.createElement('span');
+      date.className = 'date';
+      date.textContent = mark.dataset.date!;
+      readout.append(date, mark.dataset.title!);
+    });
+    wrap.addEventListener('pointerleave', () => readout.replaceChildren());
+  });
+</script>
+
+<style>
+  .wrap { container-type: inline-size; position: relative; }
+  .line { display: flex; flex-wrap: wrap; align-items: flex-end; row-gap: 10px; --cols: var(--n4); --cell: calc(100cqw / var(--cols)); }
+  /* Whole-pixel cells keep the bricks sharp. */
+  @supports (width: round(down, 1px, 1px)) { .line { --cell: round(down, 100cqw / var(--cols), 1px); } }
+  .cell { flex: none; width: var(--cell); position: relative; }
+  .marks { position: relative; height: calc(var(--up) + 96px); --y: var(--up); }
+  .marks > * { position: absolute; }
+  .base { left: 0; right: 0; top: calc(var(--y) + 2px); height: 1px; background: var(--axis); }
+  .bar { left: calc(var(--a) * var(--cell)); width: calc((var(--b) - var(--a)) * var(--cell)); top: var(--y); height: 5px; background: var(--ink); }
+  .bar.low { top: calc(var(--y) + 14px); }
+  .bar.forked { left: calc(var(--a) * var(--cell) + 15px); width: calc((var(--b) - var(--a)) * var(--cell) - 15px); }
+  .bar.starts { border-left: 2px solid var(--paper); }
+  .fork { left: calc(var(--a) * var(--cell)); top: var(--y); fill: none; stroke: var(--ink); stroke-width: 5; }
+  .brick { left: calc(var(--x) * var(--cell) - 1px); top: calc(var(--y) - 9px - var(--l) * 8px); width: 2px; height: 6px; background: var(--mark); }
+  @supports (width: round(1px, 1px)) { .brick { left: round(var(--x) * var(--cell) - 1px, .5px); } }
+  .brick::before { content: ""; position: absolute; inset: -1px -.5px; }
+  .brick.media { background: var(--ink); }
+  .ring { left: calc((var(--c) + .5) * var(--cell) / 3 - 4.5px); top: calc(var(--y) - 2px + var(--r) * 11px); width: 9px; height: 9px; border: 2px solid var(--ink); border-radius: 50%; background: var(--paper); }
+  .label { left: calc(var(--a) * var(--cell)); top: calc(var(--y) + 28px); font-size: 12px; line-height: 15px; font-stretch: 88%; white-space: nowrap; padding-left: 6px; color: var(--ink-2); pointer-events: none; }
+  .label b { color: var(--ink); }
+  .label::before { content: ""; position: absolute; left: 0; top: -23px; height: 35px; width: 1px; background: var(--ink); }
+  .label.low { top: calc(var(--y) + 58px); }
+  .label.low::before { top: -53px; height: 65px; }
+  .year { position: absolute; left: 0; right: 0; bottom: 0; padding: 4px 0; font: 12px/16px var(--mono); color: var(--ink-2); }
+  /* The whole column opens the year. */
+  .year::before { content: ""; position: absolute; inset: auto 0 0; height: 200px; }
+  .cell:hover .year, .year:focus-visible { color: var(--mark); font-weight: 700; }
+  .cell:hover .base { background: var(--mark); }
+  .readout { display: none; }
+  @media (hover: none) { .brick, .ring { pointer-events: none; } }
+  @media (hover: hover) { .brick:hover { background: var(--ink); } .brick.media:hover, .ring:hover { background: var(--mark); } }
+
+  @container (max-width: 539px) {
+    .year { font-size: 12px; }
+    .label.end4 { left: auto; right: calc(var(--cell) * (1 - var(--a))); padding: 0 6px 0 0; text-align: right; }
+    .label.end4::before { left: auto; right: 0; }
+  }
+  @container (min-width: 540px) {
+    .line { --cols: var(--n2); row-gap: 18px; }
+  }
+  @container (min-width: 540px) and (max-width: 859px) {
+    .label.end2 { left: auto; right: calc(var(--cell) * (1 - var(--a))); padding: 0 6px 0 0; text-align: right; }
+    .label.end2::before { left: auto; right: 0; }
+  }
+  @container (min-width: 860px) {
+    .line { --cols: var(--n); min-height: 260px; }
+    .year:not(.major) { opacity: 0; }
+    .cell:hover .year, .year:focus-visible { opacity: 1; z-index: 1; }
+    .readout { display: block; position: absolute; left: 0; top: 0; width: 300px; font-size: 15px; line-height: 1.35; }
+    .readout :global(.date) { display: block; margin-bottom: 4px; }
+  }
+</style>

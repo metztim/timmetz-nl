@@ -1,15 +1,13 @@
 ---
-import Base from "../layouts/Base.astro";
+import Base from '../layouts/Base.astro';
 ---
 
-<Base title="Page not found" description="This page could not be found. Browse Tim Metz’s writing and projects.">
-  <h1>Page not found</h1>
-  <div class="prose">
-    <p>This address may have changed, or the page may no longer be available.</p>
-    <p>Try the <a href="/writing">writing archive</a>, browse my <a href="/projects">projects</a>, or <a href="/">go home</a>.</p>
-  </div>
+<Base title="Page not found" description="This page does not exist." noindex>
+  <h1 class="page-title">Page not found</h1>
+  <ul class="link-list">
+    <li><a href="/writing/#archive">Search the archive</a></li>
+    <li><a href="/projects/">Projects</a></li>
+    <li><a href="/timeline/">Timeline</a></li>
+    <li><a href="/">Home</a></li>
+  </ul>
 </Base>
-
-<style>
-  h1 { font-size: 30px; margin-bottom: 1.5rem; }
-</style>

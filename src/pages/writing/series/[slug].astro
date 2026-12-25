@@ -1,0 +1,23 @@
+---
+import Base from '../../../layouts/Base.astro';
+import WritingRow from '../../../components/WritingRow.astro';
+import { series } from '../../../data/series';
+import { breadcrumbs, graph } from '../../../lib/schema';
+import { getPost } from '../../../lib/writing';
+
+export const getStaticPaths = () => series.map(item => ({ params: { slug: item.slug }, props: { item } }));
+const { item } = Astro.props;
+---
+
+<Base title={item.title} description={item.description}
+  jsonLd={graph(breadcrumbs(['Tim Metz', '/'], ['Writing', '/writing/'], [item.title, `/writing/series/${item.slug}/`]))}>
+  <a class="up" href="/writing/">Writing</a>
+  <h1 class="page-title">{item.title} <em>{item.ids.length} parts</em></h1>
+  <p class="lead-in">{item.description}</p>
+  <ol class="ruled">{item.ids.map(id => <WritingRow post={getPost(id)} fullDate />)}</ol>
+</Base>
+
+<style>
+  ol :global(.entry a) { grid-template-columns: 92px minmax(0, 1fr); padding: 9px 0; }
+  @media (min-width: 640px) { ol :global(.entry a) { grid-template-columns: 100px minmax(0, 1fr) auto; } }
+</style>

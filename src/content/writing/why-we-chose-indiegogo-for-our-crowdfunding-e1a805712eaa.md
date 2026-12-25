@@ -1,5 +1,5 @@
 ---
-title: "Why We Chose Indiegogo For Our Crowdfunding"
+title: "Why We Chose Indiegogo For Our Crowdfunding (and not Kickstarter)"
 description: "Three reasons we launched Saent on Indiegogo and not Kickstarter: better tools, simpler accounting, and a hungrier team."
 pubDate: 2015-05-24
 sourceName: "Medium"

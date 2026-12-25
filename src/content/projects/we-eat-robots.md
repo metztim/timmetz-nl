@@ -9,7 +9,6 @@ urlLabel: "Read the newsletter"
 tags: ["ai", "writing", "productivity"]
 featured: true
 sortOrder: 2
-topic: ai
 image:
   src: /images/projects/we-eat-robots.webp
   alt: "The archive page of the We Eat Robots newsletter, with a black and yellow drawing beside each issue"
