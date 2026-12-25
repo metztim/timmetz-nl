@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/saent-turns-one-fb8228270fb
 tags: ["medium", "saent"]
 ---
 
-## #26 Saent Turns One
 
 *This series is about what I’m learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 

@@ -48,9 +48,9 @@ The method's structured cycles of work and rest help with focus and against dist
 
 The Pomodoro Technique has two problems: [the ramp-up period to maximum _Return on Attention_ (RoA)](/writing/interruptions-tank-return-on-attention-tiago-forte), and our body's ultradian rhythms.
 
-#### **Too many ramp-ups to maximum RoA**
+#### Too many ramp-ups to maximum RoA
 
-**‍**There's a ramp-up period before you reach an extended state of concentration—let's call this phase the "struggle."
+There's a ramp-up period before you reach an extended state of concentration—let's call this phase the "struggle."
 
 During the struggle, you figure out what you will work on or where you left off last time. It's also when you get into the right mindset to reach a state of maximum focus called [flow](/writing/flow-mihaly-csikszentmihalyi-book-review-summary).
 
@@ -60,9 +60,9 @@ The struggle usually lasts five to fifteen minutes. Any interruption forces you 
 
 The Pomodoro Technique's 25-minute intervals make us go through the struggle many more times than when we work longer sessions.
 
-#### **Interference with our body's ultradian rhythms**
+#### Interference with our body's ultradian rhythms
 
-**‍**Throughout the day, our bodies have natural cycles of rest and vitality called ultradian rhythms. Our body clock controls these cycles, typically lasting about 90 minutes each.
+Throughout the day, our bodies have natural cycles of rest and vitality called ultradian rhythms. Our body clock controls these cycles, typically lasting about 90 minutes each.
 
 Performance consultant Tony Schwartz recommends following these rhythms [by working in 90-minute sessions](https://www.huffpost.com/entry/work-life-balance-the-90_b_578671) with extended breaks in between. The Pomodoro Technique’s short intervals don’t match this natural rhythm of your body.
 
@@ -95,7 +95,7 @@ Whether you can do sessions of 50 minutes or longer also depends on your schedul
 
 Here are more resources to learn about the Pomodoro Technique and try it out yourself.
 
-### [**The Power of Pomodoro: Achieve anything with a tomato a day**](/writing/pomodoro-power-one-daily-tomato-goal)
+### [The Power of Pomodoro: Achieve anything with a tomato a day](/writing/pomodoro-power-one-daily-tomato-goal)
 
 One tomato of focus spent daily on a goal gives incredible results. Not after a day. Not after a week. But after some weeks, you'll notice a difference. After a few months, you'll be amazed at what you've achieved.
 
@@ -105,7 +105,7 @@ Turn to [_The Power of Pomodoro: Achieve anything with a tomato a day_](/writing
 
 Based on insights from the official Pomodoro book, [this article](/writing/pomodoro-technique-book-francesco-cirillo) highlights the method's most essential and overlooked aspects.
 
-### [**Pomodoro planning: Step-by-step guide to track and finish work with 🍅s (incl. free template)**](/writing/pomodoro-technique-planning-step-by-step-guide)
+### [Pomodoro planning: Step-by-step guide to track and finish work with 🍅s (incl. free template)](/writing/pomodoro-technique-planning-step-by-step-guide)
 
 You can use The Pomodoro Technique to plan your days. By assigning tomatoes to an activity and tracking how many you actually "spend" on it, you unlock a powerful but simple time management and planning method.
 

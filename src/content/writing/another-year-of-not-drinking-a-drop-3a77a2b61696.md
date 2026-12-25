@@ -17,12 +17,12 @@ I used to struggle to answer this question. At first because I wasn’t 100% sur
 
 I know, it sounds corny, and it’s completely subjective; I don’t have any data to show you how much happier I am. But, you know it when you feel it, and I’m feeling it.
 
-**Mindf*ck**\
+## Mindf\*ck
 Partially I believe alcohol (like any drug) f*cks with your mind. As in, what goes up, must come down. If you’re euphoric on Saturday night because you’re drunk, you’re going to have to repay that “debt.” That’s why you can feel shit on Sunday, Monday, and/or Tuesday (depending on how hard you’ve been at it). Nature operates on balance, and you just can’t cheat nature like that.
 
 Of course the ups might be worth the downs, that’s a matter of personal preference. When I was younger, the downs were worth the ups as everything was new and exciting. But from my mid twenties onwards, that seemed to be less and less true, up to a point where the downs were almost never worth the ups anymore.
 
-**Habits and consistency**\
+## Habits and consistency
 The other part of the happiness versus drinking equation relates to habits. Drinking fuels my bad habits and undermines my (intended) good ones. When I was drinking I’d smoke, go to bed late, delay things till the next day, skip the gym, not get up early on Monday, and so on.
 
 Not drinking does the opposite: when it matters, the scales tip to the right side, not the wrong side. I read on the plane instead of having a glass of wine. I can easily go for a run on Sunday morning instead of staying in bed. I never have a blue Monday at work. I can get out of bed at 6 am or even 5 am with relative ease. I meditate daily instead of occasionally. And then of course [all those things add up and reinforce each other](https://www.saent.com/2017/01/02/consistency/) and make me feel happier.

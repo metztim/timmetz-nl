@@ -104,7 +104,7 @@ BrainChains is more a collection of research than an integrated, readable book. 
 
 ➡️ You can read a full summary and review of BrainChains [on our blog](/writing/brainchains-theo-compernolle-book-review-summary) or [buy it on Amazon](https://amzn.to/2X3ocbZ).
 
-### Productivity books that aren't worth your time
+## Productivity books that aren't worth your time
 
 The below productivity books failed to deliver on high expectations, their premise, or both. Some of the titles include a link to an in-depth review and summary on our blog. There you'll find the valuable bits from the book—if there were any.
 

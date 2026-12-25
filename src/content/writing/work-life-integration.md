@@ -85,9 +85,10 @@ Some of these behaviors give us a boost or relief in the short-term, but they al
 
 **Lack of relevant data.**
 
-_“Human beings adjust behavior based on the metrics they’re held against. Anything you measure will impel a person to optimize his score on that metric. What you measure is what you’ll get.”_
+> _“Human beings adjust behavior based on the metrics they’re held against. Anything you measure will impel a person to optimize his score on that metric. What you measure is what you’ll get.”_
+>
 
-[Dan Ariely](https://medium.com/u/802fc93f66b2?source=post_page-----62ecaa96b6ec----------------------) in [Harvard Business Review](https://hbr.org/2010/06/column-you-are-what-you-measure)
+> [Dan Ariely](https://medium.com/u/802fc93f66b2?source=post_page-----62ecaa96b6ec----------------------) in [Harvard Business Review](https://hbr.org/2010/06/column-you-are-what-you-measure)
 
 We don’t have any relevant “metrics” to measure modern work performance, nor our quality of life. We still use time to evaluate most things we do, but minutes and hours don’t tell us much in a world of knowledge work. If I spend two hours with my family at home for lunch, that time is traditionally seen as unproductive. But what if those hours gave me the energy, motivation, and inspiration to have a breakthrough idea in the afternoon? Through that lens, those seem like two hours very well spent.
 
@@ -121,9 +122,10 @@ _Source:_ [_Pixabay_](https://pixabay.com/photos/snow-adventure-mountain-nature-
 
 This question is your North Star throughout the day. It seems like a simple question, but to answer it truly is difficult. It takes mindfulness, self-awareness, reflection, and honesty. This requires practice, and you will not always get it right, but if you aim to have the correct answer to this question, then you will be on track to doing the right thing most of the time.
 
-_“The first principle is that you must not fool yourself — and you are the easiest person to fool.”_
+> _“The first principle is that you must not fool yourself — and you are the easiest person to fool.”_
+>
 
-Richard P. Feynman in his 1974 Caltech commencement address
+> Richard P. Feynman in his 1974 Caltech commencement address
 
 In a world of infinite choice, someone needs to **set limits and create friction**. More specifically, the person who needs to do that is _you_. There are many ways to go about this, for example:
 
@@ -149,9 +151,10 @@ _Source:_ [_Pixabay_](https://pixabay.com/users/algrin25-3538884/)
 
 Living life in the connected fast lane is not how you create the optimal conditions for your brain to focus, to learn, and, most importantly, to feel fulfilled and happy. Our minds and bodies [prefer cycles of focus and rest](https://www.saent.com/2019/04/28/virtuous-circle-of-saent/). Reflection and true restoration only happen when we schedule _unconnected_ downtime. This applies on a micro-level (taking breaks throughout your day), as well as on the macro-level (observing a Sabbath Day each week and taking regular vacations).
 
-_“Not everything that can be counted counts, and not everything that counts can be counted.”_
+> _“Not everything that can be counted counts, and not everything that counts can be counted.”_
+>
 
-Albert Einstein
+> Albert Einstein
 
 All of this is hard to implement and track if we don’t have a way of measuring. How can you set a limit when you don’t know when you’ve reached it? How do you know if you’re balanced if you don’t keep track of your hours, especially those that happen outside of the office? While many aspects of work-life integration seem too abstract to track, we need to make an effort to **measure the unmeasurable**. Finding a way to replace the outdated metrics from the Industrial Revolution with more appropriate ones is a crucial element of solving work-life integration.
 

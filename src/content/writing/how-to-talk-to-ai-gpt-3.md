@@ -6,10 +6,10 @@ sourceName: "Saent"
 tags: ["saent"]
 ---
 
-Tell a simple story to an AI like GPT-3, and it turns into **a personal coach**.**  
-A writer** who listens to feedback and makes changes to a draft.  
-‍**An art director** who offers advice on styling your images.  
-‍**A partner** who can stimulate and challenge your thinking.
+Tell a simple story to an AI like GPT-3, and it turns into **a personal coach**.  
+**A writer** who listens to feedback and makes changes to a draft.  
+**An art director** who offers advice on styling your images.  
+**A partner** who can stimulate and challenge your thinking.
 
 Anything you want, essentially.
 
@@ -77,7 +77,7 @@ Takeaways from this second template:
 
 -   Set rules for how the AI should perform tasks and understand information simply by talking to it in English. In this example by explaining how to recognize the newsletter's start and section headings.
 
-## **Five fundamentals to remember from these examples**
+## Five fundamentals to remember from these examples
 
 The five fundamentals to remember from these two templates and their examples:
 
@@ -125,4 +125,4 @@ I hope you're now inspired to try out these templates and create your own AI mac
 
 In a future weekly email, I’ll share part 2 with more advanced ways of talking to an AI and getting the results you want.
 
-‍
+

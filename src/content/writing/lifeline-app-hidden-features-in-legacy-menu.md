@@ -16,9 +16,8 @@ As shown in the video above, you can access the following features by turning on
 
 ⚠️ **The Developer options menu only shows up when you hold down the ⌥ (option) key while pressing the Lifeline menu bar icon.**
 
-![\_\_wf\_reserved\_inherit](/images/saent/lifeline-app-hidden-features-in-legacy-menu/66b565ec9e1c2d4d8f6344c3_66b56575ef86d86fbe923bc6_developer-20options-20TINY.webp)
+![Lifeline menu with Developer options open and Show Legacy options in Preferences ticked](/images/saent/lifeline-app-hidden-features-in-legacy-menu/66b565ec9e1c2d4d8f6344c3_66b56575ef86d86fbe923bc6_developer-20options-20TINY.webp)
 
-‍
 
 Once you have this option turned on, you’ll see the features below in a section called “Legacy” in Preferences.
 
@@ -26,7 +25,7 @@ Once you have this option turned on, you’ll see the features below in a sectio
 
 This feature allows you to rate each of your work sessions or meetings on a 1-5 star scale. It's a flexible tool that you can use to track various aspects of your work, such as focus level, value created, or overall productivity.
 
-![\_\_wf\_reserved\_inherit](/images/saent/lifeline-app-hidden-features-in-legacy-menu/66b565ec9e1c2d4d8f6344c7_66b56583699ddf8d317c9e0c_star-20rating-20TINY.webp)
+![Lifeline activity log for one day with a star rating column on the right](/images/saent/lifeline-app-hidden-features-in-legacy-menu/66b565ec9e1c2d4d8f6344c7_66b56583699ddf8d317c9e0c_star-20rating-20TINY.webp)
 
 When enabled, you'll see a star rating option in the "Review stats and activities" panel. You can assign stars to individual sessions, and Lifeline will calculate and display your average star rating for the day, week, month, or year. This can help you identify patterns in your productivity over time.
 
@@ -38,9 +37,8 @@ _See_ [_the Loom video_](https://www.loom.com/share/c17527fb87c7474580a3823fca79
 
 By selecting “Display score information in Lifeline” in Preferences > Legacy, you turn on Lifeline's points system. You'll see your productivity score displayed in the expanded Lifeline bar and in your history view.
 
-![\_\_wf\_reserved\_inherit](/images/saent/lifeline-app-hidden-features-in-legacy-menu/66b565ec9e1c2d4d8f6344cb_66b5659a30c76df808592931_History-20view-20with-20score-20TINY.webp)
+![Lifeline history view with a productivity score at the end of each day](/images/saent/lifeline-app-hidden-features-in-legacy-menu/66b565ec9e1c2d4d8f6344cb_66b5659a30c76df808592931_History-20view-20with-20score-20TINY.webp)
 
-‍
 
 The scoring system is designed to encourage good work habits. **You earn one point for every minute of focused work, and additional points for taking proper breaks.** There are also bonus points and penalties based on your work patterns — [details on the exact calculations here](https://timmetz.notion.site/Points-and-rewards-b11ce28ab87c43438f781a9c239773a1?pvs=4).
 

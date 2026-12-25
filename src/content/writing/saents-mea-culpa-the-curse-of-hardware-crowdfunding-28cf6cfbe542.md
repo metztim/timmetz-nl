@@ -9,7 +9,7 @@ tags: ["medium", "saent"]
 
 A wise man once told me to always get the bad news out of the way immediately, so here it goes: *we’ve just announced a second delay in the delivery of our* [*crowdfunded hardware product*](http://saent.com/) *to our Indiegogo backers*.
 
-[Embedded media](https://www.youtube.com/embed/Cc2sbgyr1Xg?feature=oembed)
+<iframe src="https://www.youtube.com/embed/Cc2sbgyr1Xg" title="Video message to Saent’s Indiegogo backers" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
 
 It goes without saying I’m truly sorry for this, but *words are wind*, and contrary to popular belief, “saying” sorry in a blog post or an impersonal video isn’t all that hard. Even though I mean it, it doesn’t amount to much and it certainly doesn’t bring those people who’ve entrusted us with their money their product any sooner.
 
@@ -21,7 +21,7 @@ This second delay can be attributed to three clear reasons:
 2. Missing process.
 3. Expanded scope.
 
-## **1. Technical issues**
+## 1. Technical issues
 
 In the first half of December, we discovered a problem with the internal design of the touchpad of the Saent button. After thousands of presses, there was a small chance the touch surface and underlying components would wear down and malfunction. This is a risk we clearly couldn’t accept.
 
@@ -31,7 +31,7 @@ At first, redesigning and fixing this part seemed like a two to three week job. 
 
 Over the course of December, it became clear *to the hardware development team* that the redesign of the internal structure of the touchpad had many more consequences. In the end, they ended up redesigning almost the entire inside of the device. Not only was this more work than anticipated, it also caused us to have to test everything from scratch again, as well rewrite both the firmware and parts of the software. This process is now almost done, but will still require considerable testing in the weeks ahead.
 
-## **2. Missing process**
+## 2. Missing process
 
 Last summer, we boldly declared our intention to become “[The Zappos of Hardware](https://medium.com/en-route-to-saenthood/en-route-to-saenthood-362165f7d6e3#.ntvmnut9s).” Not because we were planning to do online hardware sales, but because we too are going down the *Teal-route* by implementing a system of self-management (such as [Holacracy](https://en.wikipedia.org/wiki/Holacracy)).
 
@@ -41,7 +41,7 @@ While we did embark on this journey, the process stalled when we got completely 
 
 This doesn’t mean we have been slacking, far from it; each of us has been working incredibly hard. But with Saent being a distributed company, without an office and key members spread out across the globe, we didn’t always communicate well enough who was doing what. Neither did we really push each other enough on assumptions and plans, or recognize when someone had simply taken on too much to handle. As a result, some things slipped through the cracks and only became apparent when it was too late.
 
-## **3. Expanded scope**
+## 3. Expanded scope
 
 While we originally set out to deliver a product to help you focus, we always felt Saent is not only about productivity and working *more*. However, until our crowdfunding campaign was well underway, we weren’t sure how to put this into words, nor did we fully understand exactly how to express this in the product, even as we sensed the opportunity and need.
 
@@ -59,7 +59,7 @@ The current Saent user interface (above) is getting a full redesign.
 
 *For more information on Saent’s new UI, please see the article:* [Why We’re Redoing The Saent Software Interface (UI)](/writing/why-were-redoing-the-saent-software-interface-ui-f9d089e99ce6)
 
-## **What happens next**
+## What happens next
 
 None of this delivers the product any sooner, but we’re taking several steps to learn and hopefully prevent a similar thing from happening in the future:
 

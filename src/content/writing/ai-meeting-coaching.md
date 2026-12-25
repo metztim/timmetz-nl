@@ -24,9 +24,6 @@ Here's a sneak peek of the topics you can expect:
 
 *A quick housekeeping note: I'm merging the Saent newsletter list with We Eat Robots (WER) and will continue these emails under the WER banner. You can expect the same practical productivity tips and thoughts you used to receive, now with an AI twist. 🤖*
 
-Thanks for reading We Eat Robots! Subscribe for free to receive new posts and support my work.
-
-[Subscribe](https://www.weeatrobots.com/subscribe?)
 
 ## Get your own pro coach with AI 🧢
 
@@ -74,7 +71,7 @@ For example, here's an excerpt of what my AI coach told me after I shared transc
 >
 > Ty often discusses the client's business goals and how content can support them. Tim could incorporate this more explicitly in his discovery calls.
 >
-> Ty tends to provide more context about Animalz's unique approach and value proposition. Tim could highlight Animalz's strengths and differentiators more clearly.\*
+> Ty tends to provide more context about Animalz's unique approach and value proposition. Tim could highlight Animalz's strengths and differentiators more clearly.
 
 *💡 Always feel free to ask follow-up questions to go deeper on specific points or push the AI if it overlooked a critical part of the conversation.*
 
@@ -100,7 +97,6 @@ Stay tuned! In the coming weeks, I'll share more AI-powered productivity use cas
 
 Tim
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
 
 [^1]: **While you can use ChatGPT for the meeting coaching techniques I shared, I recommend trying [the new Claude 3 model by Anthropic](https://www.anthropic.com/news/claude-3-family).** It's more intelligent than GPT-4 across several dimensions:
 

@@ -49,25 +49,25 @@ _As the_ [_Agile Manifesto_](https://agilemanifesto.org/) _does with activities 
 
 Our approach rests on four fundamental areas that reinforce each other and together make up inner productivity.
 
-**1\. Calm**
+#### 1. Calm
 
 The definition of equanimity best captures the purpose of calm: Mental calmness, composure, and evenness of temper, especially in a difficult situation.
 
 Calm spans a range of topics, from having a clear mind to dealing with stress and self-doubt.
 
-**2\. Understanding**
+#### 2. Understanding
 
 The ability to understand something, but also having good judgment and accurate perception.
 
 Understanding touches on topics like dealing with inputs (information), learning, and self-awareness.
 
-**3\. Focus**
+#### 3. Focus
 
 The ability to give your full attention to the most valuable activity you could be engaged in at a particular moment.
 
 Focus touches on topics like concentration, attention, distractions, and prioritization.
 
-**4\. Balance**
+#### 4. Balance
 
 Appropriately distributing your attention and energy across the areas of life that matter to you, leading to harmony and synergy.
 
@@ -81,8 +81,8 @@ Our understanding of productivity isn't static. It's constantly evolving as part
 
 _I do 1:1 productivity coaching with a select number of people. Book a free consulting slot_ [_on my calendar here_](https://calendly.com/metztim/30min) _if you'd like to know more about Saent and productivity coaching._
 
-\---
+---
 
-**Footnotes and references**
+## Footnotes and references
 
 The above definition of coaching takes inspiration and quotes from [Effective Modern Coaching](https://amzn.to/3onRQ5D) (book) and the [Co-active Coaching methodology](https://coactive.com/about/what-is-coactive/).

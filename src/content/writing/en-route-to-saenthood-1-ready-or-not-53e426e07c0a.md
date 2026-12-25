@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 ![Whitewashed brick wall covered in dozens of staff photos in colorful frames, above a staircase](/images/medium/7fe890357fa98dc5498db494.jpg)
 
-The team-wall at the Happylatte office, the mobile gaming company I was working. Until I got fired.
+*The team-wall at the Happylatte office, the mobile gaming company I was working. Until I got fired.*
 
 I lost my job. Got fired along with 90% of the company, which, in an ironic way, made it more bearable. Not that I was very upset anyway.
 

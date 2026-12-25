@@ -19,9 +19,9 @@ Of course, as you always do, you somehow manage...
 
 But you don’t feel good, not fulfilled. Yes, you handled the daily chaos well, but did you get to work on those things that are important to _you_? Activities related to your actual role and responsibilities? And let’s not even begin to think about the long-term, important tasks. Those you haven’t worked on in weeks.
 
-## ‍**Office life in the 21st century**
+## Office life in the 21st century
 
-**‍**If this sounds familiar, you’re not alone. For most people working in the modern day office environment, this is the normal state of affairs. A never-ending stream of emergencies, usually dictated by [the drum of the inbox](/writing/yesterbox), complemented with useless meetings and colleagues showing up at your desk unannounced to interrupt you.
+If this sounds familiar, you’re not alone. For most people working in the modern day office environment, this is the normal state of affairs. A never-ending stream of emergencies, usually dictated by [the drum of the inbox](/writing/yesterbox), complemented with useless meetings and colleagues showing up at your desk unannounced to interrupt you.
 
 ![questions-when-planning-your-day---office-life](/images/saent/seven-questions-planning-day/60852d4171f01dcce1ee4a91_questions-when-planning-your-day-office-life-750x560.webp)
 
@@ -56,7 +56,7 @@ Few things are more frustrating and counter-productive than having elephants on 
 
 These are items you can’t actually _do_. They’re so huge they’ll require a good amount of thinking just to understand how you could even get started on them. As long as that’s not done, you’ll likely keep skipping them until it’s too late.
 
-Make sure to break down these elephants into smaller tasks  you can actually execute on, else those beasts will remain on your list forever and never get done.
+Make sure to break down these elephants into smaller tasks you can actually execute on, else those beasts will remain on your list forever and never get done.
 
 ## Question #4: "Which 20% of actions delivers 80% of the results?"
 
@@ -72,9 +72,9 @@ Finding the answers to these questions and then making sure you spend most of yo
 
 The Frog is the activity you’re most likely to delay. Sometimes it’s something important, other times a thing you just dread getting started on. Often it's a combination of both.
 
-‍[Eating the Frog](http://saentproductivity.com/eat-the-frog-the-one-habit/) means getting _that_ thing out of the way first thing in the morning. Instead of having that Frog stare at you all day long, tackling it immediately ensures you’re off to a great start.
+[Eating the Frog](http://saentproductivity.com/eat-the-frog-the-one-habit/) means getting _that_ thing out of the way first thing in the morning. Instead of having that Frog stare at you all day long, tackling it immediately ensures you’re off to a great start.
 
-‍_Bonus tip: to make sure you actually get your Frog out of the way, make sure you eat it before you open your email or even turn on your phone._
+_Bonus tip: to make sure you actually get your Frog out of the way, make sure you eat it before you open your email or even turn on your phone._
 
 ![When Planning Your Day](/images/saent/seven-questions-planning-day/60852d4177a97939ccf09a15_questions-when-planning-your-day-featured.webp)
 

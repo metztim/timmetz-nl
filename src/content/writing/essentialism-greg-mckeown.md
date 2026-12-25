@@ -52,8 +52,8 @@ Here are three quotes from the Essentialist book that encapsulate its most impor
 
 [Essentialism](/writing/essentialism-greg-mckeown) is an easy read full of practical tips you can immediately apply. If you find yourself living in the fast lane, struggling with too many tasks, projects, and other commitments, this book can save your life.
 
-**⭐️ Rating: 4/5  
-**[🛒 View or buy Essentialism on Amazon](https://amzn.to/2yicgah)
+**⭐️ Rating: 4/5**  
+[🛒 View or buy Essentialism on Amazon](https://amzn.to/2yicgah)
 
 ### 📚️ Looking for more book reviews and summaries?
 

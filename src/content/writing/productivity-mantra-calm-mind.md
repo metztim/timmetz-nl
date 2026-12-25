@@ -17,10 +17,10 @@ Thinking about something else during a conversation.
 Taking on many projects simultaneously.
 
 Asking [_The Most Valuable Question_](/writing/work-life-integration) throughout the day was another contender:  
-‍**What is the most valuable way I could be spending my time right now?**
+**What is the most valuable way I could be spending my time right now?**
 
 But one requirement precedes all others:  
-‍**Start from a place of calm.**
+**Start from a place of calm.**
 
 A disturbed mind affects everything you do.
 

@@ -26,7 +26,7 @@ You exponentially improve the AI's performance by feeding it with context and re
 
 *“The article targets keyword Z for reader profile B, and the client is X doing Y. Now write me an engaging intro for this article.”*
 
-*“Please rephrase the headings (H1, H2s, H3s) in the following outline based on the style and structure of the example outlines from {customer’s/project’s} blog below.”* (From our prompt template *[Rough to polished outline transformer](/writing/prompt-templates-from-2023/#rough-to-polished-outline-transformer)***.)**
+*“Please rephrase the headings (H1, H2s, H3s) in the following outline based on the style and structure of the example outlines from {customer’s/project’s} blog below.”* (From our prompt template *[Rough to polished outline transformer](/writing/prompt-templates-from-2023/#rough-to-polished-outline-transformer)*.)
 
 To consistently get good results from this approach requires two habits:
 
@@ -34,9 +34,6 @@ To consistently get good results from this approach requires two habits:
 
 2.  Build a reference library.
 
-We Eat Robots is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
-
-[Subscribe](https://www.weeatrobots.com/subscribe?)
 
 ## Habit 1: Ask the AI for the characteristics your output needs
 
@@ -118,7 +115,6 @@ Tim
 
 ------------------------------------------------------------------------
 
-------------------------------------------------------------------------
 
 ### New and updated prompt templates
 
@@ -142,6 +138,4 @@ For this article, I've used the following AI tools, tricks, and templates:
 
 - [Prompt generator for Midjourney](https://www.weeatrobots.com/p/prompt-generator-for-midjourney). *“**A creative professional standing in front of a huge, futuristic, glowing machine. In the machine's background is a library with books but also pictures, which the professional feeds to the machine. Shot with digital cameras with high-quality lenses to create a crisp and modern look. --ar 3:2”***
 
-We Eat Robots is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
 
-[Subscribe](https://www.weeatrobots.com/subscribe?)

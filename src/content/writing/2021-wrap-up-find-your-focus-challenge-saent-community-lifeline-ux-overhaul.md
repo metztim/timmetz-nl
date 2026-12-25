@@ -34,7 +34,7 @@ We've moved all Lifeline support content to the community already. Besides that,
 
 There's still work to do, and we're not doing a big push to our entire mailing list of 8,000 people until after the Find Your Focus challenge. But we'd love to see you around already while we fill up the sections and finalize the structure.
 
-**An easy way to start and get some value out of the community is to head over to the** **💪 DIY challenges** **section or** **😇 Articles by Saent****.** Select "Join space" and register for the community with your email. You'll then receive an email notification from the community whenever we share a workflow experiment, challenge, or new Saent blog article.
+**An easy way to start and get some value out of the community is to head over to the 💪 DIY challenges section or 😇 Articles by Saent.** Select "Join space" and register for the community with your email. You'll then receive an email notification from the community whenever we share a workflow experiment, challenge, or new Saent blog article.
 
 ![Saent community home page, then a click on DIY challenges in the sidebar and on its Join space button](/images/saent/2021-wrap-up-find-your-focus-challenge-saent-community-lifeline-ux-overhaul/61c34afd9281cd4ed399d513_imgs-2Fapp-2Ftimmetz-2FaE4fYQgn04.webp)
 

@@ -13,7 +13,7 @@ Finished Saent buttons are on their way to crowdfunding backers in 59 different 
 
 There were days we thought we might not make it. On others we were nearly certain we wouldn’t. At some point it seemed the day would never come, and when it *did* come into sight, it didn’t register for weeks, as it had seemed so impossible at so many points. But whatever happens next, we now know for sure: Saent shipped its first hardware device!
 
-**Russell**
+## Russell
 
 While many people deserve lots of credit, one man stands out. His name is Russell Haines. If it weren’t for him, you would not be reading this post, and our backers would almost certainly never receive anything.
 
@@ -27,7 +27,7 @@ But perhaps just as important, Russell has shown himself a master of negotiating
 
 *Russell, what you’ve done is truly remarkable. You pushed for quality and excellence against all odds. Most people will not comprehend the depths you’ve gone through to make this happen, but I do (or at least I think I do, haha), and I will be forever grateful. I salute you!*
 
-**Josh**
+## Josh
 
 Far away from China, on the East Coast of the USA, Josh would wake up to another series of WeChat voice messages, learning of [yet another delay](https://medium.com/saent-status-updates/april-14-2016-a-delay-and-a-call-for-windows-testers-e211c41a2c6f#.1d68k0cg8). To him fell the agonizing task of finding a way to explain this to our backers without unleashing a massive backlash and a shower of refunds. He did so time and again.
 
@@ -39,7 +39,7 @@ But Josh has done so much more than that. He is the sole reason why I’ve been 
 
 *Josh, you’re the embodiment of balance, deliberateness, and human intelligence. I know your talents can be put to work in many different places, yet you chose to stay with us, believing we would make this happen. It means a lot, thanks!*
 
-**Jan and Helmut**
+## Jan and Helmut
 
 While the $60,000+ we [raised through Indiegogo](https://www.indiegogo.com/projects/saent-be-less-distracted) would certainly be a lot to receive in your personal bank account, it’s nothing when you’re trying to create and manufacture a hardware (and software!) product. Based on the amount we raised, the founder of a well-known hardware accelerator program even advised us to cancel the entire campaign the night before it was supposed to end!
 
@@ -55,7 +55,7 @@ In other words, we were way short with the money we raised through Indiegogo. Be
 
 *Jan and Helmut, without your trust, patience and wisdom, none of this would have been possible. We are fortunate to have you as our patron Saints.*
 
-**Fleur**
+## Fleur
 
 ![Opened Saent button shell showing a black inner frame, gold touch sensor pattern, and a ribbon cable](/images/medium/d685276c6c9bec3d7c2fb3cf.jpg)
 
@@ -67,11 +67,11 @@ But she did much more than that, stepping in with loans, advice, or simply a pla
 
 *Thanks Fleur. It’s a pleasure to be working together and it will only get better with Guy and yourself now stepping up the support even further!*
 
-**Maggie**
+## Maggie
 
 If you make it through a series of interview rounds with over 400 other smart people, you must be special. Maggie applied for [our librarian position](https://medium.com/en-route-to-saenthood/how-we-plan-to-put-a-librarian-to-work-at-our-tech-startup-e06fbc5fab3a#.tl4vm1pda) and did exactly that.
 
-As our in-house librarian, Maggie has already proven her worth in gold; she has setup and structured an [amazing Knowledge Base](http://help.saent.com) for our users, done preparation work on our upcoming community site*,* and will soon hit you with our completely renewed monthly newsletter. You might also find her answering questions coming in to support@saent.com.
+As our in-house librarian, Maggie has already proven her worth in gold; she has setup and structured an [amazing Knowledge Base](http://help.saent.com) for our users, done preparation work on our upcoming community site, and will soon hit you with our completely renewed monthly newsletter. You might also find her answering questions coming in to support@saent.com.
 
 *Maggie, you’re living proof that a librarian holds invaluable skills in today’s information overloaded world, and I can’t wait to see what other exciting projects we will work on together in the future.*
 
@@ -81,12 +81,13 @@ As our in-house librarian, Maggie has already proven her worth in gold; she has 
 
 The product assembly line on the right, and the packaging assembly line on the right.
 
-**Our partners\**
+## Our partners
+
 Moments of great wonder, frustration and agony have surely come to pass at our partners’ offices in Shenzhen (China) and Ho-chi Minh City (Vietnam); Russell demanding yet another remake of a tiny component of the device, me announcing our intention to [redo almost the entire app](https://medium.com/saent-status-updates/why-we-re-redoing-the-saent-software-interface-ui-f9d089e99ce6#.vxquvam5n), just when everyone thought it was nearly finished.
 
 *Jimmy, Thuan, Vincent, Fenggao, Alex, Huy, Hau, Nguyen, and of course everyone else on your teams, we know you’ve put in great efforts to make our dream of Saent a reality, and you’ve supported us way beyond simply building a product according to spec. We’re really thankful for your heroic efforts on making this happen.*
 
-*Memory Design*
+### Memory Design
 
 The silent, almost secretive support from everyone at Russell’s Memory Design agency would be easy to overlook. They helped with design, sorting out contracts in Chinese, testing *yet another* version of the button, managing all the courier deliveries (thanks Lily!), and more.
 
@@ -96,13 +97,13 @@ The silent, almost secretive support from everyone at Russell’s Memory Design 
 
 Motel took our rough UI concept and refined it into the beautiful interface that’s in the app today.
 
-*Motel*
+### Motel
 
 Our app would certainly not have been what it is today without the talented folks at [Motel](http://motel.is) having a crack at it. We gave them [a rough idea for a conversational interface](https://medium.com/saent-status-updates/the-evolution-of-the-saent-ui-230206bc1b1c#.b8z3wm7y7), then they turned it into something beautiful that actually works, including the brilliant visual progress bar at the top of the screen.
 
 *Matt, Caleb, and the rest of the team: a big thanks not only for your amazing work, but also for your trust, flexibility, and support in making this happen. We look forward to a long-lasting partnership!*
 
-**You!**
+## You!
 
 If you’re reading this, you have shown some interest in Saent and we’re thankful for that. Perhaps you have bought our product, maybe you told a friend about it, or you might have just followed along with our story.
 

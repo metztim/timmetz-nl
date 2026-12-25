@@ -15,11 +15,11 @@ Non-internet users face several barriers to [meaningful connectivity](https://a4
 
 ------------------------------------------------------------------------
 
-#### Barrier 1: The high cost of data
+## Barrier 1: The high cost of data
 
 Not having enough data prevents new internet users from fully enjoying the internet. That’s why we go beyond making internet-enabled devices accessible and also work to make data affordable. We do this by educating mobile carriers about the benefits of offering mobile data for free and at low prices.
 
-#### Barrier 2: Low digital literacy
+## Barrier 2: Low digital literacy
 
 “Giving \[KaiOS phone users\] first-time access to the internet is kind of like handing a bucket of Lego bricks to a person who has never seen them and telling them, build anything!” [KaiOS UX designer Tina Chen writes on Medium](https://medium.com/design-at-kai/connect-or-dont-connect-that-is-the-question-3a811baacbff).
 
@@ -29,7 +29,7 @@ The toolkit is being used to teach customers the basics of the internet in store
 
 Meanwhile, the KaiOS UX design team is working so that first-time internet users can gain digital literacy as they interact with their smart feature phones. [Read Tina’s article](https://medium.com/design-at-kai/connect-or-dont-connect-that-is-the-question-3a811baacbff) to find out more.
 
-#### Barrier 3: A lack of locally-relevant apps
+## Barrier 3: A lack of locally-relevant apps
 
 Localized content gives newly connected people a reason to go online and stay connected. To ensure a continuous supply of KaiOS apps that address local needs, we provide developers with information, support, and opportunities.
 
@@ -39,6 +39,6 @@ On occasion, we also work with developers directly to create content we deem ess
 
 See the full list of apps we created in response to the pandemic.
 
-### Help us bring life-changing internet to everyone
+## Help us bring life-changing internet to everyone
 
 Our mission is to ensure that everyone, everywhere can afford an internet-enabled phone. But we want people to be more than just connected. We want everyone in the world to be able to use the internet to unleash potential. Join us in making our vision a reality. Check out our job openings.

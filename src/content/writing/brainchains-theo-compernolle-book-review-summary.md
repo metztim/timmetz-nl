@@ -31,7 +31,6 @@ Favorite quote:
 
 This passage captures the essence of the problem: our devices try to make us work as if we ourselves are computers (multitasking, being available 24/7, never any downtime). Instead, we need to understand what makes the human brain unique and how to make the best use of it. The research summarized in this book shows how to do just that.
 
-[**\> BrainChains**](/writing/brainchains-theo-compernolle-book-review-summary)
 
 Goes well with: [Deep Work](/writing/deep-work-cal-newport-book-review-summary). While BrainChains is an extensive collection of research on how technology affects our work (and lives), Deep Work is a more readable book that gives clear guidelines and tips on how you can improve your focus and hence work.
 
@@ -39,7 +38,7 @@ Goes well with: [Deep Work](/writing/deep-work-cal-newport-book-review-summary).
 
 [View or buy BrainChains on Amazon](http://amzn.to/2aACd2V)
 
-### 📚️ Looking for more book reviews and summaries?
+## 📚️ Looking for more book reviews and summaries?
 
 These are some of our most popular articles on productivity books:
 
@@ -48,4 +47,4 @@ These are some of our most popular articles on productivity books:
 -   [Deep Work book summary and review](/writing/deep-work-cal-newport-book-review-summary)
 -   [Hamlet’s Blackberry book review and summary](/writing/hamlets-blackberry-william-powers-book-review-summary)
 
-‍_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._
+_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._

@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/your-privacy-is-important-t
 tags: ["medium", "saent"]
 ---
 
-## #32 Your Privacy is Important to Us (No, Really)
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
@@ -19,7 +18,8 @@ How many times have you been assured your privacy is important to Tech Company X
 
 When it comes to your privacy and data in the world of tech, “Your Privacy is Important to Us” sounds like a used car dealer who says he has your best interest in mind; yeah, right.
 
-**Privacy & Saent\**
+## Privacy & Saent
+
 If you’re somewhat familiar with our product (if not, [download our app here for free!](http://download.saent.com)), you know we potentially have access to sensitive data: we monitor your browsing behavior to help block distractions, we look at your work habits to give you Challenges, and we connect with a range of other (productivity) apps to improve your overall day. By using our product, we are asking you to trust us.
 
 Given the poor track record of the tech industry, trust is a lot to ask for. Who knows what a new and unknown startup will do with your data, right? This was actually the first critical question that came up in [our Y-Combinator interview](https://medium.com/en-route-to-saenthood/we-landed-a-y-combinator-interview-this-is-what-happened-6e57333be172#.lklwyyebd).
@@ -34,7 +34,8 @@ We believe we *can* build this trust through actions, not just words. And action
 
 Saent’s current Privacy & Data settings panel.
 
-**What’s next?\**
+## What’s next?
+
 To guarantee your privacy and data is safe with us, now and in the future, those are just some of the mechanisms we have put in place. There are more features and ideas on the horizon:
 
 - **No annoying ads.** While at some point Saent might recommend a relevant book, app, or product from a partner based on your work style and behavior, we will never have random, meaningless ads in or on our products.

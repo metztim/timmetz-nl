@@ -36,13 +36,12 @@ Ideally, an AI research assistant should be able to:
 
 - Fact-check your information.
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
 
 ## Meet ChatGPT’s plugins and Browse features
 
 Before looking at how ChatGPT can handle the items from our wishlist, we must discuss ChatGPT's plugins and Browse feature.
 
-#### **ChatGPT’s Browse feature**
+### ChatGPT’s Browse feature
 
 Browse allows ChatGPT to search the internet (with Bing). When you use this functionality, you literally see it surf the internet:
 
@@ -56,7 +55,7 @@ In reality, Browse can’t read the content on many websites[^2], and you often 
 
 This means plugins have to make our AI-powered research dreams come true.
 
-#### **ChatGPT plugins**
+### ChatGPT plugins
 
 Third parties can develop plugins for ChatGPT, which the AI can then use to resolve your requests. For example, a Wolfram plugin can do complex math and computations, and Expedia can plan your travels in ChatGPT.
 
@@ -116,7 +115,7 @@ Sometimes this works, and you get decent results, but often you don't, which mea
 
 For reasons I don’t entirely understand, some plugins can do what ChatGPT’s Browse function *should* be able to do but can’t.
 
-#### **Analyze info from one link**
+### Analyze info from one link
 
 Instead of running a chat with *Browse* enabled, create a new one where you turn on a plugin like *Web Requests*, *Access Link*, or *Link Reader.* These can access links and have a better chance of getting you the desired results.
 
@@ -130,7 +129,7 @@ Organize your findings in a list that’s MECE with related sub-topics to the ma
 LINK: https://www.runnersworld.com/uk/training/marathon/a36969929/successful-marathon-training-rules/
 ```
 
-#### **Broadly research a topic**
+### Broadly research a topic
 
 You can similarly use plugins to do broader research on a topic without a specific link.
 
@@ -192,7 +191,6 @@ It's up to you now to experiment with these capabilities. Enjoy your new superpo
 
 Subscribe to *We Eat Robots* and become a creative superhero, not an algorithm’s lunch.
 
-[Subscribe](https://www.weeatrobots.com/subscribe?)
 
 [^1]: *Even though ChatGPT doesn’t capitalize its “browse” feature, I’ve decided to do so in this article for clarity (to distinguish the verb “browse” from the feature).*
 

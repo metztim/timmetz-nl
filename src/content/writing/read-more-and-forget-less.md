@@ -18,7 +18,7 @@ Why care? Because to read more is one of the best ways to gain new insights, lea
 
 Where reading of online articles is concerned, don’t read randomly _what_ you run into, _when_ you run into it. _Clip_ them for a future moment (using [Pocket](http://pocket.com) or [Evernote](http://evernote.com)), then “batch” read a bunch of them at a later time (on the toilet, in bed, on the train). This ensures you don’t get distracted from whatever it is you were originally doing, and it goes well with the next point.
 
-## 2.Create a time buffer
+## 2\. Create a time buffer
 
 Unless it’s a matter of life and death, don’t immediately jump on the urge to read something. This goes both for articles and books. If you act on your impulses, you might spend your precious attention on something which next week holds no value to you. Especially with books, it’s good to let the intention to read sit there for at least a few days, then see if you still think this is the best thing to read at this time. Reading a book is a bit commitment, don’t treat it lightly.
 
@@ -49,4 +49,4 @@ These are some of our most popular articles on productivity books:
 -   [Hamlet’s Blackberry book review and summary](/writing/hamlets-blackberry-william-powers-book-review-summary)
 -   [A book review and summary of Essentialism by Greg McKeown](/writing/essentialism-greg-mckeown)
 
-‍_Links to the books mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._
+_Links to the books mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._

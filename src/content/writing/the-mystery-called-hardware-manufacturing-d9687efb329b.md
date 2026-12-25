@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/the-mystery-called-hardware
 tags: ["medium", "saent"]
 ---
 
-## #31 **The Mystery Called Hardware Manufacturing**
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
@@ -27,13 +26,13 @@ Intuitively this seems to make sense, but if you think more deeply about it, it�
 
 Outside view of the factory of one of our production partners in Shenzhen, China.
 
-**The pieces of the puzzle**
+## The pieces of the puzzle
 
 If completed Saent buttons had been rolling out of the factory at a rate of 250 units per week since April, we would have certainly started shipping some of them by now. But that’s not what’s happening. We only end up with completed devices after assembly — a process that for all 1,500 buttons takes only a matter of days. That’s the final step before shipping, but we can’t do it until a lot of other stuff happens first.
 
 Before assembly can take place, a lot of activities are moving simultaneously: plastics get molded, the rubber feet get made, the outside gets painted, circuit boards are printed, the final firmware needs to be “flashed” onto the device, the device needs to be certified for a wide range of countries, and so on. There are at least a dozen of these processes ongoing in tandem from the moment we “start production,” and they are spread out between contractors, subcontractors and sometimes even sub-subcontractors. What’s more, this still involves a lot of testing and quality checking; the color of the paint on the rubber foot might be off, there could be a small bump in the plastic, some laser cuts have not been made right. The list is long and all these things *do* happen, because…
 
-## **Humans inside**
+## Humans inside
 
 Besides the process not being as linear as I expected, the other surprise involved humans. I thought at least 90% of production would be done with automated machines. Reality turns out to be very different: some parts are indeed produced by mean-looking machines, but as much as 80% of the process is done by human hands.
 

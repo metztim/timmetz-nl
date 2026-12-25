@@ -46,11 +46,11 @@ Hopefully this sufficiently establishes my uncredibility in certain areas. At le
 
 — — —
 
-** He probably can’t help it, as it’s hard for most people, and especially arrogant pricks, to see the world from someone else’s perspective. He would therefore expect me to also boast about my accomplishments, if I would be doing anything of significance. My favourite part then, is seeing his face when somewhat later, he finds out from someone else I might actually be higher on his (imaginary) “pecking order”.*
+\* *He probably can’t help it, as it’s hard for most people, and especially arrogant pricks, to see the world from someone else’s perspective. He would therefore expect me to also boast about my accomplishments, if I would be doing anything of significance. My favourite part then, is seeing his face when somewhat later, he finds out from someone else I might actually be higher on his (imaginary) “pecking order”.*
 
-*** It depends on your definition of “well-known”: the singer of that particular band,* [*Bonnie St. Claire*](https://nl.wikipedia.org/wiki/Bonnie_St._Claire)*, was famous in The Netherlands during the seventies. Now she’s mainly notorious for her excessive drinking and supposedly having an IQ of 52.*
+\*\* *It depends on your definition of “well-known”: the singer of that particular band,* [*Bonnie St. Claire*](https://nl.wikipedia.org/wiki/Bonnie_St._Claire)*, was famous in The Netherlands during the seventies. Now she’s mainly notorious for her excessive drinking and supposedly having an IQ of 52.*
 
-**** As the saying goes: “Never take financial advice from someone who’s broke.”*
+\*\*\* *As the saying goes: “Never take financial advice from someone who’s broke.”*
 
 **Other references:**
 

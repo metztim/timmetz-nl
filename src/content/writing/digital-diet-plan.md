@@ -8,11 +8,11 @@ tags: ["saent","digital-diet-plan"]
 
 It looks like you’re putting on some weight. A snack here, a snack there. It’s starting to show. But, I’m not talking about your physical appearance. There’s a new form of obesity -- one caused by _digital_ junk food. We’re online all the time. We fragment our attention between a million things. We work when we’re supposed to relax. We relax when we’re supposed to work. We wake up in our inbox. We spend lunch with YouTube. We go to sleep with WhatsApp. When it comes to our digital habits, most of us are badly out of shape. We’re biting off more clickbait than we can chew, and we’re dealing with emails and texts as if we’re competing for a gold medal. This is [_digital obesity_](https://www.saent.com/2016/12/20/digital-obesity/), and what do we have to show for it?
 
- -   Longer work hours.
- -   Stress.
- -   Inability to focus.
- -   Shallow knowledge.
- -   Phubbing.
+-   Longer work hours.
+-   Stress.
+-   Inability to focus.
+-   Shallow knowledge.
+-   Phubbing.
 
 We need a diet, so we need a plan.
 
@@ -24,11 +24,11 @@ Digital obesity is not so much different from its physical counterpart: instant 
 
 Yet change doesn’t have to be _that_ difficult. Start small and focus on [consistency](https://www.saent.com/2017/01/02/consistency/), then build onwards from there. That’s the essence of the _Digital Diet Plan_ and it’s achieved with five simple rules:
 
- 1.  Whatever you do, do it with undivided attention.
- 2.  Winners rest, losers get stressed.
- 3.  You are what you read.
- 4.  Stop before you’re full.
- 5.  Real life happens in _airplane mode_.
+1.  Whatever you do, do it with undivided attention.
+2.  Winners rest, losers get stressed.
+3.  You are what you read.
+4.  Stop before you’re full.
+5.  Real life happens in _airplane mode_.
 
 Let’s look at these in detail.
 
@@ -50,7 +50,7 @@ Information is like food. What you take in affects you and shapes you. Living on
 
 There’s nothing wrong with a snack every now and then. Some entertainment, play, and fun is good. But strive for moderation. Too much of anything can be harmful, and so it is with your digital intake. Check in with your Twitter feed, but watch out you don’t get sucked into the rabbit hole. Watch a show on Netflix, just don’t watch 15 in one sitting.
 
-_A good way to put this point into practice is by trying out a digital fast. We've created and overview of the_ _most common fast types__, as well as a step-by-step getting started list._
+_A good way to put this point into practice is by trying out a digital fast. We've created and overview of the most common fast types, as well as a step-by-step getting started list._
 
 ### 5\. Real life happens in airplane mode.
 
@@ -66,4 +66,4 @@ Similarly, for rule number three you could keep a log of what you read throughou
 
 Whatever you commit to, do it _every day_. If you miss a day, get back on the horse the very next day. Once healthy new habits become easy, try something a bit harder or incorporate a new diet plan rule. A healthier digital life is in your reach -- all you need to do is take that first step!
 
-If you want a specific approach
+

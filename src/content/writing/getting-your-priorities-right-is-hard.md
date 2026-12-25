@@ -23,10 +23,13 @@ Steve Jobs summed it up well, though he talked about focus and innovation:
 
 > _People think focus means saying yes to the thing you've got to focus on. But that's not what it means at all. It means saying no to the hundred other good ideas that there are. You have to pick carefully. I'm actually as proud of the things we haven't done as the things I have done. Innovation is saying no to 1,000 things._
 
-Setting priorities is not so different. It’s not about being more efficient so you can have _more_ priorities. Instead it involves the type of focus Jobs talks about: determining what’s truly important, learning to say no a lot to everything else, then taking decisive action to stand by your priority and make it happen. Remember: **_When everything becomes a priority, nothing is a priority._**\-------_\* I recalled reading this somewhere in the past weeks, but couldn’t determine the source anymore. Luckily Thomas Wier came to my rescue on_ [_Quora, with the following answer_](http://www.quora.com/Did-the-word-priority-indeed-only-exist-in-singular-form-until-recently/answer/Thomas-Wier) _and a great little investigation:_
+Setting priorities is not so different. It’s not about being more efficient so you can have _more_ priorities. Instead it involves the type of focus Jobs talks about: determining what’s truly important, learning to say no a lot to everything else, then taking decisive action to stand by your priority and make it happen. Remember: **_When everything becomes a priority, nothing is a priority._**
 
-> _"It turns out that this is largely true. If you do a Google N-gram search for both 'priority' and 'priorities', you find that the latter was almost asymptotically infrequent before about 1940:_
+---
 
-![](https://d3e54v103j8qbb.cloudfront.net/img/image-placeholder.svg)
+_\* I recalled reading this somewhere in the past weeks, but couldn’t determine the source anymore. Luckily Thomas Wier came to my rescue on_ [_Quora, with the following answer_](http://www.quora.com/Did-the-word-priority-indeed-only-exist-in-singular-form-until-recently/answer/Thomas-Wier) _and a great little investigation:_
 
-> _Before this time, priority existed almost exclusively as a_ **_mass noun_**_, which explains why the plural form did not exist for most speakers: the word referred only to the generic quality of being first. There are a few attestations from the mid 17th century of the form in the plural, but these are rare, and the count noun version was essentially extinct until its 20th century revival. Probably this reflects a change in English grammar rather than some sort of cultural attitude towards getting things right."_
+> _"It turns out that this is largely true. If you do a Google N-gram search for both 'priority' and 'priorities', you find that the latter was almost asymptotically infrequent before about 1940."_
+
+
+> _"Before this time, priority existed almost exclusively as a_ **_mass noun_**_, which explains why the plural form did not exist for most speakers: the word referred only to the generic quality of being first. There are a few attestations from the mid 17th century of the form in the plural, but these are rare, and the count noun version was essentially extinct until its 20th century revival. Probably this reflects a change in English grammar rather than some sort of cultural attitude towards getting things right."_

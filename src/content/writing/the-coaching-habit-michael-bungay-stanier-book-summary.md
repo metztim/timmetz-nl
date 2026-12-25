@@ -9,7 +9,7 @@ mediumUrl: "https://medium.com/just-finished/the-coaching-habit-quick-reference-
 
 _In these_ **_quick reference guides_**_, I provide a practical overview of the essence of a book. I recommend reading the book and using these afterwards. They’re not intended as a substitute for the actual book._
 
-## **The seven essential coaching questions**
+## The seven essential coaching questions
 
 1.  “What’s on your mind?”
 2.  “And what else?”
@@ -19,14 +19,14 @@ _In these_ **_quick reference guides_**_, I provide a practical overview of the 
 6.  “If you’re saying _yes_ to this, what are you saying _no_ to?”
 7.  “What was most useful for you?”
 
-_Additions to the questions_
+### Additions to the questions
 
 -   “Out of curiosity…” — softener that can be added in front (also: “Just so I know…”, “To help me understand better…”, or even “To make sure that I’m clear…”).
 -   “And what else could you do?” — encourages deeper thinking.
 -   “…for you?” — add at the end. Moves focus from performance to development oriented.
 -   “What have you learned since we last met?” — encourage learning.
 
-## **Tactics**
+## Tactics
 
 -   **Ask “What” instead of “Why”.** Instead of “Why did you do that?” ask “What were you hoping for here?”. “What made you choose this course of action?” instead of “Why did you think this was a good idea?”. Instead of “Why are you bothering with this?” ask “What’s important for you here?”.
 -   **First is not best.** The first answer someone gives you is almost never the only answer, and it’s rarely the best answer (which is where “And what else?” comes in handy).
@@ -38,10 +38,10 @@ _Additions to the questions_
 -   **It works on email too.** It could sound like: “Wow, there’s a lot going on here. What’s the real challenge here for you, do you think?”, “I’ve scanned your email. In a sentence or two, what do you want?”, or “Before I jump into a longer reply, let me ask you: What’s the real challenge here for you?”.
 -   **3Ps.** A challenge might typically be centred on a project, a person, or a pattern of behaviour. Usually the pattern goes unaddressed.
 
-### **The Coaching Habit**
+### The Coaching Habit
 
-**Say Less, Ask More & Change the Way You Lead Forever  
-**Author: Michael Bungay Stanier  
+**Say Less, Ask More & Change the Way You Lead Forever**  
+Author: Michael Bungay Stanier  
 
 **⭐️ Rating: 4/5**
 
@@ -57,4 +57,4 @@ These are some of our most popular articles on productivity books:
 -   [A book review and summary of Essentialism by Greg McKeown](/writing/essentialism-greg-mckeown)
 -   [Turning Pro: A kick in the butt by a book](/writing/turning-pro-steven-pressfield)
 
-‍_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._
+_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._

@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/brinkmanship-410be8f9690a"
 tags: ["medium", "saent"]
 ---
 
-## #24 Brinkmanship
 
 *This series is about what I’m learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
@@ -23,7 +22,7 @@ Neither truly *wants* the situation to escalate, but by slightly *upping* the ot
 
 > *“The key to understanding brinkmanship is to realize that the brink is not a sharp precipice, but a slippery slope, getting gradually steeper.”*
 
-**Entrepreneurial brinkmanship\**
+## Entrepreneurial brinkmanship
 While there is a bit less at stake here at [Saent](http://saent.com/), brinkmanship struck me as an apt way of describing managing a startup. Lack of resources, known unknowns about your customers, unknown unknowns about your customers, funding negotiations, known competitors, unknown competitors, product development decisions, marketing activities — the list is endless and your coffers of cash far from bottomless.
 
 The brink in a startup runs between you and running out of cash. While it seems a cashflow forecast should be able to fend off disaster, the situation is not always so clear cut:

@@ -24,10 +24,9 @@ Besides these previous examples from Jay and Steven, there are more handy resour
 -   [**An exercise and prompts.**](https://emilywebber.co.uk/the-team-manual-a-exercise-to-help-build-empathy-in-teams/) Agile coach Emily Webber lists a team exercise to create a group manual, but you can use her prompts as inspiration for your Manual of Me, too.
 -   [**A cards format.**](https://cassierobinson.medium.com/a-user-manual-for-me-d3a851fbc694) Coach, entrepreneur, and consultant Cassie Robinson shares an example and template that's somewhat visual but not hard to fill out.
 
-‍
 
 [![Manual of Me for Cassie Robinson](/images/saent/manual-of-me-short-introduction/62b4179853e51076bbbfec06_image-20-2830-29.webp)](https://cassierobinson.medium.com/a-user-manual-for-me-d3a851fbc694)
 
 _Source:_ [_Cassie Robinson on Medium_](https://cassierobinson.medium.com/a-user-manual-for-me-d3a851fbc694)
 
-‍
+

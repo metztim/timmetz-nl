@@ -29,6 +29,6 @@ I’ve come to believe the mental training of throwing yourself out “into the 
 
 These days, I mostly run outside every other day and do exercises in my home on my non-running days. But sometimes, when I’m staying in a hotel for example, I hit the gym. There’s no mental hurdle to get myself there, it almost feels like a treat. And once I’m there, I can’t help feeling like a wild lion playing amongst a group of domesticated kittens. Roar!
 
-** This, in my experience, is how (difficult) habits get built: it takes a long period of time where you fall of the bandwagon quite a few times. But keep getting back to it over and over again, and eventually the habit sticks. This process can take months or even years though. It’s been like this for me with quitting drinking, meditation, writing, and many other things.*
+\* *This, in my experience, is how (difficult) habits get built: it takes a long period of time where you fall of the bandwagon quite a few times. But keep getting back to it over and over again, and eventually the habit sticks. This process can take months or even years though. It’s been like this for me with quitting drinking, meditation, writing, and many other things.*
 
 [*Ten Minute Blog*](http://10minblog.com) *counter: 0 seconds left*

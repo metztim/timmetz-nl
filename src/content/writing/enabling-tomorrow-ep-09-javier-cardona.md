@@ -20,13 +20,13 @@ In *Enabling Tomorrow* we interview changes agents working at the forefront of t
 
 [**Subscribe to our YouTube channel**](http://www.youtube.com/channel/UCseXACn7lCZfkFFNkHkUqZw?sub_confirmation=1) to catch all future episodes.
 
-### More on Javier
+## More on Javier
 
 Co-founder and CEO at 1DOC3, Javier has always had a passion for solving problems using technology. Prior to starting 1DOC3, he worked for almost 20 years in the telecommunications and internet industries. Javier holds a Master’s degree in Marketing.
 
 Follow [Javier on Twitter](https://twitter.com/jcardona78)
 
-### Other show details
+## Other show details
 
 Host: Tim Metz — Marketing Director KaiOS  
 Recording date: 12th of August 2020

@@ -21,13 +21,13 @@ The good news is that we’re still here and this is not goodbye. We strongly be
 
 Keeping things human at the Facebook Developer Conference.
 
-## **What to expect?**
+## What to expect?
 
 Things will not be the same. Saent has transformed from a full-time team into a passion project run on love in our spare time. We’re now forced to focus on our strengths: creating beautiful, physical products. Building a movement around an important mission. Writing useful and meaningful content. We’ll have to abandon our weaknesses: software development. Chasing venture capital. Providing world-class support.
 
 Here’s an exact overview of what you can and cannot expect from us going forward:
 
-### **Can expect**
+### Can expect
 
 1. **A working desktop app:** we’ve resolved the nasty issues that plagued [the software](http://download.saent.com) over the past weeks. We’ll also keep paying for server costs so the desktop app will continue to be operational.
 2. **Our second product:** a beautiful wooden box to deal with smartphone distractions and phubbing. We’re currently testing in Beijing and are producing the first batch of 100 units.
@@ -36,18 +36,18 @@ Here’s an exact overview of what you can and cannot expect from us going forwa
 
 Smartphones better run for cover.
 
-### **Maybe expect**
+### Maybe expect
 
 1. **A stand-alone version of the button:** we might turn the button into a standalone device that works without the software. It will be the perfect timer for meetings and followers of the Pomodoro Technique.
 2. **Open-sourced software and APIs:** we do believe in the power of software solutions to help us stay human. For this reason, we’re looking into open-sourcing our software and building APIs for our physical products. This allows others who *do* have expertise in software development to use our devices with existing or new apps.
 3. **Revived blog:** we love writing, it’s just that we’ve had little spare time. If things settle down and we can find the time to write again, we’ll revive our blog and perhaps an ebook or two.
 
-### **Cannot expect**
+### Cannot expect
 
 1. **Software updates:** unless others heroically carry this forward (see “open-sourced software and APIs” above) we can not do any further software updates. We simply lack the skills on the core team.
 2. **Responsive customer support:** as we’re now all doing Saent in our spare time, our work happens in bursts. Sometimes we spend a whole weekend on Saent, at other times we can’t do anything for an entire week. This unfortunately eliminates the ability of providing reliable and timely customer support.
 
-## **Get involved!**
+## Get involved!
 
 More than ever before, Saent now survives on passion and love. We keep going because we believe to stay human is important. If you feel likewise and want to get involved, [please let us know](mailto:tim@saent.com). App development, graphic design, social media marketing, or simply helping to build a community: we’d love to talk and hear your ideas.
 
@@ -57,4 +57,4 @@ The Saent product suite. Our physical products are taking center stage.
 
 We apologize for any inconvenience we’ve caused over the past few months and hope the above clarifies why this has happened. Things will be different, but Saent is alive and not disappearing anytime soon.
 
-### **Saent. Stay Human.**
+### Saent. Stay Human.

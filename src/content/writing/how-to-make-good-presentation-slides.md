@@ -16,7 +16,7 @@ In my previous role as Global Marketing Director at [KaiOS Technologies](https:/
 
 In this article, I’ll share how I approach presentation building. To be clear: this has nothing to do with graphic design. The looks of your slides matter, but it all starts with the content—the story you tell and how you structure it.
 
-## **The power of presentations**
+## The power of presentations
 
 Here’s why slides—when done well—are still relevant. They:
 
@@ -39,7 +39,7 @@ Working in Powerpoint by throwing images and words on slides feels good. It's ea
 
 Forget about nailing the job in less than an hour. You need _at least_ half a day, usually more. In some cases it took weeks of work with endless revisions, like with the KaiOS Series A and B pitch decks.
 
-## **1\. Set the objectives and target audience for your presentation**
+## 1\. Set the objectives and target audience for your presentation
 
 First, define why you’re creating a presentation, a fundamental step most deck builders skip.
 
@@ -53,17 +53,17 @@ Ask yourself these questions about the purpose of your presentation:
 -   What outcome(s) do you want to achieve?
 -   What's the setting? (e.g., in-person, by email)
 
-#### **Who’s the audience?**
+### Who’s the audience?
 
 This question is crucial. Whether you’re presenting to a group of American teenagers or the executive committee of a Japanese bank makes a difference. It affects the words you choose, the structure of your story, the style of your design—everything. The more specifically you define your audience, the better.
 
-#### **What outcome(s) do you want to achieve?**
+### What outcome(s) do you want to achieve?
 
 There's a reason for creating your presentation—what is it? With slides, you can change your audience's minds, behavior, or decisions. Be specific and vivid about what you're trying to do when defining your desired outcomes.
 
 For example, “sign our sales contract for product X” is better than “influence their buying behavior.”
 
-#### **What's the setting?**
+### What's the setting?
 
 How to build your slides depends on whether you'll send them by email or present them in person. This distinction between an [email or meeting deck](https://www.youtube.com/watch?v=iu8d2Kd8e4o&t=314s) determines the answers to questions such as:
 
@@ -74,7 +74,7 @@ How to build your slides depends on whether you'll send them by email or present
 
 That last question is especially significant. When you expect slides to embark on a solo trip, they need to stand on their own, but you also need to be extra careful with confidential information.
 
-## **2\. Create an outline of your presentation—visuals not allowed**
+## 2\. Create an outline of your presentation—visuals not allowed
 
 It's tempting to jump into production mode now. Filling empty slides with texts and visuals feels productive, but this is the wrong approach.
 
@@ -88,7 +88,7 @@ Legendary advertiser David Ogilvy was a master at pitching and copywriting. One 
 
 **_”When you advertise fire-extinguishers, open with the fire.”_**
 
-What is the burning problem you’re solving? That’s your opening and guiding theme throughout the presentation. [](https://roamresearch.com/#/app/timmetz/page/2p1O0rXVd)For example, some version of the slide below has been the opening for most KaiOS decks while I worked there:
+What is the burning problem you’re solving? That’s your opening and guiding theme throughout the presentation. For example, some version of the slide below has been the opening for most KaiOS decks while I worked there:
 
 ![KaiOS slide reading Over half of the world's population has no internet, 4.2 billion people left out](/images/saent/how-to-make-good-presentation-slides/1d6W-o3c0UhrVpuFkLml1Bfa80GEOCel7AyhyP726MOLWj8XwCE0GaZe_cWKnU_HfEGBIJj85oOz_Er0HEGPXUV3GFH_ifjWYncqvUaQ6hs9ISehwlmQ.webp)
 
@@ -112,7 +112,7 @@ The Claim+Proof approach improves clarity and makes a deck more modular since ea
 
 Once you have your outline on paper and are happy with it, send it to others for informal feedback or—if required—formal approval. If they follow along with your storyline and give detailed comments ("make sure to include X on slide 5"), you're ready to move on to the next step. If they're confused and don't get your point, go back and rework the order and headlines.
 
-## **3\. Fill your slides but keep cutting**
+## 3\. Fill your slides but keep cutting
 
 Now start turning your outline into actual slides. Do so by adding two elements to them:
 
@@ -144,7 +144,7 @@ Here are a few last recommendations on the structure and content of your slides:
 
 Now that you have a slim draft of your presentation, it's finally time for what most people do first: design.
 
-## **4\. Design your deck**
+## 4\. Design your deck
 
 There are two routes for design, and for most folks, this choice is a matter of time and budget:
 
@@ -155,13 +155,13 @@ Doing it yourself is usually cheaper and faster. The trade-off is that—unless 
 
 Either way, designers are not copywriters. If you don’t provide them with great texts for your slides, don’t expect to get good results.
 
-### **If you work with a designer**
+### If you work with a designer
 
 Unless you have experience briefing designers and other creatives, I recommend you find examples of decks, brands, and websites you like. Try to put into words what you like and don't like about them. Give these references and your outline to your designer, then get out of their way—assuming you've hired a good one.
 
 Appropriate places to look for designers are your own LinkedIn network, UpWork, and Dribble.com. Forget about Fiverr. Your presentation deserves better.
 
-### **If you design your presentation yourself**
+### If you design your presentation yourself
 
 Keep your slides plain and simple if you're going at it yourself. Use your companies' template if it has one. Otherwise, find a preset format online or in your presentation tool and use that.
 
@@ -173,7 +173,7 @@ Whichever you choose, **stick to the template**. You're not a designer, and addi
 
 ![Apple keynote presenter on stage in front of a slide reading One more thing...](/images/saent/how-to-make-good-presentation-slides/W8L-eALZiQJsdJygDuxEn5OMakPkcBI6-qvj2pvkj3PJYXASjz56zbDFEOtoxSDeZElrnLvpG6TWMpJp5oIhKh11HpwYDL1nFMJ4F-C7DyoS8_A6rfOQ.webp)
 
-## **5\. Mic check one-two, your final review**
+## 5\. Mic check one-two, your final review
 
 With the design done, it's time for the last check of your presentation. Consider the following questions as you go through the deck.
 
@@ -193,7 +193,7 @@ Donald says the same applies to **bolding**, _italicizing_, underlining, and rub
 
 **Does the design hold it together?** When you use a skilled designer to create your deck, this shouldn't be a worry. But if you're doing things yourself, make sure texts and objects align consistently everywhere. Check you're using the right fonts, and that their size is not too small. Ask someone with an eye for design to give you feedback if possible.
 
-#### **Final do’s and don’ts**
+### Final do’s and don’ts
 
 -   **Read it out loud!** You will find room for improvement in the flow of your story when you read it out loud, and anyway…
 -   **Do try this at home—_practice_.** Nobody ever succeeded at something great without lots of practice. So it is with presentations. I usually video record my practice sessions to create a sense that it's "real," which keeps me going even when I stumble. It's also helpful for playing back and reviewing your delivery.
@@ -202,7 +202,7 @@ Donald says the same applies to **bolding**, _italicizing_, underlining, and rub
 -   **Simplify one more time.** I’m sure there’s a slide you can drop or a few more words to cut, probably both. Now is the time.
 -   **Don't mess up your fonts.** When you send someone a PPT with a fancy font, your presentation loses its shine when the receiver doesn't have that font. Their system will replace your font with another one, and the results are always awful. Either send a PDF (which embeds the fonts you use) or stick to fonts like Arial, Helvetica, and Verdana, which everyone has on their computer by default.
 
-## **Scale your presentation creation as needed**
+## Scale your presentation creation as needed
 
 As a parting tip, look at the presentation creation workflow below. We used this process at KaiOS to define how to work on presentations with many stakeholders across global offices and departments. It incorporates the five steps above in distinct phases to streamline reviews and approvals. Depending on the size of your team and the number of presentations you produce, consider making a similar workflow to scale presentation creation to a group or entire organization.
 

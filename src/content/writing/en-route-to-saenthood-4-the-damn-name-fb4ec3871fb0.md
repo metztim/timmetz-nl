@@ -89,7 +89,7 @@ Please welcome *SANNT*.
 
 ![Slide with SANNT in a blue box above the green tagline Productivity for the Digital Age](/images/medium/b5513b2cdf49c49b3710d24b.webp)
 
-Title slide from one of the first versions of my productivity training deck. Most people rolled their eyes at the name, except tech geeks for some reason (Windows NT anyone?). Date: 24th of October 2014.
+*Title slide from one of the first versions of my productivity training deck. Most people rolled their eyes at the name, except tech geeks for some reason (Windows NT anyone?). Date: 24th of October 2014.*
 
 From early October till late November, I carried around *SANNT* as my company name. It felt OK, but not great. Then I started having my first meetings with [Russell](http://cn.linkedin.com/pub/russell-haines/5/45a/823/en).
 
@@ -103,7 +103,7 @@ His first major contribution was improving the name. If it wasn’t for Russell,
 
 ![Sheet of paper covered in pen sketches of the word saent in different lettering, many with circles and halos](/images/medium/95989f0d2f20ae374f8cac07.jpg)
 
-The first logo sketches from that initial meeting, in which Russell suggested to swap an “N” for an “E”. Date: late November 2014.
+*The first logo sketches from that initial meeting, in which Russell suggested to swap an “N” for an “E”. Date: late November 2014.*
 
 ---
 

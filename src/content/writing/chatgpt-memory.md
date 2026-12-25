@@ -66,4 +66,4 @@ As with any massive capability leap, I find this both extremely exciting and a d
 
 ***What’s the first thing ChatGPT remembered before you did?** Reply and let me know. I’ll compile the best stories for a future update.*
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
+

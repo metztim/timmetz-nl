@@ -1,5 +1,5 @@
 ---
-title: "Lifeline 1.6 now available: Sleek new interface awaits you! 😋 "
+title: "Lifeline 1.6 now available: Sleek new interface awaits you! 😋"
 description: "Discover the sleek, modern design of Lifeline 1.6, with an enhanced interface for easier navigation."
 pubDate: 2023-04-04
 sourceName: "Saent"
@@ -8,7 +8,7 @@ tags: ["saent"]
 
 We're excited to announce [Lifeline version 1.6 is now available for download](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8) from the macOS App Store! This update brings a fresh new look to Lifeline’s core experience. 🎉
 
-### New and improved interface elements 🖥️
+## New and improved interface elements 🖥️
 
 Now, you can enjoy a sleek, modern design that's visually appealing _and_ easier to navigate—no more rusty panels and confusing buttons.
 
@@ -16,7 +16,7 @@ We've eliminated several annoying and confusing pop-ups and cleaned up the taskb
 
 ![Lifeline Pro features: calendar integration showing a Daily Standup meeting and a meeting timer with an Extend option](/images/saent/lifeline-1-6-release/6430e0c052a859b6365737b1_04-Calendar-Integration.webp)
 
-### What’s next?
+## What’s next?
 
 You may still find some parts of the user experience (UX) that require a fresh look or update, one of the most important ones being the session auto-launcher.
 

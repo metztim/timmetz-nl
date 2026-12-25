@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/the-zappos-of-hardware-part
 tags: ["medium", "saent"]
 ---
 
-## #16 The Zappos of Hardware? - Part 2
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
@@ -26,7 +25,8 @@ To “become” Teal, I foresee Saent will use some elements of Holacracy, but n
 
 These reasons make implementing aspects of Teal challenging. For example, how can we set fees and salaries, if we currently don’t know how much cash we’ll have by the end of the year? But it also creates opportunity: we’re structuring the company like this from the start, so we can truly allow the entire team to shape the transformation and direction.
 
-**Being pragmatic\**
+## Being pragmatic
+
 In the end it all comes down to practicality for a small startup like us. We can’t setup a task force to study “how to transfer to Teal”, nor can we afford the company to lose focus and turn into a mess. We’ll need pragmatic actions to make this transition, open up the power of Teal and then improve as we go.
 
 Here are the initial steps we have in mind:

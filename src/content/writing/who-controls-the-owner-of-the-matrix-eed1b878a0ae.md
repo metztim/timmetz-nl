@@ -37,8 +37,9 @@ Good versus evil lives in the realm of fairy tales. The real world is hardly eve
 
 Taking a leap of faith nevertheless, we’ll assume they are currently to be considered “good” and know what they’re doing. There’s an abundance of leaders across the world, who originally started as kind-hearted rebels, overthrowing an evil regime. They then got into power themselves and slowly turned into the worst tyrants the world has ever seen.
 
-> “Power tends to corrupt and absolute power corrupts absolutely.”\
-> - John Dalberg-Acton
+> “Power tends to corrupt and absolute power corrupts absolutely.”
+>
+> \- John Dalberg-Acton
 
 To make matters worse, people tend to get more peculiar, eccentric and stubborn as they get older, especially those grown accustomed to great power and wealth throughout their lives. Robert Mugabe in Zimbabwe is probably the best embodiment of all this, viewed by some as a hero in the late 70’s, but now still clinging to power by any means at the tender age of 90, since having taken control in the 80’s. There are countless other examples, and not only in Africa (just to be clear).
 
@@ -62,21 +63,21 @@ Once you get into this discussion, the above topics will probably turn out to be
 
 Whether such guidelines can come into being in the next few years therefore remains to be seen. They’re only a small part of all the implications we need to consider with the technology we’re creating, but if we really want to “*not be evil*”, this might be a good place to start.
 
-— — -
+---
 
-** Google’s official* [*Code of Conduct*](http://investor.google.com/corporate/code-of-conduct.html#toc-spending)*, starting with “Don’t be evil.”*
+*\* Google’s official* [*Code of Conduct*](http://investor.google.com/corporate/code-of-conduct.html#toc-spending)*, starting with “Don’t be evil.”*
 
-*** Computer scientists might disagree, arguing a computer or, oh the irony, an AI, can be truly objective, which is exactly why we should be having this discussion in the first place ☺*
+*\*\* Computer scientists might disagree, arguing a computer or, oh the irony, an AI, can be truly objective, which is exactly why we should be having this discussion in the first place ☺*
 
-**** Don’t get me wrong, by this I don’t mean “they’re all rich and we’re all poor and people in Africa have nothing to eat”. But even comparing amongst entrepreneurs around the world, those in Silicon Valley seem to consider it totally normal to pick up a few million in venture capital for a random lame app / product / whatever idea (Tinder for nannies, Uber for Rickshaws, that kind of stuff). They manage to blow through that money within a span of 1 — 2 years and then go out on the internet to herald their great “struggle” to the world. Most entrepreneurs I know would call that a walk in the park.*
+*\*\*\* Don’t get me wrong, by this I don’t mean “they’re all rich and we’re all poor and people in Africa have nothing to eat”. But even comparing amongst entrepreneurs around the world, those in Silicon Valley seem to consider it totally normal to pick up a few million in venture capital for a random lame app / product / whatever idea (Tinder for nannies, Uber for Rickshaws, that kind of stuff). They manage to blow through that money within a span of 1 — 2 years and then go out on the internet to herald their great “struggle” to the world. Most entrepreneurs I know would call that a walk in the park.*
 
-***** It’s not just about abusing power because of a lust of power. Someone might be convinced by his own beliefs, intellect and surroundings that his views are in the long-term best for the human race, therefore using their power to benefit or disadvantage specific groups in society based on those convictions.*
+*\*\*\*\* It’s not just about abusing power because of a lust of power. Someone might be convinced by his own beliefs, intellect and surroundings that his views are in the long-term best for the human race, therefore using their power to benefit or disadvantage specific groups in society based on those convictions.*
 
-****** I’m not saying it’s his intention to create The Matrix and enslave us all. But he might be creating a monster without realising it, his views might change and/or it might fall out of his control at some point in the future.*
+*\*\*\*\*\* I’m not saying it’s his intention to create The Matrix and enslave us all. But he might be creating a monster without realising it, his views might change and/or it might fall out of his control at some point in the future.*
 
-******* If that sounds crazy, you should see my Evernote, which currently already serves as a true external brain to me. It holds everything from my ideas, diary entries, everything work and business-related and so on. Anyone who gains access to it can guess at least 20 — 40% of what’s going on in my head. Now I know this is not (yet) representative of the average person, but as it becomes easier and easier to store and do things digitally and through the cloud, I have no doubt this is where we’re headed. Either Evernote and/or similar services, in combination with our devices, will hold and keep track of more and more of our most private data and thoughts within the decades to come.*
+*\*\*\*\*\*\* If that sounds crazy, you should see my Evernote, which currently already serves as a true external brain to me. It holds everything from my ideas, diary entries, everything work and business-related and so on. Anyone who gains access to it can guess at least 20 — 40% of what’s going on in my head. Now I know this is not (yet) representative of the average person, but as it becomes easier and easier to store and do things digitally and through the cloud, I have no doubt this is where we’re headed. Either Evernote and/or similar services, in combination with our devices, will hold and keep track of more and more of our most private data and thoughts within the decades to come.*
 
-**Other references**
+## Other references
 
 - *Header image credits: “The dark lord lives in a mansion high above a sea of lava”,* [*Flickr photo*](https://www.flickr.com/photos/peterthoeny/12781444445) *by Peter Thoeny, under* [*Creative Commons license*](https://creativecommons.org/licenses/by-nc-sa/2.0/)*. No changes made to original picture.*
 - *Wired article from 2013 titled “*[*How Ray Kurzweil Will Help Google Make the Ultimate AI Brain*](http://www.wired.com/2013/04/kurzweil-google-ai/)*” on Kurzweil’s work at Google;*

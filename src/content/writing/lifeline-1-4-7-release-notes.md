@@ -1,12 +1,12 @@
 ---
-title: "Lifeline 1.4.7  release notes"
+title: "Lifeline 1.4.7 release notes"
 description: "‍Version 1.4.7 of Lifeline is here, giving you the option to adjust the thickness of your Lifeline (head over to \"Preferences > Your Lifeline\" if you're eager to do so)."
 pubDate: 2021-07-29
 sourceName: "Saent"
 tags: ["saent"]
 ---
 
-‍[Version 1.4.7 of Lifeline is here](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8), giving you the option to adjust the thickness of your Lifeline (head over to "Preferences > Your Lifeline" if you're eager to do so). We've also added improved usage analytics to study and tweak onboarding and other crucial elements of the app. Plus, it goes almost without saying, bug fixes and other minor improvements.
+[Version 1.4.7 of Lifeline is here](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8), giving you the option to adjust the thickness of your Lifeline (head over to "Preferences > Your Lifeline" if you're eager to do so). We've also added improved usage analytics to study and tweak onboarding and other crucial elements of the app. Plus, it goes almost without saying, bug fixes and other minor improvements.
 
 Here are the exact updates:
 

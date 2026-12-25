@@ -6,7 +6,7 @@ sourceName: "Saent"
 tags: ["saent","focus-productivity"]
 ---
 
-_At Saent, we believe every person deserves (and needs!) at least half an hour per day without interruptions to escape from our over-connected and hyper busy modern world. We call it the “30 Minutes of Focus Challenge.” In this three part series we explain you the why, the how, and the what._‍
+_At Saent, we believe every person deserves (and needs!) at least half an hour per day without interruptions to escape from our over-connected and hyper busy modern world. We call it the “30 Minutes of Focus Challenge.” In this three part series we explain you the why, the how, and the what._
 
 Now that you understand the _why_ of our 30 Minutes of Focus Challenge ([see part I](https://www.saent.com/2016/12/07/focus-challenge-why/)), it’s time to look at the _how_: how can you carve out half an hour of completely uninterrupted time when you’re under constant attack from notifications, social media, and email? The [Saent desktop app](http://download.saent.com/) can help. Start with Saent’s special set of Challenges to build towards creating this half hour oasis of calm in your day, based on the following principles.
 
@@ -20,7 +20,9 @@ Being overly ambitious when trying to build a new habit is a recipe for failure.
 
 ## 2\. Planning
 
-As brothers Chip and Dan Heath explain in their must-read book on behavior change, “[Switch!](http://amzn.to/2h4BvSQ),” a new habit is much more likely to form (and stick!) when you specifically plan and visualize when and how it is supposed to take place. Saying “I’m going to focus for 30 minutes per day” is not likely to work as well as saying, “I’m going to focus for 30 minutes every morning at 9am.”When will you most likely be able to carve out this uninterrupted half hour for yourself? Ideally think of an exact time (e.g., “on weekdays at 11 am”), but if your schedule is always changing, connect it to a specific activity instead (e.g., "always right after lunch,” or “every day before I check my email”). The more specific you get the better. For example, you can also add a location for increased chance of success (e.g., "every day on my daily commute at 8:30 am,” or "every day when I sit down at my desk with a fresh cup of coffee, before I check my email”).
+As brothers Chip and Dan Heath explain in their must-read book on behavior change, “[Switch!](http://amzn.to/2h4BvSQ),” a new habit is much more likely to form (and stick!) when you specifically plan and visualize when and how it is supposed to take place. Saying “I’m going to focus for 30 minutes per day” is not likely to work as well as saying, “I’m going to focus for 30 minutes every morning at 9am.”
+
+When will you most likely be able to carve out this uninterrupted half hour for yourself? Ideally think of an exact time (e.g., “on weekdays at 11 am”), but if your schedule is always changing, connect it to a specific activity instead (e.g., "always right after lunch,” or “every day before I check my email”). The more specific you get the better. For example, you can also add a location for increased chance of success (e.g., "every day on my daily commute at 8:30 am,” or "every day when I sit down at my desk with a fresh cup of coffee, before I check my email”).
 
 ## 3\. Eliminate
 
@@ -52,7 +54,7 @@ You’re all set now! Remember:
 
   
   
-**Take the 30 Minutes of Focus Challenge:**
+## Take the 30 Minutes of Focus Challenge
 
 -   [The 30 Minutes of Focus Challenge: Why?](https://www.saent.com/2016/12/07/focus-challenge-why/)
 -   [The 30 Minutes of Focus Challenge: How?](https://www.saent.com/2016/12/13/focus-challenge-how/)

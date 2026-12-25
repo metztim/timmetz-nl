@@ -24,11 +24,11 @@ When you install the latest version from the App Store, you'll get access to the
 
 ## Important changes for existing Lifeline users
 
-**Accessibility access in System Preferences not required anymore**
+### Accessibility access in System Preferences not required anymore
 
 We've found a new way to determine whether you're active at the screen without requiring Accessibility permissions. A true win-win: fewer concerns about privacy for everyone _and_ less hassle for new users during the Product tour.
 
-⚠️ **Future updates arrive exclusively through the App Store**
+### ⚠️ Future updates arrive exclusively through the App Store
 
 We will no longer release updates through the previous updating system, so you have to do a manual update to the macOS App Store version once. **Please follow the below instructions carefully if you want to keep your existing Lifeline data.**
 
@@ -39,6 +39,5 @@ We will no longer release updates through the previous updating system, so you h
 5.  **Start Lifeline.** Either go to _Finder > Applications_ and select _Lifeline_, or find Lifeline in _Launchpad_.
 6.  **Import your data.** Go to Lifeline Preferences in the taskbar menu and choose _Activity > Import activity history_. Your data should now be restored.
 
-![](/images/saent/lifeline-now-available-on-the-macos-app-store/2-60852d775ee1a025c8d462b6_download-on-app-store-badge-_250.webp)
 
 We hope you will enjoy this new update of Lifeline. If you have any questions or feedback, don't hesitate to get in touch by [email](mailto:support@saent.com) or [Twitter](http://twitter.com/getsaent).

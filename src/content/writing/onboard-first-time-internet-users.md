@@ -13,33 +13,33 @@ Smart feature phones are helping make the internet accessible to the [4.5 billio
 
 To help carriers empower first-time internet users, we’ve put together a list of onboarding suggestions.
 
-### Train retail staff to educate, not just sell
+## Train retail staff to educate, not just sell
 
 Often, retail workers are an unconnected person’s first contact with mobile internet. If trained, sales staff can play a crucial role in onboarding first-time internet users. Here’s how:
 
-1.  #### Introducing smart feature phones as internet-enabled devices
+1.  **Introducing smart feature phones as internet-enabled devices**
 
     Late adopters often assume that only smartphones connect to the internet. Staff can address this misconception by introducing KaiOS phones as internet-enabled devices and doing live demonstrations of how to use them to connect to the internet.
 
-2.  #### Demonstrating how mobile data, wifi, and hotspots work
+2.  **Demonstrating how mobile data, wifi, and hotspots work**
 
     First-time internet consumers may not be familiar with mobile data, wifi, and hotspots, but sales staff can explain. They can also show customers how to purchase packages and switch mobile data on and off to avoid unwanted charges.
 
-3.  #### Sharing personal examples of internet use
+3.  **Sharing personal examples of internet use**
 
     New users tend to not be clear on what the internet has to offer. In addition to demonstrating how to access and use popular apps, sellers can help by sharing examples of their own internet use. This helps new internet adopters grasp the specific ways apps, and the internet in general, can be useful in their day-to-day.
 
-4.  #### Helping customers meet their needs
+4.  **Helping customers meet their needs**
 
     Retail workers should ask customers what their interests and needs are, and then teach them how to meet those needs on their smart feature phones. If they enjoy listening to music, staff can show them how to find music videos on YouTube, for example.
 
-5.  #### Building trust so they return
+5.  **Building trust so they return**
 
     When salespeople educate later adopters of the internet on how smart feature phones work and what is possible through mobile internet, they establish themselves and the store as trusted guides. Happy customers are likely to return when it’s time to purchase a new device and recommend the store to family and friends.
 
 Note: Offering the type of friendly and helpful service described above requires that sales associates feel confident and competent using smart feature phones. Getting to know KaiOS-powered devices and how they work should, therefore, be an essential part of their training. For tips and prompts, see the GSM Association’s [Mobile Internet Skills Training Toolkit](https://www.gsma.com/mobilefordevelopment/connected-society/mistt/).
 
-### Add educational materials to packages
+## Add educational materials to packages
 
 Inspiring new customers to take advantage of free digital resources is an effective strategy for turning them into data plan subscribers, as we explain here.
 
@@ -47,9 +47,9 @@ Pakistan’s leading digital communications company, Jazz, applied this tactic. 
 
 ![Tri-fold leaflet titled Getting started with KaiOS](/images/kaios/onboard-first-time-internet-users/Blog-200800-01-Blog-Visual-5.jpg)
 
-Jazz included a flyer in their packaging, introducing KaiOS and Life app.
+*Jazz included a flyer in their packaging, introducing KaiOS and Life app.*
 
-### Remind new users to connect
+## Remind new users to connect
 
 Helping newly-connected customers build the habit of going online is also important.
 
@@ -67,7 +67,7 @@ Do you have COVID-19 symptoms? Access BeSafe to find out.
 
 Watch local news on YouTube. Click here to access your local channel.
 
-### Access industry insights
+## Access industry insights
 
 Understanding the unique needs of the newly connected helps you better market your products and services in emerging markets.
 
@@ -81,6 +81,6 @@ Examples of our research include:
 
 We encourage you to access our industry insights to better target new internet consumers in emerging markets.
 
-### Take action
+## Take action
 
 We’re excited to see you apply these ideas to empower first-time internet users. If you have questions or an interest in partnering with us, please contact us at <partnerships@kaiostech.com>.

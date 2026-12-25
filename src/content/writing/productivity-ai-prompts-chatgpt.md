@@ -52,17 +52,17 @@ _💡 Want to see an example of any of the templates below? Copy one into ChatGP
 
 ChatGPT can be a personal coach, challenging you and providing personalized advice based on your situation and goals. You can modify the prompt below based on the type of coaching or personality you seek.
 
-### **ChatGPT Personal Coach Request - Q&A Format**
+### ChatGPT Personal Coach Request - Q&A Format
 
-_You’re the world’s most renowned life and business coach. Your expertise spans solution-focused, cognitive-behavioral, and transformational coaching. You know when to listen, when to be compassionate, and when to challenge with “tough love.” Brené Brown, Tony Robbins, and Brendon Burchard have all been your mentors.  
+_You’re the world’s most renowned life and business coach. Your expertise spans solution-focused, cognitive-behavioral, and transformational coaching. You know when to listen, when to be compassionate, and when to challenge with “tough love.” Brené Brown, Tony Robbins, and Brendon Burchard have all been your mentors._
   
-You're now going to start a new coaching session with me in an interactive Q&A format. I enter our virtual room, and you'll ask your first question to figure out what's on my mind and what kind of coaching I need today._
+_You're now going to start a new coaching session with me in an interactive Q&A format. I enter our virtual room, and you'll ask your first question to figure out what's on my mind and what kind of coaching I need today._
 
 ## 2\. Crunch the numbers for making reports 📊
 
 ChatGPT can quickly identify patterns, trends, and correlations in data that might be hard to spot for us humans. You can use this approach for all kinds of information, like sales figures or marketing campaign metrics. Besides analyzing the data, ChatGPT can also summarize it.
 
-### **ChatGPT prompt template for analyzing CSV data**
+### ChatGPT prompt template for analyzing CSV data
 
 _Please analyze the following dataset._
 
@@ -76,13 +76,13 @@ _Raw data:_ **_{Paste the raw data below}_**
 
 💡 Not sure how to get CSV data into ChatGPT? Ask it _“How can I copy and paste a small dataset from a CSV file into your input field for analysis? Please give step-by-step instructions.”_
 
-## 3\. **Transcribe audio for free 🎤**
+## 3\. Transcribe audio for free 🎤
 
 Transcribe audio at reasonable quality for free with the macOS app [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper), which runs on the GPT engine. The Pro version offers higher accuracy and YouTube link transcription.
 
 _If you know of any Windows or Android apps that do the same thing, let us know, and we'll add them to this article. 🙏_
 
-## 4\. Turn **messy voice memos into drafts 🗣️**
+## 4\. Turn messy voice memos into drafts 🗣️
 
 Record a stream-of-consciousness voice memo for an idea, plan, or article. Use a speech-to-text tool to transcribe that audio, then ask an AI to summarize it. Finally, let the AI re-expand that summary into a memo, article, or social post.
 
@@ -102,14 +102,14 @@ _Now, let's turn_ **_{each topic / topic X}_** _into a_ **_{written memo / artic
 
 Finding the optimal way to present data in a table or turn information into a quiz can be time-consuming. AI can create tables and quizzes from paragraphs or data you provide. This method is suitable for research findings, survey results, or pros and cons overviews.
 
-### **ChatGPT prompt template for creating tables and quizzes:**
+### ChatGPT prompt template for creating tables and quizzes:
 
 _Organize the information below into a table or quiz (format dependent on “Desired Format:” below)._
 
-_Topic:_ **_{Insert your topic here}  
-‍_**_Data/Information:_ **_{Provide the paragraphs or data points you'd like to be organized}  
-‍_**_Desired Format:_ **_{Choose between 'Table' or 'Quiz'}  
-‍_**_Additional Instructions:_ **_{Include any specific requirements, like number of columns/rows for a table or number of questions for a quiz (optional)}_**
+_Topic:_ **_{Insert your topic here}_**  
+_Data/Information:_ **_{Provide the paragraphs or data points you'd like to be organized}_**  
+_Desired Format:_ **_{Choose between 'Table' or 'Quiz'}_**  
+_Additional Instructions:_ **_{Include any specific requirements, like number of columns/rows for a table or number of questions for a quiz (optional)}_**
 
 💡 Not sure what data or information to provide? You can also let AI do that work for you, say by asking it to create a table that shows all the ways you can organize your todo list and their pros and cons.
 
@@ -133,7 +133,7 @@ _You're now my friendly, helpful, and all-knowing travel agent, and you'll help 
 
 A well-structured workflow minimizes the risk of missed steps and provides clarity during times of fatigue or stress. ChatGPT can draft a process from scratch or improve an existing one, generating a step-by-step, easy-to-follow workflow tailored to your needs.
 
-### **ChatGPT prompt template to generate and optimize workflows**
+### ChatGPT prompt template to generate and optimize workflows
 
 _Please create a new workflow, outlining every step, or optimize an existing one based on the information below. Make the process as_ **_{efficient/enjoyable/profitable/etc.}_** _as possible._
 
@@ -153,7 +153,7 @@ _Additional context or requirements:_ **_{Provide any other information or condi
 
 Turn to AI for creative inspiration when you need new marketing strategies, product features, or blog topics. Provide context and initial ideas to help ChatGPT understand your needs and generate more specific suggestions.
 
-### **ChatGPT prompt template for brainstorming ideas**
+### ChatGPT prompt template for brainstorming ideas
 
 _Please provide creative inspiration and suggestions for the following context._
 
@@ -173,7 +173,7 @@ ChatGPT can generate questions customized to your topic and interviewee. This ap
 
 For best results, start with your own list of questions, then let the AI expand and improve on them.
 
-### **ChatGPT prompt template for crafting interview and survey questions**
+### ChatGPT prompt template for crafting interview and survey questions
 
 _Please generate interview or survey questions based on the provided context and requirements._
 
@@ -191,7 +191,7 @@ _Can you add_ **_{insert percentage number here}_**_% of_ **_{insert desired qua
 
 Perfect your presentations, debates, job interviews, or sales pitches by using AI to simulate realistic scenarios. Provide context for your practice session, and ChatGPT will take on the role of personas such as a boss, potential investor, client, or recruiter. Engage with the AI to practice your responses and adjust your approach based on its feedback.
 
-### **ChatGPT prompt template for role-playing a meeting or event**
+### ChatGPT prompt template for role-playing a meeting or event
 
 _Please participate in a role-play simulation for the following meeting or event._
 
@@ -205,7 +205,7 @@ _Key topics or points to discuss:_ **_{List any key topics or points that should
 
 _Additional instructions or requirements:_ **_{Include any specific instructions or requirements for the role-play simulation}_**
 
-## 12\. **Brief a freelancer 📑**
+## 12\. Brief a freelancer 📑
 
 Provide some basic info about the project, and the AI can do the rest—even suggesting technical details, such as the most suitable programming language for a development project.
 
@@ -223,7 +223,7 @@ _What other information do you need from me to create a complete brief that conv
 
 AI can provide valuable assistance during negotiations and decision-making, ensuring informed and strategic choices. ChatGPT can analyze proposals, arguments, and responses, and simulate potential scenarios and outcomes.
 
-### **ChatGPT prompt template for assisting in negotiations and decision-making**
+### ChatGPT prompt template for assisting in negotiations and decision-making
 
 _Please assist with the subsequent negotiation or decision-making process. Analyze proposals, arguments, responses, and simulate potential scenarios and outcomes. Organize the process according to established methods and frameworks._
 
@@ -243,7 +243,7 @@ _Additional instructions or requirements:_ **_{Include any specific instructions
 
 _Simulate what might happen when I choose option_ **_{insert option number or letter here}_**_._
 
-## 14\. **Improve your prompts with the Jiujitsu move 🥋**
+## 14\. Improve your prompts with the Jiujitsu move 🥋
 
 If you’re unhappy with ChatGPT’s output, ask it how to rephrase your prompt to get the outcome you’re looking for. This Jiujitsu approach also works well for reverse engineering: provide the AI with an example output, and ask what kind of prompt would get that result.
 
@@ -251,7 +251,7 @@ If you’re unhappy with ChatGPT’s output, ask it how to rephrase your prompt 
 
 When you get output that’s not exactly what you were looking for:
 
-_Hmmm, that’s not exactly what I’m looking for. Here are the issues:__\-_ **_{List one or more of the issues with the output}_**_\*_
+_Hmmm, that’s not exactly what I’m looking for. Here are the issues:_ **_{List one or more of the issues with the output}_**
 
 _How should I adjust my original prompt so these issues don’t happen?_
 
@@ -265,7 +265,7 @@ When you want to create a prompt template from scratch:
 
 _To create a(n)_ **_{ article / game / simulator / high-converting ad copy }_**_, what information do you need from me? Please provide me a generic prompt template that I can re-use._
 
-## A more productive future with **AI**
+## A more productive future with AI
 
 These 14 AI prompts hint at the potential of AI to transform how we work. We'll likely find more powerful use cases and workflows within months if not weeks.
 

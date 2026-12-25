@@ -58,7 +58,7 @@ Here are some — but certainly not all — ways in which you can use custom ses
 -   **You want to work on a few smaller tasks that each take 10 or 15 minutes.** In this case, shorter cycles allow you to label each specific task and ensure you don't spend too much time on a small item.
 -   **You want your session length to exactly match the time you have available before your next meeting.** You might have 10, 20, or 35 minutes before your next meeting. With the _Custom session length > Until next meeting_ option, you'll be able to do that with one click.
 
-## Want to use custom session lengths already? You can!​
+## Want to use custom session lengths already? You can!
 
 While the full functionality described above is still under development, the current [macOS App Store version of Lifeline](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8) already includes a hidden, basic implementation of custom session length!
 

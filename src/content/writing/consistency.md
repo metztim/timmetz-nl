@@ -44,7 +44,7 @@ Writing half an hour per day might not sound like much, but if you do it every d
 
 **Paradoxically, to achieve consistency, it’s also important to be flexible and assume you’re going to encounter failure.**
 
-‍_Of course_ there are going to be some missed days. _Of course_ you’re going to have days when you can’t find the motivation (certainly in the beginning). The key is to not let that be a reason to give up. Instead, forgive yourself and try again until the new behavior becomes habitual and those bumps in the road become less frequent.
+_Of course_ there are going to be some missed days. _Of course_ you’re going to have days when you can’t find the motivation (certainly in the beginning). The key is to not let that be a reason to give up. Instead, forgive yourself and try again until the new behavior becomes habitual and those bumps in the road become less frequent.
 
 Perhaps most important, **practicing consistency also means making sure you have truly become consistent in the application of a new behavior, before adding a new one.**
 

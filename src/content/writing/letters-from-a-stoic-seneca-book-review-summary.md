@@ -15,7 +15,7 @@ Rating: 4/5
 
 **In one sentence:** while not an easy read, this is an invaluable and timeless guide on how to live a virtuous and fulfilling life.  
 
-Together with the book [_Meditations_](http://amzn.to/1VgJFFP) from Marcus Aurelius, this seminal work by Seneca is one of the true classics of ancient Stoicism (even though that school of thought originated in Athens, while both Seneca and Aurelius were Romans). Written more than two millennia ago,the [Lindy effect](http://www.wired.com/2012/12/worlds-not-ending-but-technologys-aging-backwards/) is in full swing here, used by Nicholas Taleb as a rule of thumb to determine which books to read; for every additional day an idea (e.g., a book) exists, the life expectancy _increases_\*.
+Together with the book [_Meditations_](http://amzn.to/1VgJFFP) from Marcus Aurelius, this seminal work by Seneca is one of the true classics of ancient Stoicism (even though that school of thought originated in Athens, while both Seneca and Aurelius were Romans). Written more than two millennia ago, the [Lindy effect](http://www.wired.com/2012/12/worlds-not-ending-but-technologys-aging-backwards/) is in full swing here, used by Nicholas Taleb as a rule of thumb to determine which books to read; for every additional day an idea (e.g., a book) exists, the life expectancy _increases_\*.
 
 Let’s start by saying this is not an easy read. While these days my reading speed averages [one book per week](https://medium.com/@timmetz/what-i-ve-been-reading-in-2015-3177b193eb54#.rxf9mp53o), this one took me about a month. Some of the passages are dry, a few feel irrelevant, others are repetitive. Given its’ BC origins, the stories are not always polished and structured in ways we’ve become accustomed to in 2016 AD.
 
@@ -42,7 +42,7 @@ _\*\* All the other three activities could be considered virtues (and hence part
 
 [View or buy Letters From a Stoic on Amazon](http://amzn.to/20wK8mK)
 
-### 📚️ Looking for more book reviews and summaries?
+## 📚️ Looking for more book reviews and summaries?
 
 These are some of our most popular articles on productivity books:
 
@@ -53,4 +53,4 @@ These are some of our most popular articles on productivity books:
 -   [Turning Pro: A kick in the butt by a book](/writing/turning-pro-steven-pressfield)
 -   [Four takeaways from "A World Without Email”](/writing/a-world-without-email-cal-newport)
 
-‍_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._
+_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._

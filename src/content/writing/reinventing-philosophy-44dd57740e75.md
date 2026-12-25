@@ -15,7 +15,7 @@ A certain philosophy can be defined as a set of guidelines on how to go about li
 
 In that sense, Stoicism is a good example of a philosophy, and so are many aspects of Buddhism. While you need to learn their principles, these doctrines are meant to be lived, not just read.
 
-With this definition of philosophy in mind, I keep coming back to the idea of “reinventing philosophy.” Not the entire field of philosophy of course (I’m not *that*ambitious), but what a philosophy in the 21st century could look like. One that’s not just built on a book — as is often the case with philosophies — but encompasses modern tools like software, online courses, and even hardware.
+With this definition of philosophy in mind, I keep coming back to the idea of “reinventing philosophy.” Not the entire field of philosophy of course (I’m not *that* ambitious), but what a philosophy in the 21st century could look like. One that’s not just built on a book — as is often the case with philosophies — but encompasses modern tools like software, online courses, and even hardware.
 
 Of course there would still be a “doctrine” at the core, which would be spread through words. But a software tool (that helps with implementing and following this way of life) could be such an integral part of the building blocks of this modern philosophy that it’s as important as the written guidelines.
 

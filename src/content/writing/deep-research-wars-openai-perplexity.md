@@ -14,9 +14,6 @@ Here’s what you might have missed in the world of AI over the past week.
 
 On the heels of OpenAI that [released](https://openai.com/index/introducing-deep-research/) its much lauded Deep Research feature for ChatGPT Pro users two weeks ago, **Perplexity has now [added a similar feature](https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research)**. It’s available to Perplexity Pro users (\$20 p/m), which is great news for those who don’t want to shell out \$200 p/m for ChatGPT Pro.
 
-Thanks for reading We Eat Robots! Subscribe for free to receive new posts and support my work.
-
-[Subscribe](https://www.weeatrobots.com/subscribe?)
 
 *(Though OpenAI CEO Sam Altman [said on X](https://x.com/sama/status/1889679679696806103) that their Deep Research feature is coming to Plus (10 uses p/m) and Free (2 uses p/m) users too.)*
 
@@ -36,7 +33,7 @@ I agree with the breakdown of characteristics: **Perplexity’s output feels mor
 
 ## New models coming from OpenAI and Anthropic
 
-OpenAI’sAltman has [said on X](https://x.com/sama/status/1889755723078443244) that GPT-4.5 will ship next. After that, they’ll ship GPT-5, which will include all their different models rolled into one package — putting an end to this madness:
+OpenAI’s Altman has [said on X](https://x.com/sama/status/1889755723078443244) that GPT-4.5 will ship next. After that, they’ll ship GPT-5, which will include all their different models rolled into one package — putting an end to this madness:
 
 ![ChatGPT model menu listing GPT-4o, GPT-4o with scheduled tasks, o1, o3-mini, o3-mini-high, and o1 pro mode](/images/we-eat-robots/deep-research-wars-openai-perplexity/a108e16b-7f4e-44b7-9cc4-233251de73ee_694x1140.png)
 
@@ -66,6 +63,4 @@ And then there’s Elon Musk, **who’s [coming with Grok 3 today](https://x.com
 
 ------------------------------------------------------------------------
 
-Thanks for reading We Eat Robots! Subscribe for free to receive new posts and support my work.
 
-[Subscribe](https://www.weeatrobots.com/subscribe?)

@@ -25,7 +25,7 @@ What this allows you to do:
 
 Install the MCP server via npm (`npx lifeline-mcp`) and point your AI tool at it. The repo has setup guides for Claude Desktop, Claude Code, and ChatGPT.
 
-## **A better break experience**
+## A better break experience
 
 The other half of this release makes some long overdue improvements to breaks.
 

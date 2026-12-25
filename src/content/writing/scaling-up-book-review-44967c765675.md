@@ -39,7 +39,7 @@ Having said that: if you’re looking to bring some structure to your company th
 
 This quote from the book nicely sums up how the methodology connects the long-term to the now. By having a clear goal in the distant future, anchoring it in values and then planning and reviewing accordingly each quarter, you set an effective and pleasant rhythm for you and your team to turn that big dream into reality!
 
-&gt; [**Scaling Up**](http://amzn.to/29wAEHL)
+[**Scaling Up**](http://amzn.to/29wAEHL)
 
 Goes well with [*The Hard Thing About Hard Things*](http://amzn.to/29R2dwe): while Scaling Up provides a framework to run your business, The Hard Thing About Hard Things looks more at the psychological challenges you face as a boss.
 

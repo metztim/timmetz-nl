@@ -64,11 +64,11 @@ With eight hours a day for work, you might assume most of that time is productiv
 
 When tracking tomatoes, you only earn a 🍅 after completing a 25-minute block of work. Without distractions, meetings, and breaks, you might only reach eight tomatoes on an average day (about 3.5 hours of work).
 
-## **Two ways to track tomatoes: Manual or semi-automatic**
+## Two ways to track tomatoes: Manual or semi-automatic
 
 There are two ways to track and plan with tomatoes: manual and semi-automatic.
 
-### 📝 Manual: T**ake control with a timer and spreadsheet**
+### 📝 Manual: Take control with a timer and spreadsheet
 
 You need just two things for manually tracking and planning your tomatoes:
 
@@ -88,7 +88,7 @@ Once you have data for more than one week, calculate a weekly average. The longe
 
 💡 _Use_ [_this free spreadsheet template_](https://docs.google.com/spreadsheets/d/1aPofq2NWVunnW0Vus0IYJEviBcmgRbWO3QJOZQINUP4/edit?usp=sharing) _to plan and track your tomatoes and calculate your averages._
 
-### ⚙️ Semi-automatic: M**ake tracking easier with a Pomodoro timer app**
+### ⚙️ Semi-automatic: Make tracking easier with a Pomodoro timer app
 
 **A Pomodoro timer makes tracking tomatoes much easier.** For example, with [Lifeline, our Pomodoro app](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=Saent_emails&mt=8), you can:
 

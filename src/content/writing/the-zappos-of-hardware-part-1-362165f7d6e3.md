@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-36216
 tags: ["medium", "saent"]
 ---
 
-## #15 The Zappos of Hardware? - Part 1
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
@@ -23,7 +22,8 @@ Sounds crazy? It gets even crazier. *You* can see all these things too, right he
 
 Buffer is not alone. Companies of all shapes and sizes are being run on similar principles of self-management and transparency. Zappos, Semco Partners, Whole Foods, Medium, Morning Star and Gore-Tex are just some examples of organisations who are thriving without traditional hierarchies and managers.
 
-**Why does this matter?\**
+## Why does this matter?
+
 I’ve [been in “managerial” roles](https://cn.linkedin.com/in/metztim) for almost seven years now, several of which involved me being at the top of a little pyramid. Yet I always felt many aspects of that structure were counter-productive.
 
 For one, the top-down model assumes the CEO always knows best. People are given *some* bandwidth within which to operate. Anything out of the ordinary first has to travel up. This not only stifles creativity but also slows everything down (you need “sign off” for anything unusual).
@@ -32,7 +32,8 @@ This problem gets exponentially bigger in large organisations. But even within a
 
 Of course there might be decisions in which the founder’s voice should be decisive. In our case, I probably have the clearest idea about why Saent matters and how it should operate within the space of personal productivity. But when it comes to growth hacking, PR, accounting and hardware, my opinion should matter much less, if at all.
 
-**Power at the top\**
+## Power at the top
+
 Even if they’re the nicest people in the world, those at the top hold the power to fire or promote. This unexplicitly carries through in each interaction. In every team I’ve worked in, even a casual remark from the CEO can shift the balance on an idea or decision.
 
 To counter this effect, power needs to be redistributed across the team. But that’s just one aspect of a self-managing organisation. As Eric from Buffer mentioned to me, he gets to determine his own work and salary. New people are hired by the team, not by one boss. And perhaps most importantly, a lot of self-managing organisations put their purpose and people first, not profits (though this doesn’t mean they don’t aim to be profitable).

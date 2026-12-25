@@ -10,7 +10,7 @@ I’m working on a report while keeping an eye on my Twitter stream. I send out 
 
 Sounds familiar? Thanks to modern technology, we’ve all become avid “multitaskers.”  We hop from one activity to the other and back again. Perhaps not surprisingly, Apple touts this as a feature of their new OS, and has actually been doing so for a while.
 
-‍**2016: Siri on Mac is all about multitasking**
+**2016: Siri on Mac is all about multitasking**
 
 ![Siri on macOS](/images/saent/apple-multitasking/60852d4913e86b06e54a1369_image02-750x418.webp)
 

@@ -17,11 +17,11 @@ Do you understand your mind the way Jimi Hendrix knew his guitar? Most of us spe
 
 This is the easiest one to solve, but perhaps also the nastiest one if left unresolved.
 
-> _You can fool everyone else, but you can’t fool your own mind. It knows whether or not you’ve come to the conclusions you need to, and whether you’ve put the resulting outcomes and action reminders in a place that can be trusted to resurface appropriately within your conscious mind."_ \- David Allen, [Getting Things Done](http://gettingthingsdone.com/)
+> _"You can fool everyone else, but you can’t fool your own mind. It knows whether or not you’ve come to the conclusions you need to, and whether you’ve put the resulting outcomes and action reminders in a place that can be trusted to resurface appropriately within your conscious mind."_ \- David Allen, [Getting Things Done](http://gettingthingsdone.com/)
 
 When I read _Getting Things Done_ back in 2008, one of the immediate and most powerful takeaways was to start emptying my head. Everything which was unresolved (_David Allen_ calls them "open loops") had to get out of my brain and into "external" memory. External memory "devices" can be your todo list, calendar, smartphone, Evernote, even plain old pen and paper. The point is not to use your brain to simply remember things, so you free it up entirely to concentrate on more difficult activities.
 
-> _Never memorize something that you can look up.”_\- Albert Einstein
+> _“Never memorize something that you can look up.”_ \- Albert Einstein
 
 ## 2\. You're more irrational and biased than you think
 
@@ -59,7 +59,7 @@ Determining what to do and what not to do [is hard](http://www.saent.com/2014/12
 
 Our natural response to pressure is to either run away or face it head-on (jump into action). This was great when we were still running around in bear hides, but in most modern work situations this is counter-productive. One of the best ways to get rid of stress is to declutter your head. This is the middle ground between running away and immediately jumping into action. Emptying your head to deal with pressure goes beyond merely getting rid of all "open loops" (see point number one above). The main question to ask yourself when you feel stressed and losing control is: "_Which are all the things that bother me?_".
 
-## Find the real stressor
+### Find the real stressor
 
 Often stress comes from multiple sources and it's easy to mistake the forest for the trees. To give you a recent example from my own life, here's the "_What's currently bothering me?_" list I made last week:
 
@@ -74,11 +74,11 @@ My mind was telling me it was the unstable Evernote setup that was bothering me 
 
 The process of problem-solving needn't be hard. Here's a [description by Farnam Street blog](http://www.farnamstreetblog.com/2011/05/problem-solving-101/), taken from the book _Problem Solving 101_:
 
-> _This book offered a simple way to deal with problems that I can still recall today: (1) understand the current situation; (2) identify the root cause of the problem; (3) develop an effective action plan; and (4) execute until the problem is solved."_
+> _"This book offered a simple way to deal with problems that I can still recall today: (1) understand the current situation; (2) identify the root cause of the problem; (3) develop an effective action plan; and (4) execute until the problem is solved."_
 
 Sounds easy enough, right? Unfortunately, one of our flaws from point number two plays up again here:
 
-> _If you’ve ever found yourself in the middle of a problem solving meeting you know that our bias towards action causes us to want to skip steps 1 and 2. We’re prone to action. We want to shoot first and ask questions later. This bias makes the simple four step approach above almost painful. If we think we understand the problem our minds naturally see steps 1 and 2 as a waste. The next time you find yourself in an unfortunate problem solving meeting ask yourself a few questions – are we addressing a problem or a symptom. If you’re addressing a problem, does everyone in the room agree on the problem? How will we know we’ve solved the problem?"_
+> _"If you’ve ever found yourself in the middle of a problem solving meeting you know that our bias towards action causes us to want to skip steps 1 and 2. We’re prone to action. We want to shoot first and ask questions later. This bias makes the simple four step approach above almost painful. If we think we understand the problem our minds naturally see steps 1 and 2 as a waste. The next time you find yourself in an unfortunate problem solving meeting ask yourself a few questions – are we addressing a problem or a symptom. If you’re addressing a problem, does everyone in the room agree on the problem? How will we know we’ve solved the problem?"_
 
 Being aware of this bias and remembering to follow the 4-step process goes a long way in getting to the root cause of problems and solving them.
 
@@ -86,11 +86,11 @@ Being aware of this bias and remembering to follow the 4-step process goes a lon
 
 If what I've learned from [Stoicism](http://fourhourworkweek.com/2009/04/13/stoicism-101-a-practical-guide-for-entrepreneurs/) so far had to be summed up in one sentence, this would be it:
 
-> _What, then, is to be done? To make the best of what is in our power, and take the rest as it naturally happens.”_ \- Epictetus
+> _“What, then, is to be done? To make the best of what is in our power, and take the rest as it naturally happens.”_ \- Epictetus
 
 I have always been a pretty hard and determined worker, yet it wasn't until reading [The Obstacle is The Way](http://www.saent.com/2014/12/31/self-improvement-2014-kaizen/) that I became aware of the Stoic mindset. I realized I was often letting my thoughts get wasted on things outside of my control and sometimes loosing my clarity of thought because of emotion. This all comes down to the difference between focussing on what we _can_ change versus everything else. Ryan Holiday, author of [The Obstacle is The Way](http://www.amazon.com/gp/product/1591846358/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1591846358&linkCode=as2&tag=doctodisco-20&linkId=UV6ZBKHD4SMEDNON), sums it up like this:
 
-> _What is up to us? (our playing field)_
+> _"What is up to us? (our playing field)_
 
 -   _Our emotions_
 -   _Our judgments_
@@ -122,7 +122,9 @@ Certainly, here you go:
 7.  Adopt a Stoic mindset and focus only on those things you _can_ change.
 8.  Practice mindfulness to turbocharge all of the above.
 
-**Further reading and exploring** Our brain is one of the most complex and intriguing objects in the universe. The above covers just some aspects of our thinking. There are many more tricks, tips and research out there that are well worth digesting. Here are a few of my favorites:
+## Further reading and exploring
+
+Our brain is one of the most complex and intriguing objects in the universe. The above covers just some aspects of our thinking. There are many more tricks, tips and research out there that are well worth digesting. Here are a few of my favorites:
 
 -   [Farnam Street blog](http://www.farnamstreetblog.com/): my number one resource for everything related to better thinking and decision-making. Their weekly email newsletter is awesome, [click here to sign up](http://www.farnamstreetblog.com/newsletter/), you'll not regret it.
 -   One of the first books to get me more interested in the brain many years ago, was [How the Brain Works by David Rock](http://www.davidrock.net/books/). It's a relatively easy read and structured in a way to really drive home practical lessons about your thinking.

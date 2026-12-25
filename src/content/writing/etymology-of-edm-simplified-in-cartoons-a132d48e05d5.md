@@ -47,7 +47,7 @@ Week 27 2012
 
 Hope you enjoyed them!
 
-**Credits**\
+## Credits
 Cartoon concepts by [Tim Metz](http://www.medium.com/@timmetz)\
 Illustrations by Stephan Timmers ([Total Shot Productions](http://totalshot.nl/))\
 Produced and published by [DanceTrippin](http://www.dancetrippin.tv) in 2012.

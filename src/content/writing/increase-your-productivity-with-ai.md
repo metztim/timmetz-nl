@@ -53,7 +53,7 @@ Choosing the right AI tool is crucial. Here are some options to consider:
 
 **The key is experimenting and trying different models until you find the perfect fit for your goals and needs.**
 
-*💡* Gregory Shove's* Section School has [an excellent overview of popular AI models](https://www.sectionschool.com/ai/llm-guide), including use cases, availability, and pricing.*
+*💡 Gregory Shove's Section School has [an excellent overview of popular AI models](https://www.sectionschool.com/ai/llm-guide), including use cases, availability, and pricing.*
 
 ## Step 3: Treat AI as a conversation partner 💬
 
@@ -121,7 +121,7 @@ By curating your references in one place, you'll spend less time searching for t
 
 **When integrating AI into your workflow, focus on tasks that will give you the highest ROI in time invested vs. time saved. This could be something simple that you do frequently (e.g., a task that takes 10 minutes every day) or a complex, time-consuming activity that happens less often.**
 
-For example, Gregory Shove[, CEO at Section](https://www.linkedin.com/posts/gregshove_most-of-us-underestimate-the-power-of-ai-activity-7128396009331662848-3bxj), recently used AI to prepare for a board meeting. By uploading the board deck to various AI platforms, he was able to get feedback almost as good as his human board — with a lot less friction.
+For example, Gregory Shove, [CEO at Section](https://www.linkedin.com/posts/gregshove_most-of-us-underestimate-the-power-of-ai-activity-7128396009331662848-3bxj), recently used AI to prepare for a board meeting. By uploading the board deck to various AI platforms, he was able to get feedback almost as good as his human board — with a lot less friction.
 
 The key is to identify the pain points in your workflow and experiment with different AI solutions until you find the ones that make the most significant difference in your productivity.
 
@@ -171,4 +171,4 @@ Until next time!
 
 [Tim](https://www.linkedin.com/in/metztim/)
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
+

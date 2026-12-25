@@ -15,20 +15,20 @@ This serves as my “kitchen table” at home, with a nice view of Beijing.
 
 Great companies are usually [born in garages](http://raszl.com/blog/truth-about-companies-started-garages) and on kitchen tables (Apple, Microsoft, Amazon). But besides treading in the footsteps of giants, I have some other reasons for working from home.
 
-**Money\**
+## Money
 Saving money on office rent is a crucial one. When bootstrapping a startup, every penny counts. My kitchen table is already paid for.
 
-**Freedom of location\**
+## Freedom of location
 No office, means working from anywhere. If I can work from my kitchen table, I can also work from a coffee shop. Someone’s else’s office. A beach.
 
-**No 9 to 5\**
+## No 9 to 5
 I can work immediately when I get up. I can work at night. I can easily take a break and go to the gym. I also spare myself a commute, which is not only a time-saver, but good for my well-being:
 
 > “It’s much easier to adapt to things that stay constant than to things that change. So we adapt quickly to the joy of a larger house, because the house is exactly the same size every time. But we find it difficult to adapt to commuting by car, because every day is a slightly new form of misery.” *- Daniel Gilbert, in “*[*Why Remote Working Works*](http://blog.pickcrew.com/the-science-behind-why-remote-working-works/)*”.*
 
 But stop. There are disadvantages, I admit.
 
-**Staring at the wall\**
+## Staring at the wall
 It can be demotivating to spend entire days in the same place. To counter this, I’ve developed several strategies:
 
 1. Alter between kitchen table and desk in the living room.
@@ -36,13 +36,13 @@ It can be demotivating to spend entire days in the same place. To counter this, 
 3. Go for walks (either as a break, or as a mode of transport).
 4. Break my days with reading and going to the gym.
 
-**Lonely\**
+## Lonely
 I don’t need other people around me to feel motivated to work. Still, talking with others helps to stay inspired. [Meetup](http://meetup.com/) turned out to be the perfect companion. It offers get-togethers on almost any topic in cities around the world.
 
-**Using a timer\**
+## Using a timer
 When nobody else tells you to stop or start on a specific task, it can be good to impose some limits yourself. [Dedicating blocks of time](http://saentproductivity.com/pomodoro-technique/) to activities, ensures you work on the right stuff.
 
-**I’m working, honey\**
+## I’m working, honey
 When you have other people living with you (wife, roommates, kids), it can be hard for them to grasp being at home doesn’t equal being available.
 
 My girlfriend has given me displeased looks when I refused to do grocery shopping at 2:30 pm on a Tuesday, while I have given her displeased looks in return, just for asking.

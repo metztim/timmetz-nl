@@ -29,12 +29,12 @@ While the book is full of great quotes and stories, this passage best sums up Po
 
 Goes well with Carl Newport’s [_Deep Work_](/writing/deep-work-cal-newport-book-review-summary); while _Hamlet’s Blackberry_ mainly provides a philosophical backdrop for how we’re losing focus, _Deep Work_ provides practical guidelines and methods for bringing focus back into your work _(_[_read my summary of Deep Work here_](/writing/deep-work-cal-newport-book-review-summary)_)_.
 
-**⭐️ Rating: 4/5  
-**
+**⭐️ Rating: 4/5**
+
 
 [🛒 View or buy Hamlet’s Blackberry on Amazon](http://www.amazon.com/gp/product/0061687170/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0061687170&linkCode=as2&tag=doctodisco-20&linkId=O7EUXZ2LLCX7APZ5)
 
-### 📚️ Looking for more book reviews and summaries?
+## 📚️ Looking for more book reviews and summaries?
 
 These are some of our most popular articles on productivity books:
 

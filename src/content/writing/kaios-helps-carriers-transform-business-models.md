@@ -20,7 +20,7 @@ These customers are stuck there because their current basic phones are not 4G-ca
 
 KaiOS helps carriers solve these problems, but it’s not as straightforward as you might think. Let’s run through the elements required to tackle this challenge.
 
-### 1. Device costs
+## 1. Device costs
 
 First, the cost of devices needs to come down. According to research from GSMA, even the lowest income groups—those living on \$2 per day or less—will purchase an internet-enabled device if the price lies below \$34, an amount that represents 5% of their monthly/annual income.
 
@@ -30,7 +30,7 @@ A new generation of feature phones solves this piece of the puzzle. A touchscree
 
 Would these affordable devices drive smartphone owners to “downgrade”? We don’t think so. Once you’re used to a touchscreen, you’re not going back. But these smart feature phones are specifically created for people currently on 2G devices or without any phone at all.
 
-### 2. Data costs
+## 2. Data costs
 
 If you want to own a \$10M yacht, \$10M is not going to cut it. You need additional money to pay for the recurring “costs of ownership.” Staff, repairs, fuel, docking costs, and so on. It is the same with a phone.
 
@@ -44,7 +44,7 @@ These kind of data plans are great ways for people get their first taste of the 
 
 ![Rendering of a 4G SIM card](/images/kaios/kaios-helps-carriers-transform-business-models/sim_card_render.jpg)
 
-### 3. Data usage (content providers)
+## 3. Data usage (content providers)
 
 Another way to help people use less data is to ensure the apps are prudent in their bandwidth usage. We need apps built like a Prius, not a Hummer.
 
@@ -52,13 +52,13 @@ In many other markets and for other customer segments, data maximization is in t
 
 By making lite versions of their apps and sites, app developers and content providers contribute to restricting data usage. This is one of the main reasons our partnerships with companies like Facebook, Google, and Twitter are so important. By partnering, our development teams can work closely together to ensure KaiOS users have an optimal experience while reducing data usage.
 
-### 4. Data usage (technical)
+## 4. Data usage (technical)
 
 In addition to optimizing the content, there are technical “tricks” to bring data usage down. For example, an app like YouTube can preload videos to the local device while the user is connected to Wi-Fi, instead of using the 4G/LTE connection. Google Maps can set it’s refresh rate (loading of new map data) to a lower rate than it would normally do on smartphones.
 
 We also optimize processes and workflows at the core of the OS, and we work together with carriers to ensure software updates and communication on usage and user data is not counted towards the user’s data package.
 
-### 5. Data rewards
+## 5. Data rewards
 
 The last step is to provide users with free data rewards. Our team is hard at work to develop KaiAds, an advertising solution specifically for feature phones and the unique user demographics we serve with KaiOS. This will include standard ad formats, like banners and videos, but also unique solutions such as lock screen ads. Some of these campaigns will reward users with free data, further helping users to enjoy their favorite apps without having to spend more money.
 

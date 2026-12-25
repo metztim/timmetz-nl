@@ -27,7 +27,7 @@ I am a big believer in constantly making small changes and trying out new things
 
 Beyond a doubt, changing my mindset has been the most important change I’ve made in 2014. Inspired by the book “[The Obstacle is the Way](http://ryanholiday.net/welcome-to-the-obstacle-is-the-way-the-timeless-art-of-turning-trials-into-triumph/)” by Ryan Holiday, I’ve embraced the core principles of Stoicism. To me that means focusing on the things I _can_ change, believing there’s always another way and accepting everything else gracefully. Miraculously I finished the book two weeks before the mobile gaming company I was working for reduced their staff with 85%. Along with many others, I lost my job in the process. Now I’m not one to quickly panic and I do have some entrepreneurial experience under my belt. But finding a new way as a Dutchman in China and deciding to launch a productivity company, is not the most secure and easy road one can take (if I may say so myself :) ) The Stoic mindset and motivation from _The Obstacle_ is _the Way_ helped me embark on this journey. It allowed me to distinguish between what was under my control and what wasn’t, as well as put past failures into perspective and give me the confidence and motivation to get going. It's a very easy read and I can wholeheartedly recommend it if you're looking to get motivated, or simply learn how to deal with the shit that inevitable happens to all of us at one point or another.
 
-‍_Honorable mention: since June I’ve been meditating regularly thanks to the_ [_Headspace app_](http://headspace.com)_. This has also considerably improved my clarity of thought and calmness in any situation._
+_Honorable mention: since June I’ve been meditating regularly thanks to the_ [_Headspace app_](http://headspace.com)_. This has also considerably improved my clarity of thought and calmness in any situation._
 
 ## 2\. Essentialism
 
@@ -46,7 +46,7 @@ Until I read "[Essentialism](http://gregmckeown.com/essentialism-the-disciplined
 
 As long as I would become ever more efficient, I would be able to do it all. Reading McKeown's book was like a positive punch in the face: if you do too many things at the same time, you will fail at them all. Since reading it, I've gotten into the habit of making "_no"_ my default answer to everything, and I've greatly reduced all the different activities I'm pursuing. I take things one step at a time, and constantly consider what is _the_ most important thing I can do next. In other words, I [get more done by taking my time](/writing/get-more-done-by-taking-your-time/) and am much more selective about my commitments. Practically it means giving everything an importance rating of 1 - 10 (ten being most important) and getting rid of everything below a nine. This is incredibly hard, because it means saying no to perfectly fine ideas and opportunities. But as _Essentialism_ prescribes:
 
-> _It's about making the trade-off between lots of good things and a few really great things."_
+> _"It's about making the trade-off between lots of good things and a few really great things."_
 
 ## 3\. Stopped drinking alcohol
 
@@ -79,4 +79,4 @@ I have to admit I’m a bit sloppy on point three, as I sometimes just want to (
 
 What I will change in 2015 I’m not sure of yet. What I do know is that I will keep trying out new things. Some will be useful, other experiments will prove a waste of time. But in reality they’re not, as they will lead me to realize what works and what doesn’t. They will teach me a better way of doing things in the long run, instead of just sticking with the same old routine. Muhammed Ali summed it up best:
 
-> _The man who views the world at 50 the same as he did at 20 has wasted 30 years of his life.”_
+> _“The man who views the world at 50 the same as he did at 20 has wasted 30 years of his life.”_

@@ -39,14 +39,14 @@ PS. In addition, it also goes well with the product our company develops: [Saent
 
 [View or buy Deep Work on Amazon](http://amzn.to/1TfZHyr)
 
-### More articles on focus, flow, and productivity
+## More articles on focus, flow, and productivity
 
 If you're interested in concentration, consider reading one of these articles next:
 
 -   [Find Your Focus - Master ultimate concentration in 10 days (free book)](/find-your-focus-book)
 -   [Why can't I focus? - 10 invaluable insights for more concentration](/writing/why-cant-i-focus)
--   [Flow book review and summary](/writing/flow-mihaly-csikszentmihalyi-book-review-summary)[](/writing/a-world-without-email-cal-newport)
+-   [Flow book review and summary](/writing/flow-mihaly-csikszentmihalyi-book-review-summary)
 -   [The Pomodoro Technique book summary and review: Master your time](/writing/pomodoro-technique-book-francesco-cirillo)
 -   [The best productivity books worthy of your time—plus the duds that aren't](/writing/productivity-books)
 
-‍_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._
+_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._

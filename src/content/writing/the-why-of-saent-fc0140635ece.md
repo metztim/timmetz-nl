@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/the-why-of-saent-fc0140635e
 tags: ["medium", "saent"]
 ---
 
-## #20 **The Why of Saent**
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
@@ -23,7 +22,7 @@ This inquiry is not about each individual feature. *The Why of Saent* is more ab
 
 In Saent’s case, the answer seems obvious: “make people less distracted and more productive.” But there are more aspects to it…
 
-## **1. Pragmatism: too busy to improve**
+## 1. Pragmatism: too busy to improve
 
 There are plenty of existing productivity products: books, apps, trainings. All these rely heavily on two “resources:”
 
@@ -37,12 +36,12 @@ We looked for the most pragmatic, yet most effective productivity hacks out ther
 > “Fight fire with fire.”\
 > *-* [*Shakespeare and Henry Tappan*](http://www.phrases.org.uk/meanings/fight-fire-with-fire.html)
 
-## **2. Focus**
+## 2. Focus
 
 When you dissect how things get done, one key factor you’ll find is *focus*. Regardless of your credentials, apps or workflow, if you can’t concentrate for extended periods of time, you won’t get anything done.
 
-> “To be able to concentrate for a considerable time is essential to difficult achievement.”*\
-> - Bertrand Russell*
+> “To be able to concentrate for a considerable time is essential to difficult achievement.”\
+> *- Bertrand Russell*
 
 Focus is to Saent, what steps are to health trackers: the key metric to track, analyze and encourage the right behavior. As long as you work in undisturbed blocks, we’re pretty sure you’re getting more (and better) work done.
 
@@ -50,7 +49,7 @@ Focus is to Saent, what steps are to health trackers: the key metric to track, a
 
 Saent goes well with coffee and mice.
 
-## **3. Fun**
+## 3. Fun
 
 Let’s face it: most productivity stuff out there is boring:
 
@@ -68,7 +67,7 @@ Doing great work can be awesome. And productivity doesn’t only have to be abou
 
 That’s why we’ve also added a gamification element to Saent. Through challenges and points you set goals for yourself, measure your progress and judge whether you had a good or a bad day. And if you wish, you can compare and compete with friends and colleagues, for extra motivation and fun.
 
-## **It’s a wrap!**
+## It’s a wrap!
 
 There you have it, the three underlying principles of Saent:
 

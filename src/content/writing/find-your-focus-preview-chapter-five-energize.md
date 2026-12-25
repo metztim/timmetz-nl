@@ -10,7 +10,7 @@ _This is chapter five from_ [_Find Your Focus, our free book_](/find-your-focus-
 
 Prioritizing is an art that could fill an entire book on its own. But when it comes to improving focus, there’s one crucial factor in setting priorities that most people are unaware of: your energy.
 
-‍**Our energy levels fluctuate throughout the day, and the ups and downs are different for each person.** Some of us are night owls, others early birds. There are those with kick-start engines who are ready to go when they jump out of bed. Others run on diesel. They take time to get going but never stop. 
+**Our energy levels fluctuate throughout the day, and the ups and downs are different for each person.** Some of us are night owls, others early birds. There are those with kick-start engines who are ready to go when they jump out of bed. Others run on diesel. They take time to get going but never stop. 
 
 Which one are you?
 
@@ -26,7 +26,7 @@ Ideally, you would take a break and go for a walk (more on this in chapter seven
 
 Instead of surrendering to your to-do list, planning by the hour of the clock, or worse, following whatever emergency comes into your path, use **the day’s energy peaks and valleys. Discover them, then learn to work with them instead of against them.**
 
-### **Today’s action**
+## Today’s action
 
 Every time you start on a new task, take a moment to check whether it suits your current energy level. Ask yourself the following two questions:
 
@@ -35,12 +35,12 @@ Every time you start on a new task, take a moment to check whether it suits your
 
 Once you’ve answered these questions, either go ahead with the task or switch to a more appropriate one.
 
-#### ‍**Today’s video (7 minutes)**‍
+### Today’s video (7 minutes)
 
 <iframe src="https://www.youtube.com/embed/Aa_e_P303eY" title="Find Your Focus day 5: Energize" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
 
 👆️ Topics [in today’s video](https://youtu.be/Aa_e_P303eY): energy peaks and valleys, napping, coffee, and walking.
 
-### [Get your free copy of Find Your Focus here](/find-your-focus-book)
+[Get your free copy of Find Your Focus here](/find-your-focus-book)
 
-‍
+

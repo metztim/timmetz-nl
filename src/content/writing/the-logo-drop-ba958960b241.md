@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-ba958
 tags: ["medium", "saent"]
 ---
 
-## #25 The Logo Drop
 
 *This series is about what I’m learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
@@ -21,7 +20,7 @@ But do we really need or want every product we own advertising some company’s 
 
 For us — users — there’s little value in parading all these logos around. But since every company is doing it, we’re kind of used to it and just assume that’s the way it is.
 
-## **SAENT**
+## SAENT
 
 Naturally, we also slapped the Saent logo on top of our button. We didn’t even give it much thought, it just seemed like *the thing to do*. But as we re-assessed every part of the device because of [a technical problem](https://medium.com/saent-status-updates/saent-s-mea-culpa-the-curse-of-hardware-crowdfunding-28cf6cfbe542#.qtdyvu5q9) we ran into in December, we also considered the placement of our logo on it.
 

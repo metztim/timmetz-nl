@@ -11,7 +11,7 @@ Self-driving cars, robot armies, the Singularity; everything related to Artifici
 
 No, this is not a complaint about how long innovation in AI is taking, nor am I skeptical that all this stuff is going to happen, it will. But why does everything in AI have to revolve around these huge, long-term goals? Is nobody willing to work on some small stuff that improves what I do every day, right now, even though it’s small? Is that too much to ask?
 
-For example, because I once — on my first visit — connected to the wrong Wi-Fi network in my local Starbucks, macOS now always defaults to that network first. It’s one of those paid ones nobody uses with a login screen that pops-up. So now every day, I need to click this screen away, go to my Wi-Fi icon in the right top corner, and change to the network that *does*work.
+For example, because I once — on my first visit — connected to the wrong Wi-Fi network in my local Starbucks, macOS now always defaults to that network first. It’s one of those paid ones nobody uses with a login screen that pops-up. So now every day, I need to click this screen away, go to my Wi-Fi icon in the right top corner, and change to the network that *does* work.
 
 I know, it’s a minor inconvenience, and I can easily live with it if I have to. But I do this every day, and it’s a clear pattern of an action that’s completely unnecessary. Shouldn’t Siri — or her godfather, macOS — be smart enough to recognize these steps after a few times and start connecting to the right Wi-Fi instead?
 

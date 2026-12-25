@@ -18,7 +18,7 @@ But who ever reaches that state? Most productivity experts seem to be mythical s
 -   I rarely manage to finish all the tasks I schedule in the morning for that day.
 -   There are quite a bunch of unfinished projects and tasks lingering around, which I’m not sure I’ll ever get to.
 
-## **Human after all**
+## Human after all
 
 Since I’m building [a productivity company](https://medium.com/en-route-to-saenthood) and writing a lot about the topic, you might be surprised by the above list. But I doubt even most productivity experts are perfect, we’re all human after all.
 
@@ -28,7 +28,7 @@ Since I’m building [a productivity company](https://medium.com/en-route-to-sae
 
 When you have too many things piling up and lose the overview, your mind starts to worry. About forgetting things. About how to manage it all. About doom scenarios in the future. Worst of all, things will happen _to_ you as opposed to you being in charge of your day.
 
-> _“You can fool everyone else, but you can’t fool your own mind. It knows whether or not you’ve come to the conclusions you need to, and whether you’ve put the resulting outcomes and action reminders in a place that can be trusted to resurface appropriately within your conscious mind."_\- David Allen in [_Getting Things Done_](http://www.amazon.com/gp/product/0143126563/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0143126563&linkCode=as2&tag=doctodisco-20&linkId=TSXU7UPNSVD63FNW)
+> _“You can fool everyone else, but you can’t fool your own mind. It knows whether or not you’ve come to the conclusions you need to, and whether you’ve put the resulting outcomes and action reminders in a place that can be trusted to resurface appropriately within your conscious mind."_ \- David Allen in [_Getting Things Done_](http://www.amazon.com/gp/product/0143126563/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0143126563&linkCode=as2&tag=doctodisco-20&linkId=TSXU7UPNSVD63FNW)
 
 Without a process in place to keep track of your tasks, communication, projects and all their progress, you can never find “peace of mind,” nor “be in control.” But even with a good work system setup, aiming to finish everything you’ve ever dreamed of will still not lead to that desired _peace of mind_ state; having every item done and complete is simply not possible anymore.
 

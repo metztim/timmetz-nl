@@ -12,7 +12,7 @@ I've never seen a more convincing and straightforward case for single-tasking. I
 
 <iframe src="https://www.youtube.com/embed/Yqi9Gwt-OEA" title="Henrik Kniberg : Multiple WIP vs One Piece Flow Example" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
 
-### Want to read more about multitasking and Work In Progress?
+## Want to read more about multitasking and Work In Progress?
 
 -   [Why multitasking isn't a feature](/writing/apple-multitasking) (Saent blog)
 -   [Empty your mind and stop multitasking](/writing/stop-multitasking) (Saent blog)

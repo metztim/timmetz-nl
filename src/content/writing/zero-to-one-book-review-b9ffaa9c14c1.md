@@ -1,5 +1,5 @@
 ---
-title: "Zero to One  —  book review"
+title: "Zero to One — book review"
 description: "Very useful if you’re somehow involved in a (tech) startup, not so much for anyone else."
 pubDate: 2016-03-12
 sourceName: "Medium"
@@ -29,7 +29,7 @@ They would be better suited in a separate title, while this one could then have 
 
 It’s not easy to pick one representative quote from this book, as there’s a great variety of thought-provoking passages in there. But, while perhaps obvious in hindsight, the most important take-away from this book for me in building [our company](http://saent.com), was a reminder to think and plan much further ahead. Not months, but years and even decades, and this book shows you the way.
 
-&gt; [**Zero to One**](http://amzn.to/1X16hHn)
+[**Zero to One**](http://amzn.to/1X16hHn)
 
 Goes well with [Good Strategy / Bad Strategy](http://www.amazon.com/gp/product/0307886239/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0307886239&linkCode=as2&tag=doctodisco-20&linkId=I5MVZGXZDGVIRZ44). Thiel poses the questions that gets your thinking going, Richard Rumelt then provides a more detailed framework on how to think through and work out your strategy.
 

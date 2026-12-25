@@ -45,15 +45,15 @@ Aged 43, Simon died in 2005 in Cambodia. Working on an in memoriam website Pete 
 
 — — — -
 
-** Some nuance here: there was of course a subconscious “itch” lingering below the surface for a long time. But as with many subconscious matters, you can’t always articulate them and they will suddenly “pop” to the surface.*
+\* *Some nuance here: there was of course a subconscious “itch” lingering below the surface for a long time. But as with many subconscious matters, you can’t always articulate them and they will suddenly “pop” to the surface.*
 
-*** It was the opening weekend of Hotel Arena in Amsterdam. The videos can still be seen on DanceTrippin:* [*Bob Sinclar @ Hotel Arena*](http://player.dancetrippin.tv/video/dj-set-episode-21-bob-sinclar/) *and* [*Jani @ Hotel Arena*](http://player.dancetrippin.tv/video/dj-set-episode-20-jani/)*.*
+\*\* *It was the opening weekend of Hotel Arena in Amsterdam. The videos can still be seen on DanceTrippin:* [*Bob Sinclar @ Hotel Arena*](http://player.dancetrippin.tv/video/dj-set-episode-21-bob-sinclar/) *and* [*Jani @ Hotel Arena*](http://player.dancetrippin.tv/video/dj-set-episode-20-jani/)*.*
 
-**** Obviously this paragraph doesn’t do Simon’s life and all the other people involved justice, but for the point of this post it’s not possible to go in deeper. Maybe one day down the road we can revisit his life’s story.*
+\*\*\* *Obviously this paragraph doesn’t do Simon’s life and all the other people involved justice, but for the point of this post it’s not possible to go in deeper. Maybe one day down the road we can revisit his life’s story.*
 
-***** Simon preferred “you” over “man”, as in the original version from André Gide.*
+\*\*\*\* *Simon preferred “you” over “man”, as in the original version from André Gide.*
 
-***Other references***
+## Other references
 
 - *Header image credits: “Alone”,* [*Flickr photo by α is for äpΩL †*](https://www.flickr.com/photos/apol-photography/3646016583)*, under* [*Creative Commons license*](https://creativecommons.org/licenses/by-nc-nd/2.0/)*. No changes made to original picture.*
 - *More info on André Gide* [*on Wikipedia*](http://en.wikipedia.org/wiki/Andr%C3%A9_Gide)*.*

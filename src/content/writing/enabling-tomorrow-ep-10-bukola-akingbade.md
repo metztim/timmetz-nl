@@ -21,13 +21,13 @@ Tim Metz chats with Bukola Akingbade, CEO of [Kucheza Gaming](https://www.kuchez
 
 [**Subscribe to our YouTube channel**](http://www.youtube.com/channel/UCseXACn7lCZfkFFNkHkUqZw?sub_confirmation=1) to catch all future episodes.
 
-### More on Bukola
+## More on Bukola
 
 Bukola is the founder and CEO of Kucheza Gaming, an Africa-focused games and e-sports company. She founded Nigeria’s first digital marketing agency, Bytesize, in 2009. Previously, she worked as the Head of Digital Marketing at the Leo Burnett Group in Nigeria. Bukola is passionate about photography, traveling, and learning.
 
 [Connect with Bukola on LinkedIn](https://www.linkedin.com/in/olubukola-akingbade-16b8858/)
 
-### Other show details
+## Other show details
 
 Host: Tim Metz — Marketing Director KaiOS  
 Recording date: 21st of August 2020

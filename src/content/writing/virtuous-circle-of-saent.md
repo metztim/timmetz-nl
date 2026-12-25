@@ -60,7 +60,7 @@ This cycle forms the foundation for my working days. Some blocks are longer (50 
 
 The Virtuous Circle doesn’t dictate how to clear your inbox —there are plenty of systems for that, and everyone has their own preference. Instead, our framework creates a rhythm for your day and serves as a foundation for everything you do, regardless of the workflow or productivity methodology you follow. Our circle is based on principles from neuroscience, ancient philosophy, and other biological factors that apply to all of us in the same way (e.g., your energy levels, the time of day, your state of mind).
 
-_Try the Virtuous Circle for yourself_
+## Try the Virtuous Circle for yourself
 
 Besides a timer there’s nothing else you need to try out The Virtuous Circle for yourself. Make sure your timed blocks are at least ten minutes long, as that’s the minimum amount of time to get something meaningful done. Anything less than that is [multitasking and not effective](https://www.saent.com/2016/11/30/apple-multitasking/).
 
@@ -68,6 +68,6 @@ To recharge after your focus, use the following rule of thumb: for every five mi
 
 Give the _Virtuous Circle_ a try and see how you’ll become more productive and creative, as well as a generally calmer and more fulfilled human being.
 
-_What to read next?_
+## What to read next?
 
 -   [Why You Absolutely Need To Time Your Work (Even When You’re Not a Lawyer)](https://www.saent.com/2018/12/23/time-your-work-with-timeboxing/)

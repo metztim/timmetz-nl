@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-e1a80
 tags: ["medium", "saent"]
 ---
 
-## #13 **Why We Chose Indiegogo For Our Crowdfunding (and not Kickstarter)**
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
@@ -33,21 +32,21 @@ So we planned a call with Ben, while [Saent Josh](/writing/en-route-to-saenthood
 
 The obvious difference is that Kickstarter has about three times more organic traffic. But we learned Indiegogo really shines in other areas. Here are the three most important ones.
 
-**1. Technical powers\**
+## 1. Technical powers
 Kickstarter is rather strict when it comes to A/B testing, contests and referral mechanisms. Indiegogo actively supports and encourages this:
 
 - We can reward backers for referrals.
 - We can build custom campaign pages for different target audiences.
 - We get detailed analytics on traffic and different elements of the page.
 
-**2. Booooring…\**
+## 2. Booooring…
 Another reason to consider Indiegogo was more boring, yet not less important: *accounting*.
 
 Saent is a Hong Kong company, which is not one of the countries supported by Kickstarter. This means either [Russell](/writing/en-route-to-saenthood-4-the-damn-name-fb4ec3871fb0) or myself would have to personally register the project in one of our home countries. Subsequently, our funding goal and rewards would then be listed in the local currency (New-Zealand dollars or Euros). Not very desirable when your main target market is the USA.
 
 Indiegogo will let us register from anywhere. We can run the campaign directly in the name of Saent Holding, the official entity in Hong Kong, while also listing our funding goal and rewards in US dollars.
 
-**3. Stay hungry\**
+## 3. Stay hungry
 Both Kickstarter and Indiegogo were nice enough to personally answer questions we had. Both seemed convinced by the potential of our product. Both are very capable of what they’re doing.
 
 Nevertheless, the Indiegogo team just seemed *that* little bit more hungry. We could feel they were as excited about our product as we were. They really went the extra mile to answer our questions in detail.

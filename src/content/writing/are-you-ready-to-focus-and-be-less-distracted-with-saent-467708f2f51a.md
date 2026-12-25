@@ -7,9 +7,8 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/are-you-ready-to-focus-and-
 tags: ["medium", "saent"]
 ---
 
-*Are you ready to focus and be less distracted with Saent?*
 
-## Hi there,
+Hi there,
 
 **As a follower of the Saent journey on Medium, I’m thrilled to show you our device to help you focus and be less distracted on Indiegogo:**
 

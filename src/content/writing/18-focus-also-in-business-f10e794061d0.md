@@ -19,7 +19,7 @@ Here’s one of my favourite quotes:
 
 While I ended up [creating a product](http://getsaent.com/) around focus, it’s also my biggest weakness. Not in my daily work (can I focus at the task at hand? Yes I can!), but in the above, business-strategic context.
 
-## **Everything, all the time**
+## Everything, all the time
 
 I used to think I could do several things at once:
 
@@ -30,7 +30,7 @@ I used to think I could do several things at once:
 
 I could go on, but you get the picture. Not all of these endeavours failed, but looking back, they might have faired a lot better had I understood the concept of focus.
 
-## **Focus gone missing**
+## Focus gone missing
 
 Now that I’m completely focused on Saent, things are (so far) moving along nicely. Unfortunately weaknesses can return when faced with setbacks and pressure. As we were running short of [our crowdfunding goal of $100k](/writing/were-planning-to-raise-100k-on-indiegogo-heres-our-entire-strategy-38ef0d197b74), I started desperately searching for solutions:
 

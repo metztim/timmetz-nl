@@ -10,7 +10,19 @@ _In the Bimonthly Productivity Top 5, I look back the the most important product
 
 ## 1\. Travel triad: Uber + Airbnb + Foursquare
 
-This might seem like an odd combination, especially in a _productivity_ top 5. Let me explain. In June, I spent most of my time traveling through the USA promoting [our new product](http://getsaent.com/). While at home in Beijing I love to walk everywhere, this proved impossible on the other side of the Pacific. _Getting around_ [Uber](http://uber.com/) was the solution. While surely not cheap, it’s affordable compared to normal taxis. It also saved me time, not having to pick up and bring back rental cars in each city I visited. Moreover, I could theoretically read or do something on my phone while in the car (in reality I spent most of the rides talking to the drivers :)._Resting_ While Uber got me around, [Airbnb](http://airbnb.com/) ensured a proper home base wherever I went; I made sure my accommodation always had a proper desk to work on. I booked close to wherever I had meetings. And free tips and inspiration from the local hosts were usually included for free._Eating_Transportation, lodging… the only other missing element? Food. This is where [Foursquare](http://foursquare.com/) proved a good travel companion. By using the app on my mobile, I could easily locate great _local_ coffee and food places I might have otherwise never found, or, would have spend lots of time trying to locate. Nobody would normally give these apps the productivity label. But they saved me time, money and just made things a lot more convenient while “on the road”. All pretty important to my general well-being and ability to do my work while traveling.
+This might seem like an odd combination, especially in a _productivity_ top 5. Let me explain. In June, I spent most of my time traveling through the USA promoting [our new product](http://getsaent.com/). While at home in Beijing I love to walk everywhere, this proved impossible on the other side of the Pacific.
+
+### Getting around
+
+[Uber](http://uber.com/) was the solution. While surely not cheap, it’s affordable compared to normal taxis. It also saved me time, not having to pick up and bring back rental cars in each city I visited. Moreover, I could theoretically read or do something on my phone while in the car (in reality I spent most of the rides talking to the drivers :).
+
+### Resting
+
+While Uber got me around, [Airbnb](http://airbnb.com/) ensured a proper home base wherever I went; I made sure my accommodation always had a proper desk to work on. I booked close to wherever I had meetings. And free tips and inspiration from the local hosts were usually included for free.
+
+### Eating
+
+Transportation, lodging… the only other missing element? Food. This is where [Foursquare](http://foursquare.com/) proved a good travel companion. By using the app on my mobile, I could easily locate great _local_ coffee and food places I might have otherwise never found, or, would have spend lots of time trying to locate. Nobody would normally give these apps the productivity label. But they saved me time, money and just made things a lot more convenient while “on the road”. All pretty important to my general well-being and ability to do my work while traveling.
 
 ## 2\. Asana
 
@@ -26,7 +38,9 @@ I know this reeks of shameless self-promotion, but I have been using the 0.x ver
 
 ## 5\. WeChat
 
-As our team is distributed around the globe, we’re using a range of tools for communication. Recently, we’ve added [WeChat](http://wechat.com/) to this mix. For anyone who has stayed in China for longer than a few days, WeChat is an unescapable phenomena. It’s like What’s App, Facebook, Instagram, Skype and Apple Pay all rolled into one. EVERYONE and their dog is on WeChat every waking hour over here (I’m based in Beijing).Why did we start using it?
+As our team is distributed around the globe, we’re using a range of tools for communication. Recently, we’ve added [WeChat](http://wechat.com/) to this mix. For anyone who has stayed in China for longer than a few days, WeChat is an unescapable phenomena. It’s like What’s App, Facebook, Instagram, Skype and Apple Pay all rolled into one. EVERYONE and their dog is on WeChat every waking hour over here (I’m based in Beijing).
+
+Why did we start using it?
 
 1.  **Voice and video calls.** For real-time, one-on-one communication into and out of China, WeChat beats all the others (Skype, FaceTime). I’m now just waiting for the day _Tencent_ (the company developing WeChat) creates a conference call feature for the app, allowing more than two people to have great calls.
 2.  **Superior voice messaging.** WeChat has a great way of sending voice messages back and forth. This is a perfect blend between email, text message and a voice call to communicate with each other (even in groups). While you can also do this in What’s App and iMessage, WeChat is the only one to really nail this feature in terms of interface design and user experience.

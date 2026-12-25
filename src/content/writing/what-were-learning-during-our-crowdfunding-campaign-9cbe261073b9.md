@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/what-we-re-learning-during-
 tags: ["medium", "saent"]
 ---
 
-## (Reporting Mid-Flight)
+*(Reporting Mid-Flight)*
 
 *On July 7, we launched our crowdfunding campaign to raise $100,000 for* [*Saent*](http://getsaent.com)*, the world’s first hardware/software product designed to block distractions and help people be more productive. Before we pressed publish on our Indiegogo page, we put our* [*entire campaign strategy on Medium*](/writing/were-planning-to-raise-100k-on-indiegogo-heres-our-entire-strategy-38ef0d197b74)*. We shared exactly what we thought we had to do to raise — and hopefully exceed — our $100,000 goal, both prior to and during the campaign. Now, a bit over a week in, we’re pausing to reflect on what went right, what went wrong, and what we’ve learned along the way.*
 
@@ -35,12 +35,14 @@ The true source of all this excitement and anxiety is the brutally honest figure
 
 As with any intense experience, running a crowdfunding campaign is learning at maximum speed. You quickly realize what works and what doesn’t, what you should have done and what you should not have done. Here are 10 things we’ve learned so far. I’m going through them chronologically, from pre-launch to where we are now.
 
-**1. Writing content pays off\**
+### 1. Writing content pays off
+
 This is not something you can start a few days before your campaign launch. Building up a good “library” of content and a subsequent following of readers takes at least several months, if not longer. Yet once you have a steady flow of quality content coming out, people start to take notice.
 
 Not only did we see good conversion from [our blog](http://saentproductivity.com/) and Medium articles, it also creates trust and credibility when potential supporters research your product and see you know what you’re talking about (productivity, in our case).
 
-**2. A longer landing page might not be so bad**
+### 2. A longer landing page might not be so bad
+
 
 ![Campaign page with press logos and quotes, Saent button feature sections, and a column of backer perks and prices](/images/medium/dd6b2a260058092f06480ff3.jpg)
 
@@ -54,7 +56,8 @@ A completely new and alien product like ours therefore might be better off with 
 
 *Bonus tip: most crowdfunding platforms allow you to generate a preview link of your campaign page pre-launch. We were not really aware of this until a few days before we launched. We could have benefitted much more from this feature, had we started using it weeks or even months in advance to test people’s responses to the actual campaign page.*
 
-**3. Do whatever you can in advance\**
+### 3. Do whatever you can in advance
+
 This one is obvious, but it’s important and it took me by surprise, despite receiving advance warning from Indiegogo, numerous articles on crowdfunding and just common sense.
 
 Make sure you have as much work done before launch as possible. Once those guests start to arrive at your party, you have no idea what’s going to happen and you might not find the time to do even the most mundane actions. Schedule your regular social media posts in advance using Buffer, have all your email updates ready and certainly try to avoid having to go to Hong Kong to sort some accounting and financial stuff in your first campaign week (guess who that happened to…).
@@ -63,7 +66,8 @@ Make sure you have as much work done before launch as possible. Once those guest
 
 Me signing our company share certificates in Hong Kong on the third day of our campaign (yes, I look very serious).
 
-**4. Lower your goal\**
+### 4. Lower your goal
+
 Though I’m very happy with Indiegogo ([here’s](/writing/why-we-chose-indiegogo-for-our-crowdfunding-e1a805712eaa) why we picked them), you *do* get forced into one devilish choice prior to launch regarding your funding:
 
 1. *Fixed funding:* reach your minimum funding goal, or else everyone gets their money back.
@@ -75,21 +79,24 @@ While this might seems like a subtle difference, the checkout and payment experi
 
 Now here’s the real issue: since we had to go for flexible funding anyway, we might as well have lowered our goal from $100k to $50k. Perception is everything and this would have meant we would now have been at double the “progress” towards our goal, which influences conversion and public perception (people are more likely to back a project which is closer to reaching its goal, according to our Indiegogo campaign strategist). Since we had decided on our $100k goal a long-time ago, this somehow didn’t cross my mind until after we had launched.
 
-** Further, Indiegogo somewhat paradoxically takes a larger cut of your campaign’s proceeds if you choose flexible funding but fail to reach your goal.*
+*\* Further, Indiegogo somewhat paradoxically takes a larger cut of your campaign’s proceeds if you choose flexible funding but fail to reach your goal.*
 
-**5. Have a very clear time table and role assignment for launch day\**
+### 5. Have a very clear time table and role assignment for launch day
+
 Your launch moment should be like a well-coordinated wedding or movie shoot: every detail planned and ready. While we did make an attempt to do so using a special Google Calendar, in reality there were still some misunderstandings and gaps as to what exactly would happen when and by whom.
 
 While I’m strongly against micro-managing and time-based planning of small tasks, the 24 hours around our launch could have benefited from a strict task-breakdown of exact time-slots and responsibilities in a spreadsheet. We had some problems redirecting domains, had misunderstandings about who would respond to social media and so on. Small stuff, but it makes a difference.
 
-**6. Product Hunt has fallen out of love with crowdfunding campaigns\**
-*Word of warning: if you’re planning a crowdfunding campaign and are not familiar with* [*Product Hunt*](http://producthunt.com)*, you haven’t done your homework and should probably critically review your entire campaign strategy. :)*
+### 6. Product Hunt has fallen out of love with crowdfunding campaigns
+
+*Word of warning: if you’re planning a crowdfunding campaign and are not familiar with [Product Hunt](http://producthunt.com), you haven’t done your homework and should probably critically review your entire campaign strategy. :)*
 
 We had an influential “Hunter” lined up to post our product as soon as the campaign went live. Unfortunately, two days before we were set to launch, he emailed us to voice concern that Product Hunt has recently been clamping down on crowdfunding campaigns. They now only allow those which have already reached well beyond their target or will sometimes make exceptions for products they like and that agree to provide a special offer to the PH community.
 
 For us, this meant we couldn’t have our Hunter post the product on launch. The PH team turned out to be very friendly and responsive, though, so it is worth contacting them in advance and check whether they’ll feature your product. At the very least, this helps you adjust your traffic forecasts, and perhaps they’ll be open to doing a special with you.
 
-**7. Mainstream media may not convert as well as you expect**
+### 7. Mainstream media may not convert as well as you expect
+
 
 ![Mashable article headlined Productivity startup aims to make the Internet less distracting, with 2.1k shares](/images/medium/0f5e07ec3bf9062c7720704a.jpg)
 
@@ -101,7 +108,8 @@ It could of course be something’s wrong with our product proposition, but so f
 
 *Bonus tip: LinkedIn Groups did nothing for us. We had the owner of several groups, totalling over 300,000 members (!), post something about our launch and got perhaps two or three purchases (I’m not even going to begin calculating what conversion rate that is!).*
 
-**8. Ask for endorsements from influencers\**
+### 8. Ask for endorsements from influencers
+
 While the conversion from established media was disappointing so far, getting endorsements from key influencers in our product segment was much easier than I had anticipated.
 
 I sent [this “cold” (no introduction) mail](https://docs.google.com/document/d/1LCC3UCAP-VnCJMhxBaUk0NnCVgZIrruBfUeohR2HHpk/edit?usp=sharing) to *Nir Eyal*, best-selling author of *Hooked*. After trading a few messages, he not only went ahead and purchased a product, he gave us this endorsement:
@@ -112,7 +120,8 @@ Something similar happened with Mike Vardy, the guy behind the well-known produc
 
 While it might seem scary to reach out to authorities in your field, it’s definitely worth it; they could prove much more willing to help you than you’d expect.
 
-**9. Take breaks, no matter how hard it seems\**
+### 9. Take breaks, no matter how hard it seems
+
 Once the roller coaster takes off, it seems impossible to take breaks:
 
 - You have still have more people to mail.
@@ -125,7 +134,8 @@ There’s so much to do, taking a break (whether a short one or a long one like,
 
 After the initial 36 hours of madness, being locked inside that plane to Hong Kong (see “Do whatever you can in advance” above) without an internet connection was a Godsend. Not only was I forced to stop refreshing the Indiegogo page for a while (see below), but I also had some time to simply think and reflect on what had happened so far.
 
-**10. Stop checking that counter!**
+### 10. Stop checking that counter!
+
 
 ![Campaign counter reading $18,353 USD raised by 330 people in 9 days, 18% funded, 22 days left](/images/medium/c63f940d6d4a9a5891bbf34a.webp)
 

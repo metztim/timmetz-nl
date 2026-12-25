@@ -20,7 +20,7 @@ _💡 Need a refresher on Pomodoro basics? Watch the video below or read_ [_The 
 
 <iframe src="https://www.youtube.com/embed/dnt2lTdcn8g" title="The Pomodoro® Technique" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
 
-### Time awareness: The Pomodoro Technique's purpose
+## Time awareness: The Pomodoro Technique's purpose
 
 > _The objective of the entire technique is to develop personal awareness of time… Observation requires effort and discipline, and so you need to collect information about how you work—and you need to do it in a systematic way._
 
@@ -30,7 +30,7 @@ The Pomodoro Technique helps you develop time awareness without feeling like an 
 
 These insights aren't just negative. ("I spent way more time than I thought answering emails." 😢) You'll also discover tasks that appear like mental mountains but are actually molehills in disguise. ("Writing that report took me only two hours of focused work instead of a whole day!" 🕺🏽)
 
-### Gradual progress: Building focus and consistency
+## Gradual progress: Building focus and consistency
 
 Starting a new exercise routine with excessive ambition can lead to injury and a premature end to your fitness journey. The same applies to focus:
 
@@ -52,7 +52,7 @@ While I have few meetings and management responsibilities now—leaving plenty o
 
 _💡 In_ [_The Power of Pomodoro: Achieve anything with a tomato a day_](/writing/pomodoro-power-one-daily-tomato-goal)_, I explain how you can use the Pomodoro Technique to hit important but non-urgent goals by dedicating one Pomodoro daily to them._
 
-### Regular rest: Breaks aren't optional
+## Regular rest: Breaks aren't optional
 
 > _The break is the most important structural element of the Pomodoro Technique. Breaks allow you to step away for a moment, recognize fatigue, and decide whether to stop or continue. By taking a break you will begin the next Pomodoro with greater clarity and willingness to work. Breaks make us more productive, and they don’t involve any work._
 
@@ -62,7 +62,7 @@ He made breaks an essential component when he invented the Pomodoro Technique in
 
 _💡 A bonus_ [_benefit of breaks_](/writing/magic-power-of-breaks-work-less-get-more-done) _is that they nudge you to stand up regularly. I'm continually amazed to see people in coffee shops and coworking spaces glued to their laptops for hours without getting up once. Such marathon sitting kills your productivity and health._
 
-### Easy plans: Estimate and schedule effortlessly
+## Easy plans: Estimate and schedule effortlessly
 
 If time-tracking tops your list of dislikes, planning and estimating work likely comes a close second. It seems like tedious, pointless effort since plans often don’t go as planned—so why bother? And for those rare individuals who actually enjoy planning? They tend to spend _too much_ time on it.
 
@@ -76,7 +76,7 @@ With minimal extra effort, you can even engage in more detailed planning. Track 
 
 _💡 Interested in a comprehensive guide on planning your work with the Pomodoro Technique? Explore_ [**_Pomodoro planning: Step-by-step guide to track and finish work with 🍅s_**](/writing/pomodoro-technique-planning-step-by-step-guide)_, which includes a free template._
 
-### A Pomodoro checklist: Rules from the official Pomodoro Technique book
+## A Pomodoro checklist: Rules from the official Pomodoro Technique book
 
 The official Pomodoro book also includes a handy overview of the fundamental rules and principles that form The Pomodoro Technique. Here are the ones I find most helpful to keep in mind:
 
@@ -96,7 +96,7 @@ The official Pomodoro book also includes a handy overview of the fundamental rul
 >   
 > If it takes less than one Pomodoro, add it up. Simple tasks can be combined.
 
-### Is The Pomodoro Technique book worth reading?
+## Is The Pomodoro Technique book worth reading?
 
 **⭐️ Rating: 3/5**
 
@@ -108,7 +108,7 @@ There are sections you can skip, such as the impractical suggestions for team co
 
 And if you just want to get started with the Pomodoro Technique? Refer to the quote at the beginning of this article—it's all you need to know for now.
 
-### 📚️ Looking for more book reviews and summaries?
+## 📚️ Looking for more book reviews and summaries?
 
 These are some of our most popular articles on productivity books:
 
@@ -118,8 +118,8 @@ These are some of our most popular articles on productivity books:
 -   [Turning Pro: A kick in the butt by a book](/writing/turning-pro-steven-pressfield)
 -   [The Coaching Habit: quick reference guide](/writing/the-coaching-habit-michael-bungay-stanier-book-summary)
 
-_—  
+---
   
-❗️ All quotes in this article are from_ [_The Pomodoro Technique: The Acclaimed Time-Management System That Has Transformed How We Work_](https://amzn.to/3UXPj2a) _unless otherwise noted._
+❗️ _All quotes in this article are from_ [_The Pomodoro Technique: The Acclaimed Time-Management System That Has Transformed How We Work_](https://amzn.to/3UXPj2a) _unless otherwise noted._
 
-‍_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._
+_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._

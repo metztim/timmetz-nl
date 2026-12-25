@@ -22,7 +22,7 @@ There is no lack of mind-blowing statistics about China:
 
 ![Animated map of Beijing subway lines, growing from two lines in 2001 to a dense network of colored lines by 2016](/images/medium/0f1d9e2ac2fdc57dfdd0d27b.gif)
 
-The expansion of the Beijing subway over the years. Graphic created by Hilary Fung and Alissa Scheller for [this Huffington Post article](http://www.huffingtonpost.com/2014/12/29/beijing-subway-expansion_n_6389002.html?utm_content=buffer7dd7e&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer).
+*The expansion of the Beijing subway over the years. Graphic created by Hilary Fung and Alissa Scheller for [this Huffington Post article](http://www.huffingtonpost.com/2014/12/29/beijing-subway-expansion_n_6389002.html?utm_content=buffer7dd7e&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer).*
 
 To this list we can now add the Beijing subway. In this Huffington Post article, titled [Beijing’s Incredible Subway Expansion In One GIF](http://www.huffingtonpost.com/2014/12/29/beijing-subway-expansion_n_6389002.html), journalist Matt Sheehan shows the incredible expansion of the Beijing Metro over the past decade (see animated GIF). He explains it took the Chinese only seven years to add several new routes, covering a length greater than the **entire New York City subway system**.
 
@@ -43,7 +43,7 @@ Yeah, you can read that again, it’s not a typo. It’s taking my country 20 ye
 
 ![Animated map of the Beijing network in grey spreading from 2001 to 2016, with one short line in blue at its eastern edge](/images/medium/e88ae983a94337f5a4322d95.gif)
 
-The blue line represents the line Amsterdam is building. The change in grey lines shows what the Chinese have added in the same time period.
+*The blue line represents the line Amsterdam is building. The change in grey lines shows what the Chinese have added in the same time period.*
 
 It’s easy to spin this comparison into all kinds of directions. Let’s consider some headlines:
 
@@ -55,13 +55,13 @@ It’s easy to spin this comparison into all kinds of directions. Let’s consid
 
 I’m sure you can come up with others. Whatever ethical or political views suit you, the point is that the Chinese are *getting things done* and making progress at breakneck speed. Just imagine the Beijing metro expansion being executed the Amsterdam-way: at a rate of 0.2 miles per year, the Chinese would have to wait a whopping **thousand years** for their new subway lines. Expected year of delivery? 3015.
 
-——
+---
 
-**Footnotes**
+## Footnotes
 
-** New York was originally founded by The Dutch and called “New Amsterdam”. This was changed when the British conquered it and renamed it “New York”.*
+\* *New York was originally founded by The Dutch and called “New Amsterdam”. This was changed when the British conquered it and renamed it “New York”.*
 
-*** Though construction might be completed by 2017, there are already worries about IT infrastructure and security issues. Fixing those might take several more years and delay the completion of the project even further.*
+\*\* *Though construction might be completed by 2017, there are already worries about IT infrastructure and security issues. Fixing those might take several more years and delay the completion of the project even further.*
 
 *China facts from:*
 
@@ -69,9 +69,9 @@ I’m sure you can come up with others. Whatever ethical or political views suit
 - [*http://www.businessinsider.com/mind-blowing-facts-about-china-2014-6?op=1#ixzz3NjEzltvC*](http://www.businessinsider.com/mind-blowing-facts-about-china-2014-6?op=1#ixzz3NjEzltvC)
 - [*https://www.chinaabout.net/multimillionaires-in-china-reaches-700000/*](https://www.chinaabout.net/multimillionaires-in-china-reaches-700000/)
 
-——
+---
 
-**Beijing subway construction details:**
+## Beijing subway construction details
 
 - Between 2007 and 2014, Beijing added 235 miles of new subway tracks;
 - Currently (early 2015) Beijing’s subway network is 327 miles long;
@@ -80,7 +80,7 @@ I’m sure you can come up with others. Whatever ethical or political views suit
 - By 2016, Beijing is expected to have 406 miles of subway tracks. In 2020, 621 miles.
 - The Beijing subway carries 10 million passengers per day, adding up to 3 billion per year.
 
-**Amsterdam “North/South” subway line construction details:**
+## Amsterdam “North/South” subway line construction details
 
 - Initially mentioned in planning proposals in 1968;
 - Because of protests and riots in 1975 delayed;

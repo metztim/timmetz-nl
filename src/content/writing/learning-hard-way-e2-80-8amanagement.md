@@ -11,7 +11,7 @@ In a matter of minutes, hours or days, you can sometimes learn something which i
 
 > “You’re a waste bin manager.”
 
-\>A waste bin manager, so I learned, is always open to provide counsel to his team on any matter. Whenever they ask a question, Mr. Waste Bin tries to come up with a solution. The results?
+A waste bin manager, so I learned, is always open to provide counsel to his team on any matter. Whenever they ask a question, Mr. Waste Bin tries to come up with a solution. The results?
 
 1.  People stop thinking and get lazy. Why try solving a problem if the boss always has a suggestion?
 2.  Even if a team member thinks they have a better solution, why speak up? The boss has already given his opinion (this is especially true in China);
@@ -21,4 +21,10 @@ Luckily Gary had one of those brilliant solutions you understand in the blink of
 
 > “What do you suggest?”
 
-\------**Footnotes:**\* Not only is common sense sometimes a bad advisor when it comes to managing, “common” sense is not always the same in China as it is in other parts of the world (it’s called “common” for a reason of course). \*\* Unfortunately at the cost of human guinea pigs. When you try to figure something out by yourself when you’re, say, editing videos, the only victim is usually yourself (and maybe your client) in terms of time spent and/or quality loss. When the matter concerned is management of people, clearly people are the ones who will suffer from your mistakes.
+---
+
+## Footnotes
+
+\* Not only is common sense sometimes a bad advisor when it comes to managing, “common” sense is not always the same in China as it is in other parts of the world (it’s called “common” for a reason of course).
+
+\*\* Unfortunately at the cost of human guinea pigs. When you try to figure something out by yourself when you’re, say, editing videos, the only victim is usually yourself (and maybe your client) in terms of time spent and/or quality loss. When the matter concerned is management of people, clearly people are the ones who will suffer from your mistakes.

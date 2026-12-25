@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-99f67
 tags: ["medium", "saent"]
 ---
 
-## #21 Positioning Your Product is Hard
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
@@ -23,13 +22,13 @@ Originally we had intended to position Saent differently from anything which is 
 
 > “Saent is to productivity what *Apple* used to be to computers. Famously visualised in the [‘I’m a Mac’ commercials](http://youtu.be/C5z0Ia5jDt4), *Microsoft* catered to the boring corporates, while *Apple* was the rebel appealing to the hearts of creatives and young professionals. In similar vein, Saent is a new take on productivity, setting itself apart from traditional methods and products with provocative slogans such as ‘Helping sinners Get Sh*t Done since 2014’ and ‘Productivity for rebels, rockstars and other sinners’.”
 
-[Embedded media](https://www.youtube.com/embed/C5z0Ia5jDt4?feature=oembed)
+<iframe src="https://www.youtube.com/embed/C5z0Ia5jDt4" title="Apple: I’m a Mac commercials" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
 
 While this was the original angle we had in mind, we eventually tamed it down and ended up using a lot of common productivity speak during our campaign. This seemed the best approach for reaching our goal; carving out a whole new market is harder than appealing to people who are already interested in productivity solutions.
 
 While this worked in practice (we [hit our campaign goal](http://saent.com/)), this made us seem like yet another tool for the efficiency nerds among us.
 
-**Birth of a productivity rebel**
+## Birth of a productivity rebel
 
 > “You look for the solution to your problem not inside the product, not even inside your own mind. You look for the solution to the problem inside the prospect’s mind.” *- Al Ries in “*[*Positioning: The Battle for Your Mind*](http://www.amazon.com/gp/product/0071373586/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0071373586&linkCode=as2&tag=doctodisco-20&linkId=YDBE7NB6KDICFKZP)*”*
 

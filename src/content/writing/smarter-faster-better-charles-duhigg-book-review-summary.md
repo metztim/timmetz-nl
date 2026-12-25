@@ -38,7 +38,7 @@ This quote sums up the book for me: if you’re not at all familiar with (person
 
 [View or buy Smarter Faster Better on Amazon](http://amzn.to/1SQv81k)
 
-### 📚️ Looking for more book reviews and summaries?
+## 📚️ Looking for more book reviews and summaries?
 
 These are some of our most popular articles on productivity books:
 
@@ -47,4 +47,4 @@ These are some of our most popular articles on productivity books:
 -   [A book review and summary of Essentialism by Greg McKeown](/writing/essentialism-greg-mckeown)
 -   [5 Tips to Read More and Forget Less](/writing/read-more-and-forget-less)
 
-‍_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._
+_Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, we (Saent) receive a commission at no additional cost to you._

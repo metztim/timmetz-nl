@@ -12,7 +12,7 @@ Author: Brian Souza
 
 ![Bright blue book with yellow title lettering and a speech bubble icon, by Brian Souza](/images/medium/5d9b4e8d287b3df6b2a74f8d.webp)
 
-[The Weekly Coaching Conversation](http://amzn.to/2jKC1TT) cover
+*[The Weekly Coaching Conversation](http://amzn.to/2jKC1TT) cover*
 
 The Weekly Coaching Conversation is a parable: author Brian Souza turned all the research he and his team did on coaching into a simple story that reflects the key points of their findings.
 
@@ -24,7 +24,7 @@ Yet even though the book is simple and clear, I haven’t really been able to im
 
 Perhaps this is a flaw on my side, though there are other business books which I have used and implemented. The parable therefore maybe does its’ job too well: it’s a great story to read, but it lacks a clear (and perhaps boring) guide on how to implement and execute. While a story makes it easier to read, cases and examples from the real world might help to show and inspire how to actually implement this, and which techniques to use under which circumstances.
 
-[**The Weekly Coaching Conversation** - *A Business Fable about Taking Your Team’s Performance and Your Career to the Next Level*](http://amzn.to/2jKC1TT)*\*
+[**The Weekly Coaching Conversation** - *A Business Fable about Taking Your Team’s Performance and Your Career to the Next Level*](http://amzn.to/2jKC1TT)\
 Author: Brian Souza\
 Rating: 3/5
 

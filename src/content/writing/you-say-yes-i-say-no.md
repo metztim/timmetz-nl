@@ -9,7 +9,7 @@ mediumUrl: "https://medium.com/@timmetz/you-say-yes-i-say-no-7-tips-to-help-mini
 
 **Saying yes is easy:** We want to please others. We don't want to disappoint. We want to be able to do everything. We don't want to miss any opportunities.
 
-‍**Saying no, on the other hand, is hard:** Someone might get offended. We want to keep our options open. Everyone else said yes. The request is coming from your boss. But, failing to say _no_ when you should leads to stress, reduced quality of whatever it is you're working on (you're over-stretched with commitments), and strained relationships because you can't keep your promises.
+**Saying no, on the other hand, is hard:** Someone might get offended. We want to keep our options open. Everyone else said yes. The request is coming from your boss. But, failing to say _no_ when you should leads to stress, reduced quality of whatever it is you're working on (you're over-stretched with commitments), and strained relationships because you can't keep your promises.
 
 At least seven out of ten people I meet while conducting productivity trainings indicate they wish they were better at saying _no_ more often. In fact, I used to be a natural-born yes-sayer myself, but the below tips have helped me say _no_ a lot more often than I used to.
 
@@ -48,7 +48,7 @@ In his book [Essentialism](/writing/essentialism-greg-mckeown), Greg McKeown des
 
 The secret to living like an Essentialist is getting rid of those 6's, 7's and 8's. That hurts and it's extremely hard, but that's exactly the point: you want to excel at the few 9's and 10's you have and not be distracted by all the other merely good and mediocre stuff.
 
-‍_What does this have to do with saying no?_ I've found this system to be useful for more than just sorting out the main priorities in your life. You can also apply this method to your daily todo list, weekly goals or when taking on new projects at work.
+_What does this have to do with saying no?_ I've found this system to be useful for more than just sorting out the main priorities in your life. You can also apply this method to your daily todo list, weekly goals or when taking on new projects at work.
 
 Often saying _no_ is hardest when bosses and peers assign you new projects and tasks, without having a full overview of all your commitments. This is where the _Essentialist Importance List_ can come in handy as a communication tool:
 
@@ -94,7 +94,7 @@ Just like the _Essentialist Importance List_, the beauty of this approach is tha
 
 An opportunity ain't called an opportunity for nothing. It has a positive sound to it, hence it's difficult for us to even consider saying _no_. Unfortunately, not all opportunities are created equal. There are more websites to design, more parties to go to and more connections to stay in touch with than ever before. This means we can be overwhelmed with requests, especially if we achieve even a minor degree of success in our domain. A great question (again from [_Essentialism_](/writing/essentialism-greg-mckeown)) to ask yourself when "faced" with an opportunity:
 
-> _If I didn't have this opportunity, what would I be willing to do to acquire it?"_
+> _"If I didn't have this opportunity, what would I be willing to do to acquire it?"_
 
 This puts things in perspective and helps put a value on the opportunity presented to you: if it didn't fall into your lap, how much effort would you be willing to put in to get it? If the answer is _"not much"_, you probably shouldn't be spending your time on it and say _no_.
 
@@ -102,4 +102,4 @@ This puts things in perspective and helps put a value on the opportunity present
 
 Merely indicating you need a night to sleep on something because you're faced with too many commitments, can be enough to create understanding and even respect. Everyone is suffering the same fate nowadays and people will appreciate you carefully weighing your decisions. Keep this in mind when you feel hesitant to apply any of the above techniques. Even with the above list, it will still be hard to say _no_. But if you keep practicing, it will [turn into a habit](http://saentproductivity.com/habits-of-habits/) over time and your life will become more manageable and fulfilling as a result of it. Let's end with a great tip from Tim Hardford in his article "[The power of saying no](http://timharford.com/2015/01/the-power-of-saying-no/)":
 
-> _There is one final trick that those of us with family commitments can try. All those lessons about opportunity cost have taught me that every 'no' to a request from an acquaintance is also a 'yes' to my family. Yes, I will be home for bedtime. Yes, I will switch off my computer at the weekend. And so from time to time, as I compose my apologetic 'sorry, no', I type my wife’s email address in the 'bcc' field. The awkward email to the stranger is also a tiny little love letter to her."_
+> _"There is one final trick that those of us with family commitments can try. All those lessons about opportunity cost have taught me that every 'no' to a request from an acquaintance is also a 'yes' to my family. Yes, I will be home for bedtime. Yes, I will switch off my computer at the weekend. And so from time to time, as I compose my apologetic 'sorry, no', I type my wife’s email address in the 'bcc' field. The awkward email to the stranger is also a tiny little love letter to her."_

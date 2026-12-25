@@ -19,7 +19,8 @@ Running a growing company, your job changes constantly ([Ben Horowitz](http://ww
 
 Then you start adding people to the team, which is where we are at with Saent. This means you’re suddenly doing more recruiting and making sure everyone is working towards the same goal. Six months from now, I’m sure my job will look different once more.
 
-**The constant\**
+## The constant
+
 One task will stay constant though: I’m the one to keep the overview and have an eye on the longer term, as opposed to only being caught up in the day-to-day.
 
 A good leader looks a few steps ahead: what problems are we likely to run into? Which people will we need within a few months? What opportunities are coming up because of new market developments?
@@ -34,7 +35,8 @@ Then I came up with *The Next Big Worry List*.
 
 As you might have guessed, this list includes my next biggest worry. Two weeks ago, it was our company registration in Hong Kong (solved, thanks [Fleur](https://hk.linkedin.com/pub/fleur-a-m-smeets-tonies-%E4%BD%9F%E5%AE%89%E7%8E%AB/2/474/b5)!). Last week, it was our crowdfunding launch plan (solved! More on that soon…). Now it is the scalability of the Saent software.
 
-**The two ingredients\**
+## The two ingredients
+
 Listing my biggest worry of the moment is just the first ingredient of *The Next Big Worry List*.
 
 The second one is trying to get ahead on the list as far as possible. Once I’ve solved my next biggest worry, I try to think through what will be the next one. Then the next one, and so on.

@@ -18,7 +18,7 @@ Evermore tasks go to algorithms and robots, so we humans need to specialize in w
 
 Working every hour of the day with constant interruptions and without breaks is detrimental to exactly those qualities we need most in the future of work. You can't outcompete robots and algorithms on overwork, Inbox Zero, and insomnia.
 
-## **Where does productivity go from here?**
+## Where does productivity go from here?
 
 Instead of doing more, most of us need to learn how to do less. How to become more human and less robotic. How to tame the ravenous work beast from eating up every waking hour of our lives.
 

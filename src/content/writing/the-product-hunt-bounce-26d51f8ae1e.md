@@ -36,7 +36,7 @@ We didn’t pick the $100k goal because we like the sound of that number; it’s
 
 The factory in Shenzhen where the first Saents will be produced (photo: Russell Haines).
 
-Luckily the response from consumers, businesses and press has been overwhelming, to say the least. Hundreds of people have already funded the project (thank you!), but many, many others have pledged to place (large) pre-orders outside of Indiegogo in September and October, or to buy the product as soon as it ships in November.
+*Luckily the response from consumers, businesses and press has been overwhelming, to say the least. Hundreds of people have already funded the project (thank you!), but many, many others have pledged to place (large) pre-orders outside of Indiegogo in September and October, or to buy the product as soon as it ships in November.*
 
 This has strengthened our confidence that we can move ahead with production and cover whatever gap there might be with [other sources of seed funding](/writing/en-route-to-saenthood-9-the-money-42a2a9e8f2a3) we’ve already secured.
 
@@ -54,15 +54,15 @@ By the time all of that was developed, tested and working correctly, several wee
 
 ![Daily amount raised chart with arrows marking Product Hunt and Fast Company where the cumulative line climbs to $28,216](/images/medium/0b1a3c94df3f94c4f1761aae.webp)
 
-The spike at the beginning reflects our original emailing of pre-registrations. The campaign than clearly falls flat until Product Hunt launches our special offer.
+*The spike at the beginning reflects our original emailing of pre-registrations. The campaign than clearly falls flat until Product Hunt launches our special offer.*
 
-Not only did the Product Hunt community like our offer, we saw renewed interest from the press; [Fast Company](http://www.fastcodesign.com/3049129/this-big-white-button-mutes-your-life-so-you-can-get-work-done), [Quartz](http://qz.com/470306/this-new-product-wants-to-make-you-work-even-harder-and-give-you-points-when-you-do/), [CityLab](http://www.citylab.com/navigator/2015/07/mute-your-distractions/399989/) and others wrote about Saent. *(*We even had a review request from the *New York Times*!)
+Not only did the Product Hunt community like our offer, we saw renewed interest from the press; [Fast Company](http://www.fastcodesign.com/3049129/this-big-white-button-mutes-your-life-so-you-can-get-work-done), [Quartz](http://qz.com/470306/this-new-product-wants-to-make-you-work-even-harder-and-give-you-points-when-you-do/), [CityLab](http://www.citylab.com/navigator/2015/07/mute-your-distractions/399989/) and others wrote about Saent. (We even had a review request from the *New York Times*!)
 
 Until this happened, I didn’t realize just how bad missing out on *the Product Hunt effect* at launch actually was. Had this momentum been added right at the start as originally planned, it’s not unlikely we would have ridden a steady wave towards our $100k goal.
 
 ![Two weekly bar charts of campaign visits and amount raised, July 12 to August 9, 2015](/images/medium/1337aa021f4e24535839ae56.webp)
 
-The table at the top shows visits to our campaign page per week. The bottom one shows campaign donations. As you can see, donations in the last week are much higher, even though visitor numbers are comparable to earlier weeks. This shows a much higher conversion, even though the campaign is running towards its end and clearly falling short of its original funding goal. Also note the last week is only halfway (now Wednesday evening USA time).
+*The table at the top shows visits to our campaign page per week. The bottom one shows campaign donations. As you can see, donations in the last week are much higher, even though visitor numbers are comparable to earlier weeks. This shows a much higher conversion, even though the campaign is running towards its end and clearly falling short of its original funding goal. Also note the last week is only halfway (now Wednesday evening USA time).*
 
 Indiegogo’s data (and common sense) shows perception is everything, and people are much more likely to back a campaign which reaches 35% in its first days than in its last week. That means a much higher percentage of the visitors to our campaign page over the past month would have “converted” to purchase our product.
 

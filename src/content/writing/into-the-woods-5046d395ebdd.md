@@ -25,7 +25,7 @@ If, on the other hand, you want to get better at writing stories, or are simply 
 
 This quote summarizes perfectly what this book is all about: defining and summarizing the rules (grammar) of good, classical storytelling.
 
-&gt; [**Into The Woods**](http://amzn.to/1QkyXsO)
+[**Into The Woods**](http://amzn.to/1QkyXsO)
 
 ---
 

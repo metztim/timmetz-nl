@@ -28,15 +28,15 @@ Here are three examples of instructions you can give and the output they generat
 
 This request for ChatGPT gives you a simple bar chart that shows how many pomodoros you’ve completed for every week in the period covered by the data set.
 
-![\_\_wf\_reserved\_inherit](/images/saent/lifeline-data-ai-productivity-insights/66f4bf1f51d72b9903c9ca23_66f4bd51c0e226cdc9861d09_Pomodoros-20Completed-20by-20Week-20example-20chart.webp)
+![Bar chart of Pomodoros completed per week](/images/saent/lifeline-data-ai-productivity-insights/66f4bf1f51d72b9903c9ca23_66f4bd51c0e226cdc9861d09_Pomodoros-20Completed-20by-20Week-20example-20chart.webp)
 
-‍**_“Create a heatmap displaying the number of Pomodoros completed by the day of the week and the hour of the day on a cumulative basis for the entire period.”_**
+**_“Create a heatmap displaying the number of Pomodoros completed by the day of the week and the hour of the day on a cumulative basis for the entire period.”_**
 
 Put this into ChatGPT, and you get a handy visual representation that shows on which days and hours you earned the most pomodoros.
 
-![\_\_wf\_reserved\_inherit](/images/saent/lifeline-data-ai-productivity-insights/66f4bf56c905e076620099dc_66f4bf2dec5645482c8dc075_pomodoro-20heatmap.webp)
+![Heatmap of Pomodoros by day of the week and hour of the day](/images/saent/lifeline-data-ai-productivity-insights/66f4bf56c905e076620099dc_66f4bf2dec5645482c8dc075_pomodoro-20heatmap.webp)
 
-‍**_“What is the impact of the first work session's start time on the day's productivity?”_**
+**_“What is the impact of the first work session's start time on the day's productivity?”_**
 
 Here’s an excerpt of the response Claude gives when asked this question:
 

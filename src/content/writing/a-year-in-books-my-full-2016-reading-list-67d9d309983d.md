@@ -11,13 +11,14 @@ tags: ["medium"]
 
 December 2016 was very straightforward when it came to my reading: every free minute I had went into reading the four book series [*The Years of Lyndon Johnson*](http://amzn.to/2iRjXH2) by Robert Cato. It’s also the best book I read in 2016, so this post is both a wrap-up of 2016 and covers my reading list for December.
 
-### **The Years of Lyndon Johnson**
+## The Years of Lyndon Johnson
 
 The year is officially over and I was, in fact, reading right up till the end of the year. After recommending [*The 48 Laws of Power*](http://amzn.to/2iRftQJ) to a friend ([my favorite book of 2015](https://medium.com/just-finished/what-i-ve-been-reading-in-2015-3177b193eb54#.c9w8ar30n)), he countered with [*The Years of Lyndon Johnson*](http://amzn.to/2iRjXH2). This work spans over 3,000 pages across four books. Astonishingly the author has worked on this series for over 30 years now *and* a fifth book is still in the making!
 
 ![Covers of the four Robert A. Caro volumes: The Path to Power, Means of Ascent, Master of the Senate, and The Passage of Power](/images/medium/96e9dbcd4fbb59cb4c160359.webp)
 
-*LBJ, Mount Everest of readers\*
+*LBJ, Mount Everest of readers*
+
 [Ryan Holiday](http://ryanholiday.net) called finishing this series “one of my proudest reading achievements”. [Shane Parrish](https://www.farnamstreetblog.com), another amazing reader and seeker of wisdom, listed the series as part of the great works he hopes to get to *in his lifetime*.
 
 Considering that *each* book in this series has taken many years to complete, it will come as no surprise that this is a true work of art. You get to know former USA president Johnson as if you were with him for most of his life; by the time you get to the third book, you can almost feel what Johnson must have felt. As he enters the world of the USA senate, full of old men he can suck up to and manipulate, full of power that’s his for the taking, you just know it’s going to be an incredible spectacle, because by then you understand him, you can think like him.
@@ -28,7 +29,7 @@ And then there is the larger picture. The story it tells of power, of America, o
 
 Be warned though: this truly is the Mount Everest of reading. Ever since picking up the first book on the 21st of November, I read as if my life depended on it, during *every* free minute I had: during meals, on the subway, in bed, on the toilet, in queues, on airplanes, waiting in the kitchen while boiling water for my tea, on new year’s eve, *everywhere, all the time*. Still, it took me until just before midnight on the 31st of December to finish these four books. If you don’t read a lot, there’s no point of getting started on this, as it will literally take you forever. But if you think you can handle it, I highly recommend it; I can’t wait until the fifth book comes out!
 
-### **The full overview, in order of preference**
+## The full overview, in order of preference
 
 ![Bookshelves full of old leather-bound books, with a model sailing ship on the middle shelf](/images/medium/6e91e39ef786386b639e70d2.jpg)
 

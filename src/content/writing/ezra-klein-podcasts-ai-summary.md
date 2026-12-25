@@ -10,7 +10,7 @@ First published on [We Eat Robots](https://www.weeatrobots.com) on 12 May 2024.
 
 Ezra Klein, an award-winning journalist and New York Times podcaster, recently did three shows on AI:
 
-1.  **[How Should I Be Using A.I. Right Now?](https://www.nytimes.com/2024/04/02/opinion/ezra-klein-podcast-ethan-mollick.html)** with Ethan Mollick , Wharton professor and author of "Co-Intelligence: Living and Working With A.I."
+1.  **[How Should I Be Using A.I. Right Now?](https://www.nytimes.com/2024/04/02/opinion/ezra-klein-podcast-ethan-mollick.html)** with Ethan Mollick, Wharton professor and author of "Co-Intelligence: Living and Working With A.I."
 
 2.  **[Will A.I. Break the Internet? Or Save It?](https://www.nytimes.com/2024/04/05/opinion/ezra-klein-podcast-nilay-patel.html)** with Nilay Patel, cofounder and editor-in-chief of The Verge.
 
@@ -54,7 +54,6 @@ It's somewhat concerning that AI's creators don't fully comprehend these systems
 
 For example, a [recent study found that](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(22)00063-2/fulltext) standard AI models can predict a patient's race from medical images, something human experts can't do. Even more astonishing, the researchers don't fully understand how the AI accomplishes this.
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
 
 ## 5. Use the "Best Available Human" standard to evaluate AI
 
@@ -118,4 +117,4 @@ See you next time!
 
 Tim
 
-[Share We Eat Robots](https://www.weeatrobots.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+

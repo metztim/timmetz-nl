@@ -29,10 +29,10 @@ I have worked on Saent in my spare time since 2017 and pay the business costs wi
 The total bill to date?
 
 I think my average monthly loss is US$900 since 2018.  
-12 months x five years x $900 = **$54,000.  
-‍**That's roughly half a yearly salary for me.
+12 months x five years x $900 = **$54,000.**  
+That's roughly half a yearly salary for me.
 
-I believe in [Saent's mission](/writing/saent-mission-post) and enjoy working on it. But I don't have a clear plan for how or when we will make money.**‍**
+I believe in [Saent's mission](/writing/saent-mission-post) and enjoy working on it. But I don't have a clear plan for how or when we will make money.
 
 **Most of my life is like this: money is an afterthought and often never a thought at all. I want to change that.**
 

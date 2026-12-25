@@ -26,7 +26,7 @@ For aspiring app developers, Valeriy also shares his learnings on getting starte
 
 Follow Valeriy on: [LinkedIn](https://ua.linkedin.com/in/valeriy-skachko) & [Twitter](https://twitter.com/valeriy_skachko)
 
-### Other show details
+## Other show details
 
 Host: Tim Metz — Marketing Director KaiOS  
 Recording date: 17th of July 2020

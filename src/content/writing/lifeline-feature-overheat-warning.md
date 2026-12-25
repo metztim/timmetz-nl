@@ -37,12 +37,12 @@ _Keep going | End session | Take a break_
 
 _The standard end session notification of Lifeline_
 
-###### **Preferences**
+#### Preferences
 
 We'll add an option to turn on and off the overheat warning in Preferences under Sessions > "During sessions, show..." We'll place it below "end of session label confirmation" and label it "overheat warning." By default, we will turn it **on**.
 
 ![Lifeline Preferences Sessions tab with a red circle marking the end of session label confirmation checkbox](/images/saent/lifeline-feature-overheat-warning/60f8b95378f461179460c420_preferences.webp)
 
-##### **Data tracking requirements**
+#### Data tracking requirements
 
 Put a tracker on the option in Preferences to see how many users turn on or off this functionality. Ideally, we'd see the total percentage of users that have this option turned over time.

@@ -40,7 +40,7 @@ During my previous attempts to involve my calendar in managing tasks, I only use
 
 The above list of steps to take is pretty straightforward, except perhaps the last point. Should you schedule every little task on your calendar? What about email? What if you can’t fit it all in? Let’s start with the latter. The first thing you’ll notice is that all the things you marked for today on your todo list, don’t fit on your calendar.
 
-‍**This is exactly the point.** The calendar makes painfully clear how limited your time is. Instead of ignoring this reality and having a go at an unrealistic list, use your calendar to make the trade-offs at the start of your day. This ensures you get the right stuff done, but also gives you a much more satisfying feeling at the end of your day.
+**This is exactly the point.** The calendar makes painfully clear how limited your time is. Instead of ignoring this reality and having a go at an unrealistic list, use your calendar to make the trade-offs at the start of your day. This ensures you get the right stuff done, but also gives you a much more satisfying feeling at the end of your day.
 
 ## Sweating the small stuff
 

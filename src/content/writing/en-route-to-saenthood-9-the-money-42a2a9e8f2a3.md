@@ -11,9 +11,9 @@ tags: ["medium", "saent"]
 
 ![Man in a dark sweater seated at a round table in a hotel suite, with another man standing by the door behind him](/images/medium/a849e1e7e0e5c44756d6b347.jpg)
 
-Moment suprême… Me: “I need 100.000 euros.”\
+*Moment suprême… Me: “I need 100.000 euros.”\
 Investor: “What will I get for that?”\
-Then, he took this picture, right before I named my offer. Speaking of boldness.
+Then, he took this picture, right before I named my offer. Speaking of boldness.*
 
 Raising investment.
 

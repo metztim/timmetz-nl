@@ -31,23 +31,23 @@ There’s an additional benefit as well: the “end-user”*** will have some id
 
 This blog will therefore also put up some guidelines and rules. You will have some idea of what to expect, while I can work within some constraints. But not too much.
 
-— — —
+---
 
-** Creative here is used in the broadest sense of the word (not only referring to the arts), as in “using the imagination or original ideas to create* ***something****”.*
+\* *Creative here is used in the broadest sense of the word (not only referring to the arts), as in “using the imagination or original ideas to create **something**”.*
 
-*** Here’s an example of when Costco started selling mortgages in 2012:* [*“On the New Shopping List: Milk, Bread, Eggs and a Mortgage”*](http://www.nytimes.com/2012/11/14/business/major-retailers-start-selling-financial-products-challenging-banks.html?smid=pl-share) *— New York Times.*
+\*\* *Here’s an example of when Costco started selling mortgages in 2012:* [*“On the New Shopping List: Milk, Bread, Eggs and a Mortgage”*](http://www.nytimes.com/2012/11/14/business/major-retailers-start-selling-financial-products-challenging-banks.html?smid=pl-share) *— New York Times.*
 
-**** The reader, viewer, client or consumer of whatever the creator is creating.*
+\*\*\* *The reader, viewer, client or consumer of whatever the creator is creating.*
 
-***** From 2006 — 2008 I was involved in the creation and production of* [*As The World Spunks*](http://www.maartenpost.net/AS-THE-WORLD-SPUNKS)*, the first Dutch daily “TV” show on the internet. It was “broadcast” on the notorious online youth magazine* [*Spunk*](http://www.spunk.nl/)*. At first we had no format whatsoever. The only restrictions were “each show should deal with some topic which is trending on the internet” and a time limit of a few minutes per show. We would just pick a theme each day and build a show around that. This was incredibly difficult, both for us and the viewers (though we did have a lot of fun). This made us realise TV shows work with a fixed format for a reason, so we applied this to our little online mini-show, by creating regular items such as “The Shopping Basket” (highlighting a crazy item for sale online somewhere) and “The Favourite Youtube Movie of…” (in which Dutch celebrities would share their favourite video from Youtube). This worked wonders and led the show to win the “*[*Dutch Bloggies*](http://nl.wikipedia.org/wiki/Dutch_Bloggies)*” for best video blog two years in a row.*
+\*\*\*\* *From 2006 — 2008 I was involved in the creation and production of* [*As The World Spunks*](http://www.maartenpost.net/AS-THE-WORLD-SPUNKS)*, the first Dutch daily “TV” show on the internet. It was “broadcast” on the notorious online youth magazine* [*Spunk*](http://www.spunk.nl/)*. At first we had no format whatsoever. The only restrictions were “each show should deal with some topic which is trending on the internet” and a time limit of a few minutes per show. We would just pick a theme each day and build a show around that. This was incredibly difficult, both for us and the viewers (though we did have a lot of fun). This made us realise TV shows work with a fixed format for a reason, so we applied this to our little online mini-show, by creating regular items such as “The Shopping Basket” (highlighting a crazy item for sale online somewhere) and “The Favourite Youtube Movie of…” (in which Dutch celebrities would share their favourite video from Youtube). This worked wonders and led the show to win the “*[*Dutch Bloggies*](http://nl.wikipedia.org/wiki/Dutch_Bloggies)*” for best video blog two years in a row.*
 
-**Other references**
+## Other references
 
 - *Header image credits: “Caught In A Trap And I Can’t Walk Out ‘Cause I Love You Too Much, Baby.”,* [*Flickr photo by Rob of twenty200*](http://twenty200.com/)*, under* [*Creative Commons license*](https://creativecommons.org/licenses/by-nc-sa/2.0/)*. No changes made to original picture.*
 - *Chorizo:* [*https://en.wikipedia.org/wiki/Chorizo*](https://en.wikipedia.org/wiki/Chorizo)
 - *7-Eleven:* [*https://www.7-eleven.com/*](https://www.7-eleven.com/)
 
-— — —
+---
 
 **Related postings:**\
 [The Rules of the Game](/writing/the-rules-of-the-game-fc6d0666da29)\

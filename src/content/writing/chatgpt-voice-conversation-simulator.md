@@ -37,7 +37,6 @@ Voice Conversations is much more powerful than just a cool new way to interact w
 
 Because of this awareness, you can brief ChatGPT on the role you want it to take on when you start your voice conversation. This capability goes way beyond just saying, “Act like a difficult customer.”
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
 
 ### Example: Simulate a job performance review
 
@@ -144,7 +143,6 @@ See you next time 👋
 
 Tim
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
 
 ------------------------------------------------------------------------
 
@@ -182,4 +180,4 @@ Remember:
 - Make sure to prompt the user to switch to Voice Conversation mode before beginning the simulated conversation.
 ```
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
+

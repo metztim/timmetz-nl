@@ -7,7 +7,7 @@ tags: ["saent","eat-the-frog-energy-essentialism-goals-habits-keystone-habit-pri
 mediumUrl: "https://medium.com/@timmetz/the-one-habit-to-rule-them-all-eat-the-frog-fa7a847bbb01"
 ---
 
-> _One Ring to rule them all, One Ring to find them, One Ring to bring them all and in the darkness bind them."_\- J.R.R. Tolkien, The Lord of the Rings
+> _"One Ring to rule them all, One Ring to find them, One Ring to bring them all and in the darkness bind them."_ \- J.R.R. Tolkien, The Lord of the Rings
 
 In “[The Power of Habit](http://charlesduhigg.com/the-power-of-habit/)”, Charles Duhigg describes the top priority of the new CEO of Alcoa, Paul O’Neill, at the moment of his appointment. It was very simple and straight-forward: worker safety. Shareholders were shocked by his strategy. At the time, the company was not doing great: “_How dare this new guy talk about worker safety, while we’re not seeing any profits?_" O’Neill proved them wrong nevertheless. It turned out worker safety was a so-called “**keystone habit**”: a powerful habit that affects all the others, kind of like the One Ring in the Lord of the Rings from the introduction quote: _One Habit to rule them all, One Habit to find them, One Habit to bring them all and in the darkness bind them._
 
@@ -15,11 +15,11 @@ In “[The Power of Habit](http://charlesduhigg.com/the-power-of-habit/)”, Cha
 
 In Alcoa’s case, focusing on better worker safety was a genius move. Not only did it increase morale and well-being amongst workers, it rippled through all other areas of the company as well. Communication from bottom to top had to be improved, so accidents could be reported to the CEO within 24 hours. Old machines had to be replaced with higher quality equipment to ensure safety, which in turn improved quality of their products. By having the entire organisation focus on one keystone habit, over time everything improved because of this crystal clear objective. So how does all this relate to us?
 
-> _Eat a live frog first thing in the morning and nothing worse will happen to you the rest of the day.”_
+> _“Eat a live frog first thing in the morning and nothing worse will happen to you the rest of the day.”_
 
 This quote is usually attributed to Mark Twain\* and over the years has been simplified to “_Eat the frog_”. In other words, if you start your day with the thing you’re dreading most, the rest of your day can only get better. Author Brian Tracy even wrote an entire book about it called “[Eat that Frog!](http://www.briantracy.com/catalog/eat-that-frog-2nd-edition)”. He defines the frog as follows:
 
-> _Your 'frog' is your biggest, most important task, the one you are most likely to procrastinate on if you don’t do something about it. It is also the one task that can have the greatest positive impact on your life and results at the moment."_
+> _"Your 'frog' is your biggest, most important task, the one you are most likely to procrastinate on if you don’t do something about it. It is also the one task that can have the greatest positive impact on your life and results at the moment."_
 
 That’s the most important thing you need to know about the frog. You don’t necessarily need to read an entire book to understand the concept. In fact, now that I’ve told you those three magic words, you’re all set.
 
@@ -41,4 +41,8 @@ At first it will come hard to even eat one frog per day. It’s extremely counte
 
 ## If you only do one thing...
 
-If there’s only one single thing you do to improve your work, let it be this: become a frog eater. [Use our Daily Checklist Template](https://www.dropbox.com/s/tcazzqpd13427ti/Saent%20-%20Holy%20Vows%20checklist%20-%20blank.pdf?dl=0) to focus on that One Habit and over time you’ll acquire the power to rule them all!------_\* The origin of the quote is contested by Quote Investigator, more info here:_ [_http://quoteinvestigator.com/2013/04/03/eat-frog/_](http://quoteinvestigator.com/2013/04/03/eat-frog/)
+If there’s only one single thing you do to improve your work, let it be this: become a frog eater. [Use our Daily Checklist Template](https://www.dropbox.com/s/tcazzqpd13427ti/Saent%20-%20Holy%20Vows%20checklist%20-%20blank.pdf?dl=0) to focus on that One Habit and over time you’ll acquire the power to rule them all!
+
+---
+
+_\* The origin of the quote is contested by Quote Investigator, more info here:_ [_http://quoteinvestigator.com/2013/04/03/eat-frog/_](http://quoteinvestigator.com/2013/04/03/eat-frog/)

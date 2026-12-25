@@ -22,7 +22,7 @@ Once you recognize Jevons Paradox, it seems to be everywhere, including in the r
 
 We store and read more information instead of spending more time with less info to digest it better. We keep working more. We get more distracted for longer because social media and other entertainment are more easily accessible. And on and on.
 
-Where does this lead? In his book [_A World Without Email_](https://amzn.to/2XsCX8D), Cal Newport alludes to a solution\*:\* add friction to processes that are out of control.
+Where does this lead? In his book [_A World Without Email_](https://amzn.to/2XsCX8D), Cal Newport alludes to a solution: add friction to processes that are out of control.
 
 _"The idea that eliminating friction can cause problems might sound unusual, as we’re used to thinking about more efficiency producing more effectiveness, but among engineers like me, this concept is commonly understood. Too little friction can lead to feedback loops that spiral out of control, as happens when a microphone gets too close to a speaker and the self-amplification recursively explodes into a deafening screech. Something like the workload equivalent of the microphone screech is happening in modern knowledge work. When the friction involved in asking someone to do something was removed, the number of these requests spiraled out of control.”_
 
@@ -32,4 +32,4 @@ How can you put Jevons Paradox to your advantage?
 2.  Consider whether the increased efficiency is a benefit or if you're entering an out-of-control feedback loop.
 3.  If you are, introduce friction, say by setting a time limit on an activity and your work hours, or a cap on the number of tasks you can have in progress simultaneously.
 
-Note: ‍_Links to the books mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, I receive a commission at no additional cost to you._
+_Note: Links to the books mentioned in this article are Amazon affiliate links. When you click one and make a purchase on Amazon, I receive a commission at no additional cost to you._

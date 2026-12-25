@@ -11,7 +11,7 @@ Within a matter of 24 hours, my wife and I have gone from relative luxury (a 6 d
 
 ![Man with his pants down, censored by a black circle, at a squat toilet in a mud-walled outhouse in rural China](/images/medium/2c2fa18c4a721b5c9123cede.jpg)
 
-There are also large, flying insects on this toilet. I’m discovering one behind me, right at this moment.
+*There are also large, flying insects on this toilet. I’m discovering one behind me, right at this moment.*
 
 Both these experiences were enjoyable in their own way. The one at the Hyatt for its convenience and being able to truly relax, staying at her hometown for the adventure, the romance, and the purity. Yet what made both these experiences most enjoyable was their contrast.
 

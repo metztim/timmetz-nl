@@ -7,7 +7,7 @@ tags: ["saent"]
 mediumUrl: "https://medium.com/@timmetz/checklists-for-your-daily-routine-productivity-tip-61bccc318d3e"
 ---
 
-Since finishing ["The Checklist Manifesto](http://amzn.to/2iraKVv)," I've been experimenting with a productivity checklist to manage my daily routine. External factors like a boss or office don't define my days as [I work remotely](https://www.saent.com/2017/01/09/remote-work-why/); a daily checklist helps me create structure and realistic plans.
+Since finishing "[The Checklist Manifesto](http://amzn.to/2iraKVv)," I've been experimenting with a productivity checklist to manage my daily routine. External factors like a boss or office don't define my days as [I work remotely](https://www.saent.com/2017/01/09/remote-work-why/); a daily checklist helps me create structure and realistic plans.
 
 ## When to use a productivity checklist
 

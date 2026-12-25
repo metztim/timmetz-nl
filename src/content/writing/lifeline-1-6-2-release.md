@@ -8,7 +8,7 @@ tags: ["saent"]
 
 Lifeline 1.6.2 is now available in the macOS App Store, bringing you the following updates:
 
-⏰ **Ticking clock sound for Pomodoro fans.** Activate them under _Preferences > Sounds_for an authentic Pomodoro experience.
+⏰ **Ticking clock sound for Pomodoro fans.** Activate them under _Preferences > Sounds_ for an authentic Pomodoro experience.
 
 🌴 **A refreshed break screen awaits.** Say goodbye to the palm trees and enjoy a new visual during your breaks.
 
@@ -22,7 +22,7 @@ We've also resolved a few minor issues, such as:
 
 -   Correcting the default session length display for free users.
 
-### **Upcoming: Instant auto-launch sessions restored**
+## Upcoming: Instant auto-launch sessions restored
 
 We've heard your feedback on auto-launch since version 1.6.
 

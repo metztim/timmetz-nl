@@ -24,7 +24,9 @@ Your Lifeline lives at the top of your screen.
 
 _When you hover over Lifeline, it expands. When you click and hold the handle in the middle, you can drag it down and see your history._
 
-When you're not in a sprint—a timed session; we'll get to those soon—your Lifeline represents the 24 hours of your day (the full width of your screen = 24 hours).The different colors help you understand your daily rhythm. In the above example, orange sections represent sprints. Meetings are blue, and white is untimed screen time. Black are periods away from the screen, and light grey is the future.
+When you're not in a sprint—a timed session; we'll get to those soon—your Lifeline represents the 24 hours of your day (the full width of your screen = 24 hours).
+
+The different colors help you understand your daily rhythm. In the above example, orange sections represent sprints. Meetings are blue, and white is untimed screen time. Black are periods away from the screen, and light grey is the future.
 
 To start a sprint, you right-click the taskbar icon.
 
@@ -40,7 +42,9 @@ In a nod to the classic Pomodoro Technique, Lifeline rewards you with a tomato i
 
 ![Earn tomatoes throughout your day. They will pop out of your Lifeline.](/images/saent/what-lifeline-can-do-for-you/60852d74e3a2bf47c5a34045_Lifeline_tomato_reward_500x104.webp)
 
-The difference with the original Pomodoro Technique is that Lifeline gives you flexibility. Instead of being forced to stop for a five-minute break after 25 minutes—the classic approach—Lifeline gives you the option to continue with additional sprint cycles.How? If you want another sprint, keep going. But if you're going to take a break then just leave your computer. Lifeline automatically jumps into break-mode after two minutes of no keyboard nor mouse activity.
+The difference with the original Pomodoro Technique is that Lifeline gives you flexibility. Instead of being forced to stop for a five-minute break after 25 minutes—the classic approach—Lifeline gives you the option to continue with additional sprint cycles.
+
+How? If you want another sprint, keep going. But if you're going to take a break then just leave your computer. Lifeline automatically jumps into break-mode after two minutes of no keyboard nor mouse activity.
 
 ![What Lifeline can do for you? Automated break timers like this one.](/images/saent/what-lifeline-can-do-for-you/60852d7404127f53ba6a0d0b_Lifeline_break-time-calculator.webp)
 
@@ -105,6 +109,6 @@ _Using the #focustime command in my calendar entry will trigger RescueTime's dis
 
 I'm really excited about Lifeline because of the features described above. I use it every day to make sure I spend my attention on [the most valuable activities](https://www.saent.com/2019/12/31/work-life-integration/). It also motivates me to use my calendar for task planning, and, of course, I take plenty of breaks between my sprints to keep me calm and refreshed throughout the day.
 
-Curious about Saent Lifeline? Head over to the macOS App Store and [give it a try rig](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8)[h](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog_what-lifeline-can-do-for-you&mt=8)[t now](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8).
+Curious about Saent Lifeline? Head over to the macOS App Store and [give it a try right now](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog_what-lifeline-can-do-for-you&mt=8).
 
 [Download Lifeline (macOS)](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog_what-lifeline-can-do-for-you&mt=8)

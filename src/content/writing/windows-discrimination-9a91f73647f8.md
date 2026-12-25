@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/windows-discrimination-9a91
 tags: ["medium", "saent"]
 ---
 
-## #30 Windows Discrimination
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 

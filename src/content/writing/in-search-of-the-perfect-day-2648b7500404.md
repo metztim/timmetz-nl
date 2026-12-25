@@ -15,7 +15,7 @@ When it comes to perfect days, there’s no one-size-fits-all. They are differen
 
 Whatever a perfect day means to you, you know one when you live one. But how often does this happen? And can we purposely create more of them? These are the questions I’ve started asking myself lately, and I want to find answers.
 
-### **Why?**
+## Why?
 
 You might wonder why the search for the perfect day is necessary. I would turn it around: why would anyone *not* want to strive for a perfect day, every day? What could be more important than having the best possible day, every day?
 
@@ -37,7 +37,7 @@ But another writer and philosopher, the American David Henry Thoreau, probably p
 
 Think about it. If you can improve the quality of your day, your life will be more fulfilling. It’s as simple and as complicated as that. It’s simple because the objective is clear, it’s complicated because it’s a daunting task. How do we do it? Where do we start? And how do you even know if you had a perfect day?
 
-### **Who?**
+## Who?
 
 If you’re perfectly happy with your days, I salute you. And if you think good is good enough, then there’s no need to search for perfect.
 
@@ -47,7 +47,7 @@ Perfect is a lot to ask for, so let’s acknowledge right away that we will ofte
 
 So it is with our days. He who aims for perfect will likely end up with fulfilling days most of the time. He who doesn’t aim for anything will pass his days unnoticed, until one day he realizes most of them are gone.
 
-### **How?**
+## How?
 
 This post is not a “how to have a perfect day in five steps” prescription. While such articles can provide some inspiration, they create the illusion that making the most of your days is easy. It’s not.
 
@@ -59,7 +59,7 @@ This journey is in fact never-ending. Everything evolves: your skills, your work
 
 This article is the opening shot of our search. It will be a recurring theme on the Saent blog in the months and years ahead. It might even influence our new products.
 
-*The approach\*
+### The approach
 Great thinkers like Elon Musk and Ray Dalio break problems down to their fundamentals. They reason based on (first) principles. As Dalio writes in his book, [Principles: Life and Work](http://amzn.to/2BH3b7S):
 
 > *“Rather than argue about our conclusions, my partners and I would argue about our different decision-making criteria. Then we resolved our disagreements by testing the criteria objectively.”*

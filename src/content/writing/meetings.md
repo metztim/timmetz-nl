@@ -6,7 +6,9 @@ sourceName: "Saent"
 tags: ["saent","coaching-management-meetings"]
 ---
 
-_This post originally appeared as a six-post guest series on_ [_the blog of Do_](http://blog.do.com)_, the solution for having better meetings._ What do meetings have in common with the following conversation topics?
+_This post originally appeared as a six-post guest series on_ [_the blog of Do_](http://blog.do.com)_, the solution for having better meetings._
+
+What do meetings have in common with the following conversation topics?
 
 -   Banks.
 -   The weather.
@@ -19,9 +21,11 @@ _This post originally appeared as a six-post guest series on_ [_the blog of Do_]
 
 Got it? Right, everyone likes to complain about them. That's why today, I'm going to take a stand in favor of meetings. Yes, I had my fair share of bad meetings, just like you. However, I also had some incredible ones, so this post is to honor them: _The best meetings of my life._
 
-_‍_Don't worry, I'll not bog you down with the exact details of each and every one of them. I'll give some examples, but we'll mainly look at the type and structure, examining what made them so great.
+Don't worry, I'll not bog you down with the exact details of each and every one of them. I'll give some examples, but we'll mainly look at the type and structure, examining what made them so great.
 
-‍**The three essential elements** Before we start, there are some essentials to be in place for guaranteeing a good meeting. Here the three most crucial ones, as [recommended by Sean Blanda](http://99u.com/articles/7220/how-to-run-your-meetings-like-apple-and-google) of _99U_:
+## The three essential elements
+
+Before we start, there are some essentials to be in place for guaranteeing a good meeting. Here the three most crucial ones, as [recommended by Sean Blanda](http://99u.com/articles/7220/how-to-run-your-meetings-like-apple-and-google) of _99U_:
 
 1.  All meetings must have a stated purpose or agenda.
 2.  Attendees should walk away with concrete next steps or Action Items.
@@ -41,8 +45,10 @@ Before you know it, you're hardly doing the daily huddle at all, and that's when
 
 When I took over _Marketing & Publishing_ at [Happylatte](http://happylatte.com/) (a mobile gaming company in Beijing), I immediately established a daily team meeting at 9:30 am. It was one of the most important things I did to improve productivity and motivation.
 
-‍_Agenda and requirements  
-‍_Everyone gathers in front of a whiteboard and writes down their most important goal(s) for the day. They also share whether they met their objectives from the day before and can indicate if there are any blockers (feedback or info they're waiting for from other members).This setup is more or less a combination of a [daily SCRUM meeting](http://scrumtrainingseries.com/DailyScrumMeeting/DailyScrumMeeting.htm) and [The Rockefeller Habits' daily team huddle](http://robdkelly.com/blog/getting-things-done/daily-huddle/). It accomplishes several great things:
+### Agenda and requirements
+Everyone gathers in front of a whiteboard and writes down their most important goal(s) for the day. They also share whether they met their objectives from the day before and can indicate if there are any blockers (feedback or info they're waiting for from other members).
+
+This setup is more or less a combination of a [daily SCRUM meeting](http://scrumtrainingseries.com/DailyScrumMeeting/DailyScrumMeeting.htm) and [The Rockefeller Habits' daily team huddle](http://robdkelly.com/blog/getting-things-done/daily-huddle/). It accomplishes several great things:
 
 1.  **Team spirit.** To feel like a team, you need to bring people together regularly. I'm always amazed how many (bad?) leaders skip or avoid their team meetings. Having people together (physically or digitally) to update each other on what's going on, is one of the best things you can do to boost morale and create mutual respect and understanding.
 2.  **Forces prioritizing.** By asking everyone to write out his or her goals at the start of the day, you force people to think consciously about their priorities, before beginning their work.
@@ -59,13 +65,13 @@ When you run into stress during your day-to-day, often the best solution is coun
 
 A strategy retreat is to an organization, what that short pause is to an individual. Leaders should take regular time (at least two days every six months) to step out of the day-to-day hustle and bustle. This is the only way to take a fresh, helicopter view of what's going on in the business. Else you are likely to get stuck and end up making costly mistakes.
 
-‍_Save it for a rainy day  
-‍_Unfortunately, a strategy retreat is often viewed as a luxury the management team can only afford itself when times are good. In reality, it might prove most valuable when times are bad. I've faced plenty of hardship during my leadership roles in various companies. Stepping out of the day-to-day to brainstorm and plot a (new) course always turned out to be the best thing we ever did. Nevertheless, it is incredibly hard to convince yourself and others it is worth the time, just when you are struggling to keep the company afloat during tough times.
+### Save it for a rainy day
+Unfortunately, a strategy retreat is often viewed as a luxury the management team can only afford itself when times are good. In reality, it might prove most valuable when times are bad. I've faced plenty of hardship during my leadership roles in various companies. Stepping out of the day-to-day to brainstorm and plot a (new) course always turned out to be the best thing we ever did. Nevertheless, it is incredibly hard to convince yourself and others it is worth the time, just when you are struggling to keep the company afloat during tough times.
 
 The best solution is to turn the strategy retreat into a habit. A recurring and holy event, to be held every quarter or six months without fail.
 
-‍_Agenda and requirements  
-‍_Topics should depend on the particular challenges faced by the company at that moment. Most important is to go to an off-site location and restrict the use of devices, so everyone can think clearly without distractions. [Inc.com](http://Inc.com) has some practical [tips on planning a retreat](http://www.inc.com/guides/how-to-plan-a-company-retreat.html).
+### Agenda and requirements
+Topics should depend on the particular challenges faced by the company at that moment. Most important is to go to an off-site location and restrict the use of devices, so everyone can think clearly without distractions. [Inc.com](http://Inc.com) has some practical [tips on planning a retreat](http://www.inc.com/guides/how-to-plan-a-company-retreat.html).
 
 Last but not least, make sure the last 25% of the retreat is spent to define precise next actions. The worst strategy sessions are when you talk about a lot of big changes and grand ideas to conquer the world, but the next week everything goes back to normal, like no retreat ever happened.
 
@@ -75,14 +81,14 @@ Last but not least, make sure the last 25% of the retreat is spent to define pre
 
 Brainstorming is an underdog in its own right. Many consider such sessions overrated and fail to extract much value from them. This can undoubtedly happen if the meeting hasn't been prepared right. But when done correctly, brainstorming can be a source of inspiration and solutions, as you can tap the knowledge of a broad range of people.
 
-‍_A Chinese example  
-‍_I remember a great brainstorming session in China back in 2009, where I was managing an online marketing company. We had to come up with a campaign for a new shopping mall. On the one hand, I possessed the most knowledge about online marketing and creating successful concepts. The other participants, being Chinese, clearly had much more expertise on Chinese consumers.
+### A Chinese example
+I remember a great brainstorming session in China back in 2009, where I was managing an online marketing company. We had to come up with a campaign for a new shopping mall. On the one hand, I possessed the most knowledge about online marketing and creating successful concepts. The other participants, being Chinese, clearly had much more expertise on Chinese consumers.
 
 By building a mind map around shopping from the input of the Chinese participants, I was able to extract all activities, emotions and trends, which Chinese relate to shopping. From there it was easy for me (the marketing expert) to come up with some possible campaign concepts, tailored to the Chinese shopper. These were then presented and discussed with everyone in a second meeting a few days later.
 
 Note from this example that a brainstorming session doesn't necessarily have to include finding a solution on the spot. It can also be useful to share knowledge, insights and connections around a topic between a variety of people. This can be helpful if the target audience of a product or service is very different from those who have to create the solution.
 
-‍_Agenda and requirements_
+### Agenda and requirements
 
 -   Determine if your session is about coming up with actual ideas, or if you're merely sharing knowledge around a topic.
 -   Establish an environment where people feel comfortable sharing even their craziest thoughts.
@@ -102,8 +108,8 @@ My Co-active coaching Trainer [Jeff Jacobson](http://www.linkedin.com/pub/jeff-j
 
 > _"Let's imagine a football match. The ball is the issue that the client needs to deal with. An ineffective coach might focus solely on the ball, and how to get it closer to the goal, but a good coach focuses on the player. The player needs to deal with the ball. The job of the coach is to make the player realize he can indeed deal with the ball, and to help him grow to be the best player possible."_
 
-_Agenda and requirements  
-‍_The coaching session is the exception to the rule: as a recent convert to the [Co-active Coaching methodology](http://www.thecoaches.com/why-cti/what-is-co-active), I'm now convinced it's best done without an agenda.
+### Agenda and requirements
+The coaching session is the exception to the rule: as a recent convert to the [Co-active Coaching methodology](http://www.thecoaches.com/why-cti/what-is-co-active), I'm now convinced it's best done without an agenda.
 
 In _Co-active Coaching_, the coach believes the coachee holds the creativity and ability to come up with his own solutions. The coach is like a critical mirror. One who reflects back to you what you're saying and sometimes asks those delicate and powerful questions others might _think_, but never say out loud. For this reason, coaching is usually best done without a strict agenda.
 
@@ -117,8 +123,8 @@ As soon as your company reaches the size of few dozen people, a weekly town hall
 
 Just as I'm a fan of doing the daily team huddle at the start of the day and not at the end, I believe the weekly town hall is best done at the beginning of the week. Assuming the meeting is done well, it puts everyone in a great mood, sets goals for the week and aligns the organization. It can also be a source of inspiration, by celebrating achievements and sharing what others in your industry are doing.
 
-‍_Agenda and requirements  
-‍_Every company is different, so the town hall structure should also be tailor-made. Here are some elements I found to work well in the town hall meetings I participated in:
+### Agenda and requirements
+Every company is different, so the town hall structure should also be tailor-made. Here are some elements I found to work well in the town hall meetings I participated in:
 
 -   **Don't just let the CEO take the stage.** It's a great moment for talents within the company to present an idea to the whole company or update their peers on what their team is working on; don't turn it into a CEO-monologue.
 -   **Say thanks a lot.** A lot of people value recognition at least as much as their salaries. Giving someone a public thank you during a town hall can be an excellent way to acknowledge someone's hard work. It doesn't always have to be closing a million dollar sales deal. A heroic effort during the weekend to fix a broken server, very hard work from the Marketing team to make an event happen; it's all fair game for a town hall thank you.
@@ -143,17 +149,17 @@ Let's get the obvious out of the way first: one-on-one meetings between boss and
 
 All of this probably comes down to what [Ben Horowitz describes](http://allthingsd.com/20120829/one-on-one/) as follows:
 
-> _Generally, people who think one-on-one meetings are a bad idea have been victims of poorly designed one-on-one meetings. The key to a good one-on-one meeting is the understanding that it is the employee’s meeting rather than the manager’s meeting. This is the free-form meeting for all the pressing issues, brilliant ideas and chronic frustrations that do not fit neatly into status reports, email and other less personal and intimate mechanisms."_
+> _"Generally, people who think one-on-one meetings are a bad idea have been victims of poorly designed one-on-one meetings. The key to a good one-on-one meeting is the understanding that it is the employee’s meeting rather than the manager’s meeting. This is the free-form meeting for all the pressing issues, brilliant ideas and chronic frustrations that do not fit neatly into status reports, email and other less personal and intimate mechanisms."_
 
-_Why I'm loving it  
-‍_For the manager, because it provides a unique opportunity to get a feeling for how someone is really doing. Are they motivated? Do they have issues (work or personally) which need addressing? Are they developing themselves? Do they have feedback on the manager, the team, the company?
+### Why I'm loving it
+For the manager, because it provides a unique opportunity to get a feeling for how someone is really doing. Are they motivated? Do they have issues (work or personally) which need addressing? Are they developing themselves? Do they have feedback on the manager, the team, the company?
 
 On the employee-side, they might not feel comfortable sharing some of these things in a group setup. At the same time, they might not deem their own problems significant enough to request a meeting with the boss. Having a regular one-on-one lowers the threshold for them to share what's on their mind. This is great for motivation, solving problems and having a feeling of ownership in the direction of the company.
 
-‍_Agenda and requirements  
-‍_Again, let's take a cue from Horowitz:
+### Agenda and requirements
+Again, let's take a cue from Horowitz:
 
-> _If you like structured agendas, then the employee should set the agenda. A good practice is to have the employee send you the agenda in advance. This will give her a chance to cancel the meeting if nothing is pressing. It also makes clear that it is her meeting and will take as much or as little time as she needs. During the meeting, since it’s the employee’s meeting, the manager should do 10 percent of the talking and 90 percent of the listening. Note that this is the opposite of most one-on-ones."_
+> _"If you like structured agendas, then the employee should set the agenda. A good practice is to have the employee send you the agenda in advance. This will give her a chance to cancel the meeting if nothing is pressing. It also makes clear that it is her meeting and will take as much or as little time as she needs. During the meeting, since it’s the employee’s meeting, the manager should do 10 percent of the talking and 90 percent of the listening. Note that this is the opposite of most one-on-ones."_
 
 I fully agree with that suggestion, though sometimes it can help to "trigger" the employee with some questions, sent over in advance of the meeting, for example:
 

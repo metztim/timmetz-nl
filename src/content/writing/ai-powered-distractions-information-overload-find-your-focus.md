@@ -8,14 +8,14 @@ tags: ["saent"]
 
 The internet lowered the cost of _distribution_—publishing an article, sending an email—to zero. AI (Artificial Intelligence) is doing the same for _creation_—making texts, images, videos, and perhaps even apps and websites.
 
-> _"The atomic activity of any company can be boiled down to:  
+> "The atomic activity of any company can be boiled down to:  
 >   
 > 1\. Create stuff  
 > 2\. Acquire customer to buy stuff  
 > 3\. Distribute that stuff  
 >   
 > The internet broke the third category of distribution, and AI is going to break the first one. Innovations like GPT-3, DALL-E, and other AI tools will dramatically decrease the cost of producing goods with a digital component.”  
-> ‍_  
+
 > \- Evan Armstrong in [When Content Creation Goes to Zero](https://every.to/napkin-math/when-content-creation-goes-to-zero)
 
 This shift has three consequences that will make our current world seem like a stay in a Zen monastery:
@@ -54,6 +54,6 @@ Here are three practices from [my free book, _Find Your Focus_](/find-your-focus
 
 [![A screenshot of the Find Your Focus landing page](/images/saent/ai-powered-distractions-information-overload-find-your-focus/64080d9ce199744a71e219d7_FYF-website-screenshot.webp)](/find-your-focus-book)
 
-‍**You can read _Find Your Focus_ in less than an hour** and master ultimate concentration within 10 days—you’ll be prepared for the AI-powered distraction flood that’s coming.
+**You can read _Find Your Focus_ in less than an hour** and master ultimate concentration within 10 days—you’ll be prepared for the AI-powered distraction flood that’s coming.
 
 [👉️ Get _Find Your Focus_ here](/find-your-focus-book)

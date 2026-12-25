@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/halfway-between-mvp-and-per
 tags: ["medium", "saent"]
 ---
 
-## #27 Halfway Between MVP and Perfection
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
@@ -23,14 +22,15 @@ There are a range of symptoms, but the most serious relate to constantly making 
 
 On the surface, it certainly looks like the diagnosis is dire: we’ve come down with the dreaded *Perfection Trap*. But as with most things that happen along the road to launching a startup, there’s more to it than meets the eye.
 
-**Good advice\**
-Though well-intentioned, advice like that article from the *Launch Clinic* can be a big mindf*ck when you’re trying to build a new company. Every author, consultant and other “influencer” will present a method, best practices or even laws on what to do and what not to do. *“Just follow these golden rules, and all will be well,”* is the adage.
+## Good advice
+
+Though well-intentioned, advice like that article from the *Launch Clinic* can be a big mindf\*ck when you’re trying to build a new company. Every author, consultant and other “influencer” will present a method, best practices or even laws on what to do and what not to do. *“Just follow these golden rules, and all will be well,”* is the adage.
 
 ![White Saent button casings, a bag of parts, and a bare circuit board on a test bench next to lab equipment](/images/medium/8d302e8057e6202d7520a9c5.jpg)
 
 Yet every truly successful entrepreneur, artist or other “accomplished” human being will also tell you that greatness can’t be achieved by doing things exactly the same way as everyone else. In other words, you’ll have to follow most of the rules, but break the right ones at the right times to be unique and truly successful.
 
-The *Perfection Trap* is one of those “golden rules,” and also an illustration of the mindf*ck at work. In Saent’s case, we certainly believe the condition is real, and it might seem we’re suffering from it. But another age old saying runs counter to it. It goes like this:
+The *Perfection Trap* is one of those “golden rules,” and also an illustration of the mindf\*ck at work. In Saent’s case, we certainly believe the condition is real, and it might seem we’re suffering from it. But another age old saying runs counter to it. It goes like this:
 
 > *“You never get a second chance to make a first impression.”*
 

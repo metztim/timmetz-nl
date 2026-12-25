@@ -12,7 +12,7 @@ We've kept some elements from Lifeline that our current users love but have [ret
 
 The demo takes you through the app's new onboarding and a simulation of your first Timer session. You can jump right in by clicking the button below. Your journey should be self-explanatory and **take between five to 10 minutes**.
 
-### [👉️ Start the demo](https://t.maze.co/100928792?source=saent-blog)
+[**👉️ Start the demo**](https://t.maze.co/100928792?source=saent-blog)
 
   
 We’ll first ask a few intake questions. Then you’ll dive into the demo, and afterward, we’ll pose some last questions about your experience. You can leave your comments and feedback anonymously or add your email address at the end if you like to stay in touch.

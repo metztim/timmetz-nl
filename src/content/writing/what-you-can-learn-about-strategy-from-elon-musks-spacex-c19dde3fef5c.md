@@ -7,13 +7,12 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/what-you-can-learn-about-st
 tags: ["medium", "saent"]
 ---
 
-## #19 What You Can Learn About Strategy From Elon Musk’s SpaceX
 
 *This series is about what I’m learning, observing and experiencing while building my startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
 ![Rocket lifting off from a coastal launch pad in a cloud of exhaust, seen across the water](/images/medium/b0e18a5be9d997ecb6440cee.jpg)
 
-It takes quite a bit of “strategy” to get this rocket to liftoff.
+*It takes quite a bit of “strategy” to get this rocket to liftoff.*
 
 When I mention strategy, terms like *vision*, *planning* and *pivot* might come to mind. You probably wouldn’t think of this:
 
@@ -29,7 +28,7 @@ That’s what Steve Jobs answered when he was asked about his strategy for *Appl
 
 ![Falcon rocket stage lying on its side in a SpaceX hangar, its engine nozzles in the foreground](/images/medium/25a0689e7557c4cb86cd9ed4.jpg)
 
-Elon Musk is in the space business with SpaceX in order to save the human race (I’m not kidding).
+*Elon Musk is in the space business with SpaceX in order to save the human race (I’m not kidding).*
 
 *SpaceX* makes *Tesla*, *Apple*, Steve Jobs and whatever most other people on this planet are doing look insignificant.
 
@@ -49,7 +48,7 @@ In these few sentences, I’ve explained you the why, what and how of *SpaceX*.
 
 ![Timeline in three phases: put things into space, cut the cost of space travel, colonize Mars with a million people](/images/medium/d218b4318f617e39b3e7e53f.webp)
 
-The SpaceX Business Plan visualised, courtesy of [Wait But Why](http://waitbutwhy.com/2015/08/how-and-why-spacex-will-colonize-mars.html).
+*The SpaceX Business Plan visualised, courtesy of [Wait But Why](http://waitbutwhy.com/2015/08/how-and-why-spacex-will-colonize-mars.html).*
 
 While reading the *Wait But Why* articles, the last thing on my mind was strategy. But once finished, something started to dawn on me: this is an amazing example of brilliant strategy hiding in plain sight.
 

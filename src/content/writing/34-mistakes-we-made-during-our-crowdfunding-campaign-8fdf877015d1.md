@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 ![Laptop showing Saent app screens with a friends leaderboard and a 2015 data analysis chart, next to the white Saent button](/images/medium/9bd9460b308de52459a79b14.webp)
 
-### **Our strategy summed up**
+## Our strategy summed up
 
 You can read the details of [our entire strategy](/writing/were-planning-to-raise-100k-on-indiegogo-heres-our-entire-strategy-38ef0d197b74) here, but this is the gist of it:
 
@@ -25,11 +25,11 @@ Part of this strategy was based on [a strategic partnership](/writing/why-we-cho
 
 If you think that’s a minor difference, then you have no idea how much work every single sale is (hint: it’s much harder than you think!). Converting double the amount of visitors from press mentions can make a huge difference in the final result.
 
-### **What really happened**
+## What really happened
 
 We were ultimately successful, but only in reaching a modified goal of $50,000 (down from $100k, more on that later). We made mistakes on all three of the above core pillars of our strategy. And then we made a whole bunch more. Let’s start from the beginning…
 
-**Pre-launch preparations\**
+### Pre-launch preparations
 The human mind is as flawed as it is miraculous. While we had a crystal clear strategy of needing 15,000+ email addresses upon launch, we somehow convinced ourselves having close to 10,000 would also be ok (mistake **#1**). To make matters worse, a large part of those email addresses were not really “opt-in;” they were imported from our personal networks (*LinkedIn* contacts, address books, business cards) (**#2**). This drove down the conversion rate below what a “normal” (opt-in) list would see.
 
 Why did we do this? Because I felt we needed to launch quickly to stay ahead of [competition](/writing/en-route-to-saenthood-6-fear-of-competition-ee429aa9600f) (**#3**).
@@ -54,7 +54,7 @@ While that’s the *why* of launching early, that doesn’t explain the *how*. H
 
 ![Saent button prototype on a wooden desk with its blue light ring glowing, next to a small square switch](/images/medium/3383aa38e331f799a119e8e0.jpg)
 
-**The launch\**
+### The launch
 A key component of convincing ourselves (and Indiegogo) to launch with fewer addresses had been Product Hunt. We enlisted one of the top 5 “Hunters” to post our product, which we believed would drive tons of traffic (nope, [this wasn’t a mistake](/writing/the-product-hunt-bounce-26d51f8ae1e)).
 
 Unfortunately, in the 24 hours before launch, we found out that Product Hunt had recently begun clamping down on crowdfunding campaigns (too many failed products and broken promises). They now would only accept very successful campaigns, and a select group of products they liked that offered a special deal to their community.
@@ -63,7 +63,7 @@ Luckily for us, they liked Saent and offered us the latter. The only problem? We
 
 Lastly, when it comes to our launch, we also stumbled a bit when it came to our domain names. We probably should have done a test (dry-run) of our launch or redirected the domains earlier (**#13**). Instead, we reconfigured them as the campaign went live and only found out 24 hours later *getsaent.com* wasn’t working properly.
 
-**The first week\**
+### The first week
 Regardless of the previously described mistakes, our campaign *seemed* off to a good start. From the email addresses we *did* have, we raised over $5,000 in a matter of hours. That’s the moment I went to bed (it was 2:30 am in Beijing by then). When I got up the next morning, I expected we would be at well over $10k, maybe even a lot more…
 
 When morning arrived in China the next day, we were at $6,500. With the words from Indiegogo still fresh on my mind (“you have the reach the 30–40% within a few days”), that was the first time it dawned on me we might not make the $100k. Nevertheless, we bravely marched on…
@@ -72,10 +72,10 @@ We thought we had more tricks up our sleeves; an owner of some *LinkedIn Groups*
 
 ![Curled blue Saent poster draped over an orange chair in a cafe with white metal stools](/images/medium/cfe89f75c681255fa72454fc.jpg)
 
-*The press outreach paradox\*
+#### The press outreach paradox
 Well, that needs some nuance. While we knew we shouldn’t activate the press until we hit 30–40% of our goal for higher conversions, it didn’t seem we had much choice at this point. Our campaign was falling flat and we had exhausted most of our early-campaign options to drive traffic. So while this clearly went against our own strategy, we could also not sit around and wait to hope our funding would miraculously climb upwards by itself.
 
-**The 2-week slump\**
+### The 2-week slump
 With some very good names ([Mashable](http://mashable.com/2015/07/08/saent-button/), [Newsweek](http://europe.newsweek.com/anti-distraction-button-seeks-increase-productivity-online-329971), [MSN](http://www.msn.com/en-us/news/offbeat/anti-distraction-button-seeks-to-increase-productivity-online/ar-AAcJ1TS) and others), the initial press articles were great for social proof. Unfortunately, they did less for sales than we had hoped (this is mistake **#9** we already mentioned earlier), though they did push us upwards incrementally. Luckily there was an unexpected source that propelled us forward a lot more than we had anticipated: the *Indiegogo* newsletter.
 
 On July 8th we got great news from Indiegogo: our campaign had been selected by their algorithm for one of their email updates. We had no idea what to expect, but it turned out their newsletter added an additional 6% to our contributions. They would repeat this again later in the campaign and their site also drove a lot more traffic than we had planned for; a staggering 28% of our entire funding came through Indiegogo itself!
@@ -84,7 +84,7 @@ While that’s great, it also implies a hypothetical mistake: we assumed we woul
 
 Since Indiegogo turned out to be a substantial source of our traffic, this implies Kickstarter *might* have been a better choice (**#17**). Of course many other factors are at play, and none of them can be tested and proved. But making the simple assumption Kickstarter’s crowd would have responded to our product with the same enthusiasm as Indiegogo’s and their traffic is indeed 2x to 3x more, we could have potentially raised $30k — $45k just from Kickstarter’s organic traffic and newsletter. That’s quite a difference.
 
-**Choices on proposition\**
+### Choices on proposition
 There were other choices we made which proved questionable as we went along. One was about our 12-month Premium software subscription.
 
 ![White Saent button seen from above, centered inside a hand-drawn square on paper](/images/medium/884787425ffdc15f86688484.webp)
@@ -93,14 +93,14 @@ We are sure that at one point or another, we’re going to charge for some eleme
 
 This ambiguity has probably cost us quite a bit of sales (**#18**). Based on anecdotal feedback we received via email during the campaign, some people are simply put off by any form of subscription. Others didn’t like the uncertainty around what the monthly commitment would entail after those 12 months of included Premium run out. More research prior to launch into possible subscription propositions could have provided us with a better converting package than what we currently had on offer.
 
-*Saent, The Brand\*
+#### Saent, The Brand
 We could have also done better on the branding side. While we always envisioned Saent as a productivity solution for creators (programmers, designers, entrepreneurs, writers), we somehow ended up [positioning the product](/writing/positioning-your-product-is-hard-99f6719a5aaf) as yet another tool for productivity geeks and freaks (**#19**).
 
 This also had ramifications for [our video](https://www.youtube.com/watch?v=wOgA2yK61iE): multiple backers and evaluators told us that a more professional voiceover would have made our company and product look more polished and trustworthy, while we chose to go “authentic;” I narrated the video in my Dutch-English accent myself (**#20**). Further, our video could also have been more creative and unique (**#21**), emphasizing the unique take we have on what productivity means and the target audience we’re after. Instead we went for a pretty straightforward structure and script.
 
 ![Teal Saent business cards and a white card for co-founder Russell Haines, with his phone number blurred](/images/medium/9edfd5a58bbf5b5ebaac2310.jpg)
 
-**Perception\**
+### Perception
 Since our campaign ran on *flexible funding*, the goal we set didn’t really matter; we would have to deliver to our backers one way or the other. A target of $100k was therefore pretty stupid (there’s no reason to sugarcoat it). Let me explain…
 
 While $100k might seem like a reasonable goal because most crowdfunding campaigns you hear about are very successful and bring in hundreds of thousands or even millions, nine out of ten campaigns actually end much, much lower than that. $100k is a tall feat and puts yourself at a disadvantage caused by perception:
@@ -110,7 +110,7 @@ While $100k might seem like a reasonable goal because most crowdfunding campaign
 
 The amount is the same, but the impression it gives is very different and perception is everything: if you’re closer to your goal, more people are willing to support your product and talk about it positively. Since we had to ship regardless of the outcome, picking a lower goal would have improved the perception (and hence conversion) people had of us early on in the campaign (**#22**).
 
-*Our perception of crowdfunding\*
+#### Our perception of crowdfunding
 Strange though it may sound, our own perception of the effects of crowdfunding were also wrong. While I only saw it as an opportunity to get early users and revenue (**#23**), it turned out to be an amazing marketing opportunity:
 
 - We got endorsements from influential authors and professors.
@@ -121,7 +121,7 @@ Strange though it may sound, our own perception of the effects of crowdfunding w
 
 So even if you don’t reach your goal, crowdfunding is a great mechanism to test your product’s proposition and appeal. Had we embraced this mindset from the start, we might have been better positioned to avoid some of the other mistakes we made (like setting our goal too high, launching too early and defaulting to “comfortable” product messaging).
 
-**Referrals and orders\**
+### Referrals and orders
 We banked and then tanked on referral campaigns several times:
 
 1. A pre-launch referral campaign using Kickofflabs.
@@ -142,12 +142,12 @@ There were several reasons why all these referral programs bombed:
 2. **Perfect messaging.** For people to *get* it, be excited about the incentives *and* start sharing with their networks, you have just a couple of seconds of their attention while they leave their email on your signup page. This means you need to spend weeks or even months crafting, testing and revising until you get every step of the process perfectly right.
 3. **Technical capabilities.** Both Kickofflabs and the Indiegogo platform had severe limitations when it came to allowing you to perfect the process. For example, Kickofflabs (understandably) works with templates, but by the time you have everything how you want it, you might as well have built the page yourself anyway (giving you more freedom). Similarly, Indiegogo doesn’t allow you to provide easy incentives to your backers (e.g. a $5 discount for three referrals) and instead requires them to jump through all kinds of hoops and complicated steps (which of course nobody does).
 
-*Large volume orders\*
+#### Large volume orders
 Did you notice our campaign perks of a thousand or more dollars? Well, we didn’t sell any of them. Turns out few people will turn up at a crowdfunding page and place an order for such an amount out of the blue (**#27**).
 
 We found out the way these larger packages usually get sold is by securing pledges for them in advance. This is a great strategy, since a few of those orders can really push things forward, especially when they’re added immediately at the beginning of the campaign (and hence improving the perception of your campaign being off to a great start).
 
-**There’s more where that came from\**
+### There’s more where that came from
 Those were the biggies, here a few other small ones:
 
 - We expected too much of Indiegogo’s A/B testing and analytics capabilities (**#28**).
@@ -159,7 +159,7 @@ Those were the biggies, here a few other small ones:
 
 ![Engineer typing on a laptop beside a second laptop showing a planning board, with three Saent button prototypes on the table](/images/medium/b2dfadefcfa23ab4fcbacf20.jpg)
 
-### **Conclusion**
+## Conclusion
 
 While this article focused on mistakes, our crowdfunding campaign was a tremendously positive experience for Saent. Sure, we had higher expectations initially and the result could have been better had we known all of the above in advance. But it was amazing to see people from all over the world engage with our product, and to receive tons of smart feedback and suggestions to make things *even* better.
 
@@ -173,7 +173,7 @@ The above is a lot to digest, we know, so here are the key takeaways from our cr
 
 Hopefully these learnings help and motivate you to launch a great crowdfunding campaign. It’s a thrilling experience and you’ll learn more in a month than you normally do in a year. Remember to enjoy the ride if you decide to take it, no matter the outcome!
 
-![](/images/medium/eb5381310d041c9fd24abc13.webp)
+---
 
 ## Ready to give Saent a try?
 

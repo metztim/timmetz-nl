@@ -81,7 +81,6 @@ Give it a try, and don’t hesitate to hit *Reply* if you have questions or run 
 👋 Till next time,  
 Tim
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
 
 [^1]: I wrote an article on the Animalz blog with a more in-depth explanation and tips for using Perplexity: [Goodbye Hallucinations, Hello AI Research: Advanced Tactics for Content Teams](https://www.animalz.co/blog/ai-content-research-tools-chatgpt-perplexity/). (It's focused on content marketing but should still give you some ideas on how to use Perplexity even if you're in another field.)
 

@@ -23,8 +23,8 @@ For this upcoming release, we only update the elements that form Lifeline's core
 In case you missed it, we permanently lowered Lifeline’s pricing a few weeks ago. From now on, existing and new subscribers can turn Pro at these updated prices:
 
 **Lifetime:** $99.99 (one-time payment)  
-‍**Annual:** $2.92 p/m ($34.99 paid annually)  
-‍**Monthly:** $4.95
+**Annual:** $2.92 p/m ($34.99 paid annually)  
+**Monthly:** $4.95
 
 If you're a subscriber, we'll charge you the new price on your next billing cycle. Please get in touch if you're on an annual plan and want a pro-rated refund based on the new price.
 

@@ -18,11 +18,11 @@ The supposed antidote to back-to-back meetings is scheduling 25 or 50-minute cal
 
 Except for those with big egos, executive assistants, or both, most of us let such meetings linger. With minutes left, you stammer something about a next meeting, find a way out eventually, and rush into your next appointment a bit late—despite that space for a break on the calendar.
 
-## **If you can't take time from a meeting's end, why not take from its beginning?**
+## If you can't take time from a meeting's end, why not take from its beginning?
 
 Microsoft’s research on breaks suggests a brilliant solution to ensure you take breaks between meetings (emphasis in **bold** mine):
 
-> _An individual or company might decide to start its meetings five minutes_ **_after_** _the hour or half-hour, so that 30-minute check ins drop to 25 minutes and hour-long conversations shorten to 55 minutes._**_‍_**
+> _An individual or company might decide to start its meetings five minutes_ **_after_** _the hour or half-hour, so that 30-minute check ins drop to 25 minutes and hour-long conversations shorten to 55 minutes._
 
 > **_That means a half-hour meeting that would have started at 11 a.m. will become a 25-minute meeting beginning at 11:05 a.m._**
 

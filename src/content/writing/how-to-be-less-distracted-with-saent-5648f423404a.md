@@ -87,7 +87,7 @@ With these four principles in mind, we arrive at Saent (pronounce “saint”). 
 
 This question led us to and through the four concepts we’ve explained above. We believe we’ve managed to capture those in the Saent product, a combination of hardware and software. Through many tests and iterations, we’ve ended up on these four functionalities.
 
-## **1. Stop distractions**
+### **1. Stop distractions**
 
 ![Finger pressing the top of the white Saent button](/images/medium/365d01da76598c72d391420e.webp)
 
@@ -97,7 +97,7 @@ When you hit the button to launch a focused work session, the Saent app locks yo
 
 Whenever you try to switch to an unproductive application, a friendly reminder will pop-up instead, recommending you to stay focused on your current task. Over time, Saent will learn your work patterns automatically and associate productive apps with specific tasks.
 
-## **2. Work in sprints**
+### **2. Work in sprints**
 
 ![Saent app window on a Mac desktop showing 6H of focused time in a ring against a 2 hour target](/images/medium/448e72cbed6819996a789404.jpg)
 
@@ -105,7 +105,7 @@ The Saent dashboard shows you data on previously completed sprints and how close
 
 Saent helps you to work in 30, 50 or 90 minute blocks. Clear reports on the length, time and frequency of your successful work sessions will provide insights into when you are naturally most productive and do your best work. In the future, Saent will optimize your break time based on previous work sessions, and recommend the optimal time to begin working again.
 
-## **3. Rewards good behavior**
+### **3. Rewards good behavior**
 
 ![Saent app leaderboard ranking friends by score, beside rings for longest time and average time this month](/images/medium/83ac2a8efe85245e0fd42524.jpg)
 
@@ -113,7 +113,7 @@ Saent allows you to create different leaderboards, so you can compare and compet
 
 Just like the Jawbone UP, Saent awards you points for each ten-minute block of focused work you’ve completed. This Saent score provides a window into your productivity and can be used to invite some peer pressure by competing with colleagues and/or friends.
 
-## **4. A physical device for on your desk**
+### **4. A physical device for on your desk**
 
 ![Saent button with a glowing blue light ring on a desk in front of a laptop](/images/medium/6efd477892df49912eb82ddc.webp)
 

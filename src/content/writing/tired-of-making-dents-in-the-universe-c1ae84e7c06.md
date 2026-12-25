@@ -53,15 +53,15 @@ Ambition is great, but we should also be prepared most of us will not be the nex
 
 — — —
 
-** As far as I can tell, this seems to be the original quote, which can be traced back to* [*this amazing 1985 Playboy interview*](http://allaboutstevejobs.com/sayings/stevejobsinterviews/playboy85.php) *with Steve Jobs, then 29 years old.*
+*\* As far as I can tell, this seems to be the original quote, which can be traced back to [this amazing 1985 Playboy interview](http://allaboutstevejobs.com/sayings/stevejobsinterviews/playboy85.php) with Steve Jobs, then 29 years old.*
 
-*** I found this quote in this great article titled* [*“Design culture is a frozen shithole”*](https://blog.colepeters.com/design-culture-is-frozen-shithole/) *by Cole Peters. The original quote by Sagmeister can be found in* [*this video for the FITC Conference*](https://vimeo.com/98368484)*.*
+*\*\* I found this quote in this great article titled [“Design culture is a frozen shithole”](https://blog.colepeters.com/design-culture-is-frozen-shithole/) by Cole Peters. The original quote by Sagmeister can be found in [this video for the FITC Conference](https://vimeo.com/98368484).*
 
-**** As Gladwell explains, in education this is defined as: “The Big Fish — Little Pond Effect: students who would be at the top of their class at a good school, could easily fall to the the bottom at a really good school and therefore consider themselves a failure.”*
+*\*\*\* As Gladwell explains, in education this is defined as: “The Big Fish — Little Pond Effect: students who would be at the top of their class at a good school, could easily fall to the the bottom at a really good school and therefore consider themselves a failure.”*
 
-***** This passage comes from an article titled “*[*Marketing Is The Price You Pay For Being Unremarkable*](https://www.danmartell.com/unremarkeable/)*”, written by Dan Martell.*
+*\*\*\*\* This passage comes from an article titled “[Marketing Is The Price You Pay For Being Unremarkable](https://www.danmartell.com/unremarkeable/)”, written by Dan Martell.*
 
-****** The full interview with Thiel can be found in this Washington Post article “*[*Peter Thiel on What Works at Work*](http://www.washingtonpost.com/blogs/on-leadership/wp/2014/10/10/peter-thiel-on-what-works-at-work/)*”.*
+*\*\*\*\*\* The full interview with Thiel can be found in this Washington Post article “[Peter Thiel on What Works at Work](http://www.washingtonpost.com/blogs/on-leadership/wp/2014/10/10/peter-thiel-on-what-works-at-work/)”.*
 
 **Other references**
 

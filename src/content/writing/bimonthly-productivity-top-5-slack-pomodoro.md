@@ -6,11 +6,15 @@ sourceName: "Saent"
 tags: ["saent","collaboration-communication-decision-making-pomodoro-technique-productivity"]
 ---
 
-_In the Bimonthly Productivity Top 5, I look back at the most important productivity hacks I’ve implemented in the past two months. This one covers March and April of 2015._In the past two months, I’ve had to pinch myself several times: _“Is this really happening?”._ We’ve gone from a half-finished idea to getting up to speed with hardware and software development, and, most importantly, being with a team of more than ten people. You’ll notice this change reflected in this Top 5, with more tools and tricks related to communication, collaboration and recruiting.
+_In the Bimonthly Productivity Top 5, I look back at the most important productivity hacks I’ve implemented in the past two months. This one covers March and April of 2015._
+
+In the past two months, I’ve had to pinch myself several times: _“Is this really happening?”._ We’ve gone from a half-finished idea to getting up to speed with hardware and software development, and, most importantly, being with a team of more than ten people. You’ll notice this change reflected in this Top 5, with more tools and tricks related to communication, collaboration and recruiting.
 
 ## 1\. Slack
 
-Without a doubt, [this communication tool](http://slack.com) has made the biggest impact over the past weeks (it’s not valued [in the billions](https://growthhackers.com/companies/slack-fastest-growing-b2b-saas-business-ever/) for nothing). At first sight, it seems like merely an Instant Messaging app for teams, but there’s more to it than that...Well, to be honest, it _is_ just an Instant Messaging tool, but it is the setup and flow that makes the difference. The on boarding process is smooth and easy. The search function is powerful. You can throw in any file type or link you like. For a [distributed team like ours](http://pajamas.io/tim-metz-saent/), having a virtual meeting place is essential. Your team can have conversations around certain topics (or files) within designated channels, but others from different areas of expertise can jump in when they like. This fits well with our aim to be as transparent as possible. Some words of warning though: if you don’t tame your notification settings Slack can become a big distraction. I’m even considering deleting the mobile app from my phone completely. [Here](https://www.evernote.com/l/AjcZ5tP0fY5PJp10qbZYVSNg1iR_69-r-Jw) are our internal Slack guidelines for your reference.
+Without a doubt, [this communication tool](http://slack.com) has made the biggest impact over the past weeks (it’s not valued [in the billions](https://growthhackers.com/companies/slack-fastest-growing-b2b-saas-business-ever/) for nothing). At first sight, it seems like merely an Instant Messaging app for teams, but there’s more to it than that...
+
+Well, to be honest, it _is_ just an Instant Messaging tool, but it is the setup and flow that makes the difference. The on boarding process is smooth and easy. The search function is powerful. You can throw in any file type or link you like. For a [distributed team like ours](http://pajamas.io/tim-metz-saent/), having a virtual meeting place is essential. Your team can have conversations around certain topics (or files) within designated channels, but others from different areas of expertise can jump in when they like. This fits well with our aim to be as transparent as possible. Some words of warning though: if you don’t tame your notification settings Slack can become a big distraction. I’m even considering deleting the mobile app from my phone completely. [Here](https://www.evernote.com/l/AjcZ5tP0fY5PJp10qbZYVSNg1iR_69-r-Jw) are our internal Slack guidelines for your reference.
 
 ## 2\. Return of the Pomodoro
 
@@ -18,7 +22,9 @@ Over the past six months, I’ve been a big fan of the so-called Ultradian work 
 
 ## 3\. Growthhackers.com job listing
 
-Arguably, this is not a “traditional” productivity hack. But it brought us great people and lots of attention, which indirectly affects the companies’ and my own productivity, so I’m listing it here anyway :)As a startup, you’re usually tossing and turning over every dollar. Placing a job ad for $150 on [Growthhackers.com](http://growthhackers.com) with unknown results was therefore a bit of a risk. Boy, am I happy we did it. Not only did we find two amazing people through that ad, we also got press coverage and many more people writing in, who are now checking out our site and product. It has changed my perspective on job ads from merely finding the right person to fill our vacancy, to being a great marketing tool as well.
+Arguably, this is not a “traditional” productivity hack. But it brought us great people and lots of attention, which indirectly affects the companies’ and my own productivity, so I’m listing it here anyway :)
+
+As a startup, you’re usually tossing and turning over every dollar. Placing a job ad for $150 on [Growthhackers.com](http://growthhackers.com) with unknown results was therefore a bit of a risk. Boy, am I happy we did it. Not only did we find two amazing people through that ad, we also got press coverage and many more people writing in, who are now checking out our site and product. It has changed my perspective on job ads from merely finding the right person to fill our vacancy, to being a great marketing tool as well.
 
 ## 4\. 15Five
 

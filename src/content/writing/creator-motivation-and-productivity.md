@@ -36,7 +36,9 @@ Two things happened on the same day that inspired this article.
 
 First, Gareth Davies, Content Lead at [Parabol](https://parabol.co/), shared [this post and image on LinkedIn](https://www.linkedin.com/posts/garethadavies_when-someone-gives-parabol-a-g2-review-i-activity-7040067657311612929-Ek_H):
 
-> When someone gives Parabol a G2 review, I can confirm it means so much! It gets routed through a public channel so we can all see it. It helps us build credibility externally and it boosts morale internally.If there’s a tool out there you love, and it’s built by a small team, a 5 minute review can go a really long way! And it doesn’t cost you a penny.
+> When someone gives Parabol a G2 review, I can confirm it means so much! It gets routed through a public channel so we can all see it. It helps us build credibility externally and it boosts morale internally.
+>
+> If there’s a tool out there you love, and it’s built by a small team, a 5 minute review can go a really long way! And it doesn’t cost you a penny.
 
 ![Receipt listing six free ways to support small businesses, from writing a positive review to joining their newsletter](/images/saent/creator-motivation-and-productivity/64168c7ecb496d7f5897ef67_the-rise-of-AI.webp)
 

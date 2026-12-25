@@ -8,11 +8,9 @@ tags: ["saent"]
 
 It’s been a while, but we’re back with [Lifeline update 1.6.8](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8) to boost your productivity and give you even more control over your time. Here’s what's new, in video and text.
 
-‍
 
 <iframe src="//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.loom.com%2Fembed%2Fa29f529e87d746c78289d10a1136ae87&amp;display_name=Loom&amp;url=https%3A%2F%2Fwww.loom.com%2Fshare%2Fa29f529e87d746c78289d10a1136ae87%3Fsid%3Deda7f214-b3bd-4bbf-88d2-2a01d599431e&amp;image=https%3A%2F%2Fcdn.loom.com%2Fsessions%2Fthumbnails%2Fa29f529e87d746c78289d10a1136ae87-38756a49dcefca72.gif&amp;key=96f1f04c5f4143bcb0f2e68c87d65feb&amp;type=text%2Fhtml&amp;schema=loom" title="What's New in Lifeline 1.6.8 🍅" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
 
-‍
 
 ## 🍅 Get tomatoes for manually added sessions
 

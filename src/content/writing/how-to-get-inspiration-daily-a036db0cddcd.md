@@ -13,14 +13,14 @@ Slogging through a menial job doesn’t require inspiration. For that you need g
 
 You need to have a vision of where you want to go, of what you want to create. Sometimes this seems to arrive naturally in the brain, at other times you need to go look for it somewhere else.
 
-**Daily inspiration posts\**
+## Daily inspiration posts
 I started sharing doses of daily inspiration on my social media accounts at the beginning of this year. They might inspire others, but the practice also forces me to go look for it on a daily basis: to browse through my notes from [books I’ve been reading](https://medium.com/just-finished), and to go through my ever-growing collection of quotes in Evernote.
 
-[Embedded media](https://www.youtube.com/embed/lgvxjwD81bA?feature=oembed)
+<iframe src="https://www.youtube.com/embed/lgvxjwD81bA" title="Daily Inspiration Posts (vlog #17)" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
 
 It’s proven a wonderful habit so far. It’s indeed sparking my own inspiration as I search for something to post every day. But it also connects with others and helps start conversations with both strangers and old friends I would have otherwise not had.
 
-**The Top Five\**
+## The Top Five
 Below you’ll find the five posts that got the most responses since the beginning of this year:
 
 > “If you are depressed, you are living in the past. If you are anxious, you are living in the future. If you are at peace, you are living in the present.” — Laozi (老子)
@@ -41,7 +41,7 @@ Below you’ll find the five posts that got the most responses since the beginni
 
 > “In matters of style, swim with the current; in matters of principle, stand like a rock.” — Thomas Jefferson
 
-**My personal favorites\**
+## My personal favorites
 These didn’t get as many response on my social accounts, but I found these two especially inspiring myself:
 
 > “It isn’t the mountain ahead that wears you out — it’s the grain of sand in your shoe.” [http://buff.ly/2kgQdak](http://buff.ly/2kgQdak)

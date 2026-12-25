@@ -6,7 +6,7 @@ sourceName: "Saent"
 tags: ["saent","change-habits-lifestyle-planning-pomodoro-technique-productivity-self-improvement-work-rhythm"]
 ---
 
-When Michael Phelps woke up at 6:30 am on August 13th of 2008, he wasn’t in his own home. In fact, he was far from it, as he was rising to a new day in the Olympic Village in Beijing. Yet everything he did from the moment his alarm clock went off, followed an exact pattern he had been practicing for months.<At 7 am sharp he was eating his regular breakfast, 8 am marked the start of his usual stretching regime. By 9:56 am, he stood behind his starting block, exactly four minutes before the race of that day would start. All exactly as planned; Phelps followed a carefully structured daily routine.
+When Michael Phelps woke up at 6:30 am on August 13th of 2008, he wasn’t in his own home. In fact, he was far from it, as he was rising to a new day in the Olympic Village in Beijing. Yet everything he did from the moment his alarm clock went off, followed an exact pattern he had been practicing for months. At 7 am sharp he was eating his regular breakfast, 8 am marked the start of his usual stretching regime. By 9:56 am, he stood behind his starting block, exactly four minutes before the race of that day would start. All exactly as planned; Phelps followed a carefully structured daily routine.
 
 ## Taking my show on the road
 

@@ -8,7 +8,7 @@ tags: ["saent"]
 
 Lifeline 1.9 is live in [the App Store](https://apps.apple.com/app/saent-lifeline/id1492352560). Below is what's new, plus everything from 1.8.1 and 1.8.2, which shipped quietly over the past weeks.
 
-### The Sign Off Challenge
+## The Sign Off Challenge
 
 Ever meant to stop work at 6 o'clock but ended up shutting things down at 9? The Sign Off Challenge is here to fix that.
 
@@ -18,19 +18,19 @@ The lock survives restart and sleep. It stays in place until your configured rel
 
 Turn on the morning prompt in _Preferences > Sign off_, or set today's stop time from the menu bar tray.
 
-### Phone notifications and quicker editing (1.8.1)
+## Phone notifications and quicker editing (1.8.1)
 
 1.8.1 added push notifications to your phone when your break ends, via the free ntfy service. You'll find it in _Preferences > Integrations_.
 
 The same release also made activity segments click-to-edit (no more right-clicking to fix a session label) and added four new AppleScript commands: edit, add, and delete activities programmatically.
 
-### Privacy controls and a reliability overhaul (1.8.2)
+## Privacy controls and a reliability overhaul (1.8.2)
 
 1.8.2 brought a new Privacy pane in Preferences with three controls: an analytics opt-out toggle, a button to clear your activity history, and a reset for your anonymous ID.
 
 The Activity Log also became fully editable, so you can adjust time boundaries or delete rows directly. Behind the scenes, we replaced a long-unmaintained timer library with a thinner native wrapper across the codebase. Less code, fewer surprises.
 
-### How to update
+## How to update
 
 Lifeline 1.9 is a free update. We'd love to hear how the Sign Off Challenge is working for you. Send [an email](mailto:support@saent.com) or find us on [LinkedIn](https://www.linkedin.com/company/saent), and let us know your thoughts, ideas, or any questions.
 

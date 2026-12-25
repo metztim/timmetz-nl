@@ -38,7 +38,7 @@ These are Lifeline’s most important Pro features:
 
 ![App Store rating of 4.8 out of 5 from 65 ratings, 58 of them five stars](/images/saent/lifeline-new-pricing/63dcc923136d700fcf1a5f41_ratings.webp)
 
-#### User testimonials
+### User testimonials
 
 "This app is the perfect tool for my workflow! The subtle progress bar on the screen keeps me ontrack during sessions, and asking if you want to pause when you seem inactive is so helpful."
 
@@ -68,10 +68,10 @@ We'll charge you the new price on your next billing cycle. Please get in touch i
 
 We don’t want to punish you with a higher price for being an early supporter! Please get in touch, and we’ll happily refund the difference between the old and the new price.
 
-### **How can I upgrade to Lifeline Pro?**
+### How can I upgrade to Lifeline Pro?
 
 Choose _Upgrade_ from the taskbar dropdown menu in the free version, then select _Buy_. You have the option to take a 14-day free trial.
 
-**How does the 14-day free trial option work?**
+### How does the 14-day free trial option work?
 
 If you're on the free plan, you can start a 14-day free trial simply by going to _Preferences > Upgrade_ and choosing the "Start 14-day free trial" button. After 14 days, Apple will charge the credit card it has on file for you.

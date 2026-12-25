@@ -11,7 +11,7 @@ tags: ["medium", "saent"]
 
 ![Overhead view of a desk strewn with wires, breadboards, tools, tape, component boxes, and a white button prototype](/images/medium/b24368ad36763dbe90e3587f.jpg)
 
-Typical hardware startup desk.
+*Typical hardware startup desk.*
 
 “I want to build a productivity button,” I told Russell in our first meeting to discuss [SANNT](/writing/en-route-to-saenthood-4-the-damn-name-fb4ec3871fb0). Luckily back then, I had no idea what I was talking about.
 
@@ -29,9 +29,9 @@ To give you an impression of what little clue I had, here are some guidelines, s
 
 I guess this passage from *“*[*Hardware by the Numbers*](https://medium.com/@BoltVC/hardware-by-the-numbers-part-1-team-prototyping-b225a33f55bf)*”* sums it up best:
 
-### **“**Contrary to popular belief, manufacturing is not that hard if you know what you’re doing. **However, if you’ve never done it before, it’s pretty much impossible.”**
+> “Contrary to popular belief, manufacturing is not that hard if you know what you’re doing. **However, if you’ve never done it before, it’s pretty much impossible.”**
 
-Thank God I wasn’t aware of all this when I had that first meeting with Russell; I would have probably given up on the spot. But *fortune favours the brave** and it turned out we had some things going for us:
+Thank God I wasn’t aware of all this when I had that first meeting with Russell; I would have probably given up on the spot. But *fortune favours the brave*\* and it turned out we had some things going for us:
 
 - Russell was much more experienced in all this stuff than I knew at the time.
 - Even though we’re here in China because, well, that’s where we were already living, it turned out to be the best place to be for a hardware startup.

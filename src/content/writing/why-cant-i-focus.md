@@ -130,7 +130,7 @@ Our Find Your Focus participants shared a wealth of reading and viewing material
 -   [**What the Noting Technique is, and how to take advantage of it**](https://www.headspace.com/articles/noting-technique-take-advantage) (**meditation** - Headspace blog)
 -   [**Mental Fitness Video 20 - Practicing PQ Reps To Build Self Command**](https://www.youtube.com/watch?v=01RIuw6-qIY) (**brain-building** - YouTube video)
 
-# A 10-day path to ultimate concentration
+## A 10-day path to ultimate concentration
 
 Focus is essential for getting things done and doing them well. But even a little concentration can seem unachievable in the age of smartphones, social media, and endless to-do lists.  
   

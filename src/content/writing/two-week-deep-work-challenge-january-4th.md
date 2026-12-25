@@ -15,11 +15,12 @@ Our first program is a two-week Deep Work Challenge starting January 4th, 2021.
 
 [Register for Challenge notifications](https://challenges.saent.com)
 
-# Deep Work
+## Deep Work
 
-_"Professional activities performed in a state of distraction-free concentration that push your cognitive capabilities to their limit. These efforts create new value, improve your skill, and are hard to replicate."_ 
+> _"Professional activities performed in a state of distraction-free concentration that push your cognitive capabilities to their limit. These efforts create new value, improve your skill, and are hard to replicate."_
+>
 
-> Cal Newport, in his book, [Deep Work](https://medium.com/just-finished/deep-work-33db8bf14cdd)
+> \- Cal Newport, in his book, [Deep Work](https://medium.com/just-finished/deep-work-33db8bf14cdd)
 
 **At the start of every workday during this Challenge, you aim to hit 90 minutes of uninterrupted concentration on one task or project.**
 
@@ -29,11 +30,11 @@ If you're new to deep work, this is not easy. In this case, you try to get as cl
 
 Your coach and peers will be there along on the journey with you. They'll answer your questions and share their experiences and tips.
 
-# The program
+## The program
 
 Here's an overview of all the elements that make up the Deep Work Challenge.
 
-## Challenge details
+### Challenge details
 
 -   Difficulty: intermediate
 -   Coach: Tim Metz
@@ -41,7 +42,7 @@ Here's an overview of all the elements that make up the Deep Work Challenge.
 -   Registration closes: Sunday, January 3rd, 5 pm EST
 -   **Cost: free**
 
-## Schedule
+### Schedule
 
 Saent Challenges are cohort-based and start on the first Monday of every month. Here's what you can expect for this two-week Deep Work Challenge:
 
@@ -56,13 +57,13 @@ Throughout the Challenge you'll receive a handful of emails with guidance and pr
 
 During reflection week, you're encouraged to write out or record your learnings and share them with your coach and peers.
 
-## Your coach
+### Your coach
 
 Tim Metz, cofounder of Saent, is your coach for this Challenge. As the creator of Lifeline and the Saent Button, he knows a thing or five about Deep Work. Friends and coworkers regularly describe him as the most organized and productive person they've ever met.
 
 As with all Saent Challenges, your coach actively participates and shares his performance and experience throughout the program.
 
-## Required tools
+### Required tools
 
 This Deep Work Challenge requires only a few tools:
 
@@ -73,7 +74,7 @@ This Deep Work Challenge requires only a few tools:
 -   Slack to stay in touch with your coach and peers asynchronously (optional)
 -   [Saent Lifeline](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8) (optional).
 
-# Benefits
+## Benefits
 
 Joining this first Saent Challenge of 2021 is a great way to start the year and build a foundational productivity skill, the ability to do Deep Work.
 

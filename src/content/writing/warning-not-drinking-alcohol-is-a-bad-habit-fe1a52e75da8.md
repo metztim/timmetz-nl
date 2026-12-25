@@ -15,7 +15,7 @@ tags: ["medium"]
 
 *“I don’t drink.”\
 “As in, nothing? You’re on holidays!”\
-“Nah, as in nothing.”\*
+“Nah, as in nothing.”*\
 I get a troubled look from the Dutch hotel manager.\
 “*But I used to drink a lot,”* I add.\
 An understanding smile returns to his face.

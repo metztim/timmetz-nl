@@ -7,8 +7,8 @@ tags: ["saent"]
 mediumUrl: "https://medium.com/just-finished/flow-book-review-5990dd8b8ab7"
 ---
 
-_The Psychology of Optimal Experience  
-_Author: Mihaly Csikszentmihalyi
+_The Psychology of Optimal Experience_  
+Author: Mihaly Csikszentmihalyi
 
 This title is a classic. Widely popular in everything from business to sports, the concept of _flow_ stems directly from this book and the research on which it is based. Yet until recently I never read it. I felt I already understood the concept, because I had heard so much about it in other places. It never occurred to me to go to the original source, which anyway seemed like a dry research paper. Boy was I wrong.
 
@@ -28,11 +28,11 @@ So what does it come down to? On the one hand, happiness is not a destination wh
 
 On the other hand, it depends on _how_ we engage in activities, and this is where flow enters the scene: the research shows surprisingly few moments of happiness occur when we’re idle. While engaged in work, in creating something, in pursuit of some kind of goal, stretching our abilities to their limits, those are the moments when most of us experience true happiness. This is when we’re in a state of flow.
 
-Paradoxically, this means we often feel happier when working than when engaged in what most people consider leisure time: watching TV, getting drunk, lying on a beach for a week. Flow provides a solution: when the principles are understood, many activities can be turned into rewarding experiences that contribute to our happiness, and who would say no to that?[**‍**](/writing/flow-mihaly-csikszentmihalyi-book-review-summary)‍
+Paradoxically, this means we often feel happier when working than when engaged in what most people consider leisure time: watching TV, getting drunk, lying on a beach for a week. Flow provides a solution: when the principles are understood, many activities can be turned into rewarding experiences that contribute to our happiness, and who would say no to that?
 
 **⭐️ Rating: 4/5**
 
-[View or buy Flow **\-** _The Psychology of Optimal Experience_ on Amazon](http://amzn.to/2it3Ejd)
+[View or buy Flow - _The Psychology of Optimal Experience_ on Amazon](http://amzn.to/2it3Ejd)
 
 ### More articles on flow, focus, and productivity
 

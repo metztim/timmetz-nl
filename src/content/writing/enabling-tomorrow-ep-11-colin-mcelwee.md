@@ -21,13 +21,13 @@ Tim Metz chats with Colin McElwee, co-founder of [Worldreader](https://www.world
 
 [**Subscribe to our YouTube channel**](http://www.youtube.com/channel/UCseXACn7lCZfkFFNkHkUqZw?sub_confirmation=1) to catch all future episodes.
 
-### More on Colin
+## More on Colin
 
 As co-founder of Worldreader, Colin McElwee focuses on developing and growing key partnerships, putting to good use his for-profit and nonprofit experience across the globe. Prior to co-founding Worldreader, Colin was the first director of marketing at ESADE Business School in Barcelona, where he helped establish the school’s reputation as a world-class business education provider. Prior to that, he started his career as an economist for several Brussels-based lobbies to the European Commission and later worked in global marketing in the consumer goods sector for Scottish & Newcastle PLC. Colin has a degree in economics from the University of Manchester and an MBA from ESADE Business School. In 2016, Colin was nominated as one of the Social Entrepreneurs of the Year by the Schwab Foundation of the WEF.
 
 [Follow Colin on Twitter](https://twitter.com/ColinMcElwee)
 
-### Other show details
+## Other show details
 
 Host: Tim Metz — Marketing Director KaiOS  
 Recording date: 28th of August 2020

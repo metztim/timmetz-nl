@@ -23,11 +23,11 @@ Akhtar shares his experience leading digital inclusion programs, including at Mi
 
 [**Subscribe to our YouTube channel**](http://www.youtube.com/channel/UCseXACn7lCZfkFFNkHkUqZw?sub_confirmation=1) to catch all future episodes.
 
-### More on Akhtar
+## More on Akhtar
 
 Dr. Akhtar Badshah is a Distinguished Practitioner at the University of Washington at the [Evans School of Public Policy & Governance](https://www.washington.edu/faculty/schools-colleges-campuses/public-policy-governance/) and a faculty advisor at the [START Center](https://www.washington.edu/research/research-centers/start-center/) Department of Global Health. He’s a seasoned executive with over 30 years of experience in international development, having managed a corporate philanthropic program and co-founded a global nonprofit for social enterprise. Dr. Badshah led Microsoft’s philanthropic efforts for ten years, where he administered the company’s community investment and employee contributions. He was instrumental in launching both Unlimited Potential and Youth Spark—the company’s focus to bring digital technology to the underserved communities and youth all over the world. His forthcoming book is titled [Purpose Mindset: How Microsoft Inspires its Employees and Alumni to Change the World](https://www.amazon.com/Purpose-Mindset-Microsoft-Inspires-Employees-ebook/dp/B085XN7L8N/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1599247510&sr=8-2). Dr. Badshah serves on the boards of Microsoft Alumni Network, Global Washington (Chair) and The Indus Entrepreneurs, Seattle. He is an accomplished artist, a doctoral graduate of the Massachusetts Institute of Technology, and an active philanthropist.
 
-### Other show details
+## Other show details
 
 Host: Tim Metz — Marketing Director KaiOS  
 Recording date: 4th of September 2020

@@ -15,7 +15,7 @@ Often, doing what’s right in the long-term is difficult in the short-term. Thi
 
 We’ve recently come up against such a decision with Saent.
 
-## **If it ain’t broke, why fix it?**
+## If it ain’t broke, why fix it?
 
 The beta testing of our software with a handful of Indiegogo backers largely triggered positive responses. On the whole, people liked how the software worked and reported that it was helpful and useful. Naturally some issues occurred, and we knew there were aspects we had to fine-tune, yet after a few weeks of watching usage metrics go up, use of Saent suddenly stalled. What was going on? Why were people excitedly using Saent for a few weeks, and then dropping off?
 
@@ -25,7 +25,7 @@ As we dug into this issue, we realized the UI (user interface) was the problem. 
 
 The interface had been designed in the first half of 2015, worlds away from where we are now. Our vision for the product has changed quite a bit, both based on the insights we gained during [the crowdfunding campaign](https://medium.com/en-route-to-saenthood/34-mistakes-we-made-during-our-crowdfunding-campaign-8fdf877015d1#.pndkvq1ey), as well as from user testing over the past months. In addition, we never felt the UI was *as* unique as the overall [brand and device](http://saent.com) itself. It wasn’t *bad*, but it was just another software interface.
 
-## **How to fix things**
+## How to fix things
 
 Initially we considered sticking with the existing UI, but making some big and bold changes within that framework. But as we thought about it, we arrived at the inevitable: better to redo the entire interface.
 
@@ -41,7 +41,7 @@ It goes without saying, delays suck and should be avoided as much as possible. B
 
 As we were developing, testing and improving our product over the course of 2015, we started thinking of Saent as a person, a friend, if you will. Someone who speaks to you in the first person and helps you through your day. Sometimes by being tough, often helpful, and of course personal, informal and at times, funny.
 
-## **Hi, I’m Saent!**
+## Hi, I’m Saent!
 
 We started incorporating this tone of voice into parts of the software, and people liked it. Unfortunately, our original UI was not created with this in mind, so it ended up looking something like this:
 
@@ -70,7 +70,7 @@ The Leaderboard is an aspect of Saent that people like, but many also found it o
 
 We had to find a better way.
 
-## **The Saent Interaction Engine**
+## The Saent Interaction Engine
 
 As all of these ideas floated around our heads over weeks and months, we began thinking about a “contextual” dashboard; instead of a bunch of fixed elements, as shown below, what if the dashboard items changed based on the time of day, the activity in your previous session, your personal work habits, and so on? This was our driving thought when we came out of the first “UI redesign brainstorm.”
 
@@ -104,7 +104,7 @@ The options you’re presented with on the right are not fixed, nor do they show
 
 As we started exploring and taking this further, we realized there are many more advantages to such a simple, yet powerful text-based interface. Here are a handful of examples…
 
-## **1. Changing your session length**
+## 1. Changing your session length
 
 With the original interface, here are the steps required to start a session with a new session length instead of your default (something which turned out to happen often):
 
@@ -124,7 +124,7 @@ In addition, the new interface now allows Saent to intelligently suggest you to 
 
 ![Red banner for a failed fifth session, with Saent suggesting shorter sessions and options to switch to 40 or 30 minutes](/images/medium/0975cb204971601a7a0eda74.webp)
 
-## **2. Getting help or giving feedback**
+## 2. Getting help or giving feedback
 
 In case you need help on a certain aspect of the app, our former UI would cater to this just like most desktop applications do, with a help menu:
 
@@ -144,7 +144,7 @@ It’s also much easier for Saent to learn by asking for feedback on almost anyt
 
 The additional touch points between users and Saent like the one above will allow Saent to learn more about how you work and help you to work smarter and be more productive.
 
-## **3. Installing an integration**
+## 3. Installing an integration
 
 In the near future, we’ll also start adding integrations with other (productivity) applications: Saent might award you extra points for completing specific functions within another app. Your status in your favorite communication tool might go to “busy” when you’re in a session. Maybe Saent will remind you what you need to get done today based on your to-do list in a task management app.
 
@@ -156,7 +156,7 @@ Here’s an example of what an integration could look like in our new UI.
 
 Now integrations with other apps can truly be baked into the Saent experience, which creates smoother, more efficient workflows and adds value to both Saent and to the other apps you already use.
 
-## **4. What to do during a break**
+## 4. What to do during a break
 
 Right from the very first concept of Saent (back when it [was called SANE](https://medium.com/en-route-to-saenthood/en-route-to-saenthood-4-the-damn-name-fb4ec3871fb0#.tdqw1t8wv)…) , the idea was not only to focus on, well, focus. The concept also touched on what to do during your oh so important breaks. Help you refuel? Find inspiration? Properly relax?
 
@@ -178,7 +178,7 @@ We can offer two great options here. One is to take an offline break, away from 
 
 Alternatively, you can ask Saent to inspire you during your break. This will lead you to our curated content section, where you will find tons of useful content on productivity, work/life balance and other interesting topics. This section is hand-curated by [our in-house librarian](https://medium.com/en-route-to-saenthood/how-we-plan-to-put-a-librarian-to-work-at-our-tech-startup-e06fbc5fab3a#.z1hol6440)!
 
-## **WHEN?**
+## WHEN?
 
 We hope by now you only have one burning question left: *WHEN?* When can I try the new Saent?
 

@@ -35,11 +35,12 @@ Three main issues emerged from the tests we did with our conversational UI conce
 
 With these things in mind, Motel got to work. Here’s a detailed video walkthrough of what they’ve come up with…
 
-[Embedded media](https://www.youtube.com/embed/FUpVBHbBXrc?feature=oembed)
+<iframe src="https://www.youtube.com/embed/FUpVBHbBXrc" title="Video walkthrough of the Saent interface design" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
 
 This walkthrough uses static screenshots created from the Illustrator files of the UI design elements Motel built. These designs are not yet active in the Saent app, but are being implemented now and will be in the version of the application we deliver with the device in mid-to-late April.
 
-**Min to max as required\**
+## Min to max as required
+
 Perhaps the most important underlying idea is that the Saent application now takes up as little space and attention as possible. But as you interact with Saent and clearly show an interest to dive deeper, the application literally grows on you:
 
 ![Three Mac desktops: no Saent bar, a one-row bar showing 20 minutes into a goal, and a two-row Nice session bar](/images/medium/71d4b455af77493f5f5eeba0.webp)
@@ -52,7 +53,8 @@ This idea also applies to conversations: the default is for them to take place i
 
 Here’s how a conversation with Benjamin Franklin might unfold, to turn on the “work like Ben Franklin” option.
 
-**Smarts and speed\**
+## Smarts and speed
+
 Many of our testers tend to jump from one session to the next, with an occasional *no-screen-time* break in between. So these options are now accessible immediately after each session:
 
 ![Saent bar saying That was a bit short, with buttons for What else can you do, Take a break, and Start a new session](/images/medium/cfa45ec175370e38472d4f79.webp)
@@ -63,7 +65,8 @@ Other things that Saent can do for you don’t get in your way, but are still qu
 
 When Saent gives you a Challenge, there’s always detailed background info available in the “fold out” about why you’re getting this particular Challenge.
 
-**Shortcuts and your Saent device\**
+## Shortcuts and your Saent device
+
 To further speed up the experience for power-users, we have added keyboard shortcuts:
 
 ![Saent bar with arrow key icons and the hint Use your arrow keys and type to get to work faster](/images/medium/b4e1036a747df0065978c8f1.webp)
@@ -76,7 +79,8 @@ Where things really get interesting though, is for those who [buy our hardware d
 
 Instead of using the keyboard, owners of the Saent device can tap different areas on the device for an even smoother and faster Saent experience!
 
-**What’s more?\**
+## What’s more?
+
 Lots!
 
 Launch your session and Saent retreats to a slim progress bar at the top that shows your session progress:
@@ -105,7 +109,8 @@ Get ready for… a calming break!
 
 There is still more: we will be adding the Saent score (including Leaderboards) and Challenges in the final public version that comes out late April.
 
-**Coming soon to a computer near you!\**
+## Coming soon to a computer near you!
+
 Over the next few weeks, we’re providing early access to all our crowdfunding backers as we implement this new UI. Then in the second half of April Saent devices will start arriving to our crowdfunding backers (hint: [you can still order yours](http://saent.com) at the reduced price of $45 until 1st of April, including 12 months of Premium software subscription).
 
 *If you enjoyed this article, it would be great if you can helps us spread the word about Saent by hitting the little heart icon below. Thanks in advance for your help!*

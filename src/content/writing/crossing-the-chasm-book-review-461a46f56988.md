@@ -31,7 +31,7 @@ For those in management, marketing and sales at b2b tech companies this book is 
 
 This quote exemplifies how Moore makes very specific and useful breakdowns of the different market segments and the persons who represent and operate in these segments. These observations teach you what matters to them and, most importantly, how to sell them your product.
 
-&gt; [**Crossing the Chasm**](http://amzn.to/24skW6D)
+[**Crossing the Chasm**](http://amzn.to/24skW6D)
 
 Goes well with: [Positioning: The Battle for Your Mind](http://amzn.to/1WhNWsF). While *Crossing the Chasm* is mainly about sales strategy, it also touches on how to position your products in the mind of your customer. The classic *Positioning* is therefore a great complement to this book, to get a better understanding of the workings and origins of the art of positioning.
 

@@ -57,7 +57,6 @@ If you had to cut the outline by {insert percentage}%, how would you do it?
 
 ------------------------------------------------------------------------
 
-------------------------------------------------------------------------
 
 ### **Example**
 
@@ -122,8 +121,8 @@ Please create a high-level outline for an article using the provided information
 >
 > *V. Benefits of Effective Time-Management  
 > A. Time-management benefits  
-> B. Improved work-life balance  
-> *
+> B. Improved work-life balance*
+> 
 >
 > *C. Increased productivity and efficiency*
 >
@@ -198,7 +197,6 @@ Please rephrase the headings (H1, H2s, H3s) in the following outline. Please do 
 
 ------------------------------------------------------------------------
 
-------------------------------------------------------------------------
 
 ### Example
 
@@ -361,7 +359,6 @@ OUTLINE EXAMPLE 3
 
 ------------------------------------------------------------------------
 
-------------------------------------------------------------------------
 
 ##### 🤖 AI log
 
@@ -373,7 +370,6 @@ OUTLINE EXAMPLE 3
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 28 March 2023.
 
-***💡 Getting too many emails from us?** Click “Unsubscribe” at the bottom of this message and select “turn off emails” for Prompts. You’ll then only receive one email per week, which includes an overview of the prompts published that week.*
 
 ------------------------------------------------------------------------
 
@@ -422,7 +418,6 @@ AI provides output you can tweak and insert into Midjourney.
 
 ------------------------------------------------------------------------
 
-------------------------------------------------------------------------
 
 ### Example
 
@@ -534,7 +529,6 @@ Finally, you have to describe this still to someone at the other end of the worl
 
 ------------------------------------------------------------------------
 
-------------------------------------------------------------------------
 
 #### 🤖 AI log
 
@@ -546,7 +540,6 @@ Finally, you have to describe this still to someone at the other end of the worl
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 31 March 2023.
 
-***💡 Getting too many emails from us?** Click “Unsubscribe” at the bottom of this message and select “turn off emails” for Prompts. You’ll then only receive one email per week, which includes an overview of the prompts published that week.*
 
 ------------------------------------------------------------------------
 
@@ -558,9 +551,6 @@ This prompt template turns ChatGTP into an "Expert Generator," simulating a conv
 
 This approach encourages the AI to think more deeply about the subject matter and to focus its answer from the particular expert's point of view.
 
-We Eat Robots is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
-
-[Subscribe](https://www.weeatrobots.com/subscribe?)
 
 ------------------------------------------------------------------------
 
@@ -594,7 +584,6 @@ The expert will answer your question.
 
 ------------------------------------------------------------------------
 
-------------------------------------------------------------------------
 
 ### Example
 
@@ -644,15 +633,11 @@ Document the prompt. This will help ensure that you can replicate the same resul
 
 ------------------------------------------------------------------------
 
-------------------------------------------------------------------------
 
 #### 🤖 AI log
 
 - Midjourney V5 image prompt: ***“A woman using the Expert Generator machine, its display showing a hologram of a wise man. The woman has a curious look on her face, and her hand near display. of the machine. Location is a sleek high-tech room with ambient light. Realistic, live-action+CGI style. --ar 3:2 --v 5”***
 
-We Eat Robots is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
-
-[Subscribe](https://www.weeatrobots.com/subscribe?)
 
 <h2 id="prompt-transform-text-into-a-perfect">Prompt: Transform text into a perfect ten</h2>
 
@@ -1041,9 +1026,9 @@ Here's an example of a lazy prompt leading to generic output. I then interact wi
 
 > **Tim:** Tell me about the benefits of exercise for mental health.  
 >   
-> **ChatGPT:** *Exercise has numerous benefits for mental health. It can help reduce stress, anxiety, and depression by releasing endorphins, which are feel-good chemicals in the brain. Exercise can also improve cognitive function and memory, boost self-esteem and body image, and promote better sleep. Additionally, engaging in physical activity can provide opportunities for social interaction and support.  
+> **ChatGPT:** *Exercise has numerous benefits for mental health. It can help reduce stress, anxiety, and depression by releasing endorphins, which are feel-good chemicals in the brain. Exercise can also improve cognitive function and memory, boost self-esteem and body image, and promote better sleep. Additionally, engaging in physical activity can provide opportunities for social interaction and support.*  
 >   
-> ***Tim:** Hmmm, that’s not exactly what I’m looking for. Here are the issues:
+> **Tim:** Hmmm, that’s not exactly what I’m looking for. Here are the issues:
 >
 > 1.  I wanted more specific examples of exercises for mental health.
 >
@@ -1059,7 +1044,6 @@ Here's an example of a lazy prompt leading to generic output. I then interact wi
 
 This approach improves my current output and future prompts, as it teaches me how to make my requests more specific.
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
 
 #### Template
 
@@ -1129,14 +1113,14 @@ You can ask GPT-4 to write a prompt template based on an objective. This approac
 
 > **Tim:** If I want you to write a high-converting and engaging headline for an SEO-optimized article for one of my customers, what information should I provide you? Can you create a template for a prompt that would allow me to give you the right info you need for creating amazing article headlines?  
 >   
-> **ChatGPT:** *Please create a high-converting and engaging headline for an SEO-optimized article using the following information:  
+> **ChatGPT:** *Please create a high-converting and engaging headline for an SEO-optimized article using the following information:*  
 >   
 > Target Keyword(s):  
 > Article Topic:  
 > Target Audience:  
 > Article Objective:  
 > Tone and Style:  
-> Key Benefits or Selling Points:*
+> Key Benefits or Selling Points:
 
 The drawback of this approach is that GPT-4 usually doesn't get creative. In the example above, I would have included something like, "Imagine you're the lead copywriter at The New York Times, and you've been reviewing and crafting headlines your whole life." GPT-4 doesn't do this.
 
@@ -1160,9 +1144,6 @@ If you figure this out or find other great Jiu-jitsu prompts, please post them i
 
 Tim
 
-We Eat Robots is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
-
-[Subscribe](https://www.weeatrobots.com/subscribe?)
 
 ------------------------------------------------------------------------
 
@@ -1174,7 +1155,7 @@ We Eat Robots is a reader-supported publication. To receive new posts and suppor
 
 - [Transform text into a perfect ten](#prompt-transform-text-into-a-perfect)
 
-- [The Expert Generato](https://www.weeatrobots.com/p/prompt-the-expert-generator)r
+- [The Expert Generator](#prompt-the-expert-generator)
 
 [^mastering-the-ai-art-of-jiu-jitsu-1]: I forgot to include new prompt templates in ***[Insights from "Sparks of Artificial General Intelligence,"](https://www.weeatrobots.com/p/insights-from-sparks-of-artificial)*** so here are all the new ones since *[Amplify AI results: The Power of Context and References](/writing/amplify-ai-results-with-context-and-references/)*.
 
@@ -1191,7 +1172,6 @@ This prompt template helps you identify additional SEO keywords related to your 
 
 Remember that GPT-4 may not accurately predict keyword difficulty and search volume, so it's essential to double-check the AI's suggestions using your own keyword research tools. However, the additional keywords it generates can be a great starting point for expanding your article's reach and organic traffic.
 
-***💡 Want fewer We Eat Robots emails?** Click “Unsubscribe” at the bottom of this message and select “turn off emails” for Prompts. You’ll then only receive our article emails (like “[AI Transformation: A Soothing Framework for Adapting to the Future](https://www.weeatrobots.com/p/ai-transformation-a-soothing-framework)” and “[Insights from ‘Sparks of Artificial General Intelligence’](https://www.weeatrobots.com/p/insights-from-sparks-of-artificial)”).*
 
 ### Template
 
@@ -1400,9 +1380,6 @@ Afterward, explain what you've done or changed and why.
 
 This add-on gives you an overview of the AI's steps and reasoning.
 
-Subscribe to *We Eat Robots* and become a creative superhero instead of an algorithm’s lunch.
-
-[Subscribe](https://www.weeatrobots.com/subscribe?)
 
 ------------------------------------------------------------------------
 
@@ -1489,7 +1466,7 @@ Sometimes a few words in an AI’s output feel off. All you have to do is ask fo
 "{insert first word(s) here}" seems a bit out of place. So does "{insert second word(s) here}", but the ideas behind those words make sense. Can you provide {insert how many options you want} alternatives for each one? (You only have to provide the alternatives, not rewrite the entire text.)
 ```
 
-**Example**
+##### Example
 
 Me:
 

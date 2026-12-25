@@ -38,7 +38,7 @@ Since the start of this year I’ve regularly been getting up at 5 am. Two effec
 -   In those really early hours, complex tasks (like writing an article or thinking through a thorny problem) seem to happen on autopilot, without much thought or resistance from my own mind.
 -   It feels magical having all your important tasks _done_, then realizing it’s still only 9 or 10 am.
 
-It’s not easy. You need a lot of willpower to get yourself out of bed at 5 am. In addition, your environment needs to be accommodating. I certainly require seven to eight hours of sleep per night, and since my girlfriend likes to go to bed at 11 pm or later, I hardly ever wake at 5 am when we’re both home. But when she’s traveling or I’m on the road by myself, I immediately gravitate back towards 5 am rising (because  I can go to sleep at around 8 or 9 pm).
+It’s not easy. You need a lot of willpower to get yourself out of bed at 5 am. In addition, your environment needs to be accommodating. I certainly require seven to eight hours of sleep per night, and since my girlfriend likes to go to bed at 11 pm or later, I hardly ever wake at 5 am when we’re both home. But when she’s traveling or I’m on the road by myself, I immediately gravitate back towards 5 am rising (because I can go to sleep at around 8 or 9 pm).
 
 ## Passion & ambition
 

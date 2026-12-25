@@ -16,7 +16,7 @@ Still, LinkedIn has lured me in over the past months by turning into a Facebook 
 
 ![Silhouette of a person working late at a desk with two glowing monitors and a desk lamp](/images/saent/linkedin-addiction/61cc52d5cbf49c8529e85a05_LinkedIn_addiction_mid.webp)
 
-### Here’s how we'll kick our LinkedIn addiction
+## Here’s how we'll kick our LinkedIn addiction
 
 1.  **Pick a fixed time once a day to check LinkedIn.** Reinforce it with a daily reminder or short event on your calendar.
 2.  **Remove the LinkedIn app from your phone**, or, if that sounds outrageous, turn off its notifications and red dots.

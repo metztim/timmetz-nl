@@ -6,7 +6,7 @@ sourceName: "Saent"
 tags: ["saent"]
 ---
 
-‍[Version 1.4.8 of Lifeline is now available.](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8) We've merged the daily info and the daily review panels. They're now accessible—with some UI tweaks as well—through the tray icon menu under "Review activities and stats." You'll now also start to get nudged and receive an "overheat warning" when you work for more than 90 minutes in a row. Plus, we've hidden Pro features for new users who haven't earned their first tomato yet, fixed bugs, and made some other tweaks.
+[Version 1.4.8 of Lifeline is now available.](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8) We've merged the daily info and the daily review panels. They're now accessible—with some UI tweaks as well—through the tray icon menu under "Review activities and stats." You'll now also start to get nudged and receive an "overheat warning" when you work for more than 90 minutes in a row. Plus, we've hidden Pro features for new users who haven't earned their first tomato yet, fixed bugs, and made some other tweaks.
 
 Here are the exact updates:
 
@@ -23,4 +23,4 @@ The update should arrive automatically but you can also update manually by choos
 
 _Don't have Lifeline yet? Head over to the macOS App Store and_ [_give it a try right now_](https://apps.apple.com/app/apple-store/id1526186940?pt=118017664&ct=saent-blog&mt=8)_._
 
-‍
+

@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/to-saent-com-or-not-to-saen
 tags: ["medium", "saent"]
 ---
 
-## #33 To Saent.com or Not To Saent.com?
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 
@@ -19,7 +18,7 @@ The other day, I was reading an article titled “[Change Your Name](http://paul
 
 Graham’s article brought me back to one of my first tricky decisions in starting up Saent. Just after raising [our first investment](https://medium.com/en-route-to-saenthood/en-route-to-saenthood-9-the-money-42a2a9e8f2a3#.lpezxhrgb) and having [settled on a name](https://medium.com/en-route-to-saenthood/en-route-to-saenthood-4-the-damn-name-fb4ec3871fb0#.68dm3r3mh), we needed to decide whether or not to purchase *saent.com*. Some told us domain names would soon be irrelevant; whether your name is .com, .io, or .crazy doesn’t matter anymore, people find you through Google and mobile apps anyway.
 
-**Go .com\**
+## Go .com
 One person was adamant to go for the .com name though: my co-founder Russell. He insisted right away the commercial extension would be totally worth it. Because there was one caveat: saent.com was already registered and owned by a domain broker.
 
 The good news about the domain being owned by a broker is that it *is* for sale. The bad news is that domain brokers are really good at extracting a hefty price for the URL. Since money is not the thing a startup has lots of, this was a problem.
@@ -37,7 +36,7 @@ I took care to reply to his mails slowly, sometimes not at all. Since he kept fo
 2. A sales target to meet;
 3. Both of the above.
 
-**Take it or leave it\**
+## Take it or leave it
 Finally I came back with a take it or leave it offer: $2,000 wired to you tomorrow, otherwise I’ll be on vacation for several weeks.
 
 …
@@ -54,7 +53,7 @@ The .com is still a great marketing tool, the default go-to. And it also exudes
 
 These are just a few examples and I’m sure we’ll find more uses as we’re going forward.
 
-**So what to do?\**
+## So what to do?
 I don’t agree with Graham your company name should be based exclusively on the availability of the .com name. And perhaps domain names will go out of fashion sometime in the next five to ten years (though I wouldn’t be surprised if for some reason they don’t). But for the time being, I certainly wouldn’t write off the value of the right .com and “grab ’em while you can!”
 
 ---

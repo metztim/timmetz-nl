@@ -13,7 +13,7 @@ tags: ["medium", "saent"]
 
 > *“If you don’t know where you’re going, you might not get there.”*
 
-> - Yogi Berra
+> \- Yogi Berra
 
 During [Saent’s crowdfunding campaign](http://indiegogo.com/projects/saent-be-less-distracted), we pitched a hardware “button” and time boxing application designed to help people focus, block distractions, and do great work. But Saent is, and always has been, more than that. We’re driven by a belief that the opportunity open to Saent is larger than just the premise of better concentration we pitched on Indiegogo.
 
@@ -23,13 +23,13 @@ At its core, Saent is devoted to empowering people to live better lives. Not jus
 
 > *“If you focus on near-term growth above all else, you miss the most important question you should be asking: will this business still be around a decade from now? Numbers alone won’t tell you the answer; instead you must think critically about the qualitative characteristics of your business.”*
 
-> - Peter Thiel in [Zero to One](http://amzn.to/1PQe8Ce)
+> \- Peter Thiel in [Zero to One](http://amzn.to/1PQe8Ce)
 
 When you hear about a laborer in a far-away factory being replaced by robots, you might not blink an eye. But what happens when all Uber drivers get [replaced by self-driving cars](http://www.popsci.com/uber-powerful)? When [cashiers in your local supermarket disappear](https://en.wikipedia.org/wiki/Self-checkout)? When your lawyer friend gets [fired in favor of a robot](http://www.techinsider.io/joshua-browder-bot-for-parking-tickets-2016-2) with an encyclopedic knowledge of case law? When most [accountants lose their jobs](http://www.accountantsdaily.com.au/latest-news/17-news/8188-accounting-jobs-most-at-risk-from-automation-warns-pwc)? [Mid-level managers](https://hbr.org/2015/04/heres-how-managers-can-be-replaced-by-software)? [Junior designers](http://www.webdesignerdepot.com/2014/12/is-the-grid-a-better-web-designer-than-you/)? [Police officers](http://time.com/65021/robot-cop/)? [Journalists](https://www.technologyreview.com/s/533976/robot-journalist-finds-new-work-on-wall-street/)? [Soldiers](https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle)? [Truck drivers](https://next.ft.com/content/66eab950-fdb0-11e5-b5f5-070dca6d0a0d)? [Stock brokers](https://en.wikipedia.org/wiki/Algorithmic_trading)? You get the idea.
 
 ![Small white Google self-driving car on a road with a sensor dome on its roof](/images/medium/8d2d3a8f35170b4bee5b26a6.webp)
 
-Image via [Michael Schick / Wikipedia](https://commons.wikimedia.org/wiki/File:Google_self_driving_car_at_the_Googleplex.jpg)
+*Image via [Michael Schick / Wikipedia](https://commons.wikimedia.org/wiki/File:Google_self_driving_car_at_the_Googleplex.jpg)*
 
 Automation is real — in many places it is already here — and it’s going to sweep away a wide range of blue *and* white collar jobs in the coming decade. The way forward for humans is not to compete in a race to the bottom with robots over productivity (the robots will inevitably win), but to focus on the uniquely human skills of *creative thinking* and *problem solving*.
 

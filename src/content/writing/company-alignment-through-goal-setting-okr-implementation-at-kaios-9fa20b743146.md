@@ -8,8 +8,9 @@ tags: ["medium"]
 ---
 
 > “If you don’t know where you’re going, \
-> you might not get there.” \
-> - Yogi Berra
+> you might not get there.”
+>
+> \- Yogi Berra
 
 When a team is small, alignment happens naturally. You talk with each other, the information easily spreads, and everyone knows what to work on. But as a startup grows — and especially if it grows fast like KaiOS — a more structured approach to setting goals and communicating them across the company is necessary.
 
@@ -57,7 +58,7 @@ If you write down your Objectives in five minutes, they’re probably not very g
 
 > “Google CEO Sundar Pichai once told me that his team often ‘agonized’ over their goal-setting process: ‘There are single OKR lines on which you can spend an hour and a half thinking, to make sure we are focused on doing something better for the user.’ That’s part of the territory.”
 
-> - John Doerr in [Measure What Matters](https://amzn.to/2l4FC5B)
+> \- John Doerr in [Measure What Matters](https://amzn.to/2l4FC5B)
 
 ### Not too many
 
@@ -79,7 +80,7 @@ A good Objective is significant, table stakes not allowed. For example, keeping 
 
 > “Objectives must be significant. OKRs are neither a catchall wish list nor the sum of a team’s mundane tasks. They’re a set of stringently curated goals that merit special attention and will move people forward in the here and now. They link to the larger purpose we’re expected to deliver around.”
 
-> - John Doerr in [Measure What Matters](https://amzn.to/2l4FC5B)
+> \- John Doerr in [Measure What Matters](https://amzn.to/2l4FC5B)
 
 Disregarding table stakes, we categorize Objectives into two groups:
 

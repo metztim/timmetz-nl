@@ -33,9 +33,9 @@ I’m sure they’re not the only ones though: executive coaches, golf trainers 
 
 — —
 
-** Blinkist says they already have agreements in place with some publishers to share part of their subscription fees with them. This is of course a good thing, as I’m not in favour of blatantly stealing and profiting from someone else’s work. I do think there are many overhyped, bullshit non-fiction books out there though, simply rehashing and repackaging what someone else has long ago written before. Those deserve the Blinkist shrinking treatment.*
+*\* Blinkist says they already have agreements in place with some publishers to share part of their subscription fees with them. This is of course a good thing, as I’m not in favour of blatantly stealing and profiting from someone else’s work. I do think there are many overhyped, bullshit non-fiction books out there though, simply rehashing and repackaging what someone else has long ago written before. Those deserve the Blinkist shrinking treatment.*
 
-*** Just to be clear: this is not the same as fitness apps which are currently available. They only allow you to either put together a personal plan yourself and/or track your data. There are none (I know of), which employ trainers and/or physicians “behind the scenes” of the app, to analyse your data and provide personalised plans and recommendations based on that data on a weekly or monthly basis.*
+*\*\* Just to be clear: this is not the same as fitness apps which are currently available. They only allow you to either put together a personal plan yourself and/or track your data. There are none (I know of), which employ trainers and/or physicians “behind the scenes” of the app, to analyse your data and provide personalised plans and recommendations based on that data on a weekly or monthly basis.*
 
 ***Other references***
 

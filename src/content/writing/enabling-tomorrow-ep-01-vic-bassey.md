@@ -21,7 +21,7 @@ In this episode we talk with Vic Bassey, Founder and Editor of Games Industry Af
 
 [**Subscribe to our YouTube channel**](http://www.youtube.com/channel/UCseXACn7lCZfkFFNkHkUqZw?sub_confirmation=1) to catch all future episodes.
 
-### More on Vic
+## More on Vic
 
 Vic Bassey is a regular fixture of the games industry and currently works as business development manager at indie game publisher — [Raw Fury](https://rawfury.com/).
 
@@ -31,7 +31,7 @@ As a veteran of the games industry he has successfully mentored game studios, sa
 
 Vic has previously covered the games industry in Sweden as a contributor for Game Reactor, Gamesindustry.biz, Pocket Gamer, MCV Nordic as well as video reviews for Press 2 Play. He also launched and was editor of the now dormant Nordic games industry focused blog – Northlandsquare and currently the editor of Games Industry Africa.
 
-### Other show details
+## Other show details
 
 Host: Tim Metz — Marketing Director KaiOS  
 Co-host: Harshdeep Vaghela — Developer Community KaiOS  

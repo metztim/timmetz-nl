@@ -21,7 +21,8 @@ Even though this has become a cliché, I believe it to be true. We want to build
 
 *How do you find and keep them?*
 
-**Scaling up\**
+## Scaling up
+
 At the start of this year, it was just Russell and myself working out sketches for our product. Fast forward five months, and we’re now working on this with more than ten people.
 
 Here’s where they came from:
@@ -35,7 +36,8 @@ Here’s where they came from:
 
 As you can see, talent can come from anywhere. Yet they all have two things in common: 1) they really believe in what we’re doing and 2) they’re much better at what they do than I could ever hope to become.
 
-**Two left hands\**
+## Two left hands
+
 Most of my close friends will be able to testify I’m the least technical male you will ever meet. I can barely replace a light bulb and might be able put together a beginner-level IKEA cabinet, on a *good* day.
 
 Not the profile you might expect for someone trying to build a hardware startup. Luckily, Russell was willing to work with me and brilliantly fills this gap.
@@ -44,7 +46,8 @@ Similarly, saying I’m not too keen on accounting and legal stuff is an underst
 
 I could go on: most startups would die for a well-connected spin doctor like Josh and Adam puts most marketers to shame.
 
-**If it’s not the money…\**
+## If it’s not the money…
+
 Russell has plenty of clients, Fleur has a very decent salary, Josh and Adam could pick tons of other companies to work for. Yet they are investing their time into Saent, because they believe in where we’re headed. Sure, there is a chance for a nice pay-off for everyone sometime in the future, but it’s much more than that.
 
 If you can offer people the adventure to work on something great that will help and inspire many others, it’s not all about the paycheque. A sincere ambition like ours attracts amazing people, and I hope we’ll find many more on the road ahead of us!

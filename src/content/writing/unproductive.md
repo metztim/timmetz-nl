@@ -17,7 +17,9 @@ In recent years, email is finally getting the credit it deserves. Initially peop
 
 ![unproductive notifications](/images/saent/unproductive/60852d34cb721f657a5c98b5_unproductive-notifications-750x500.webp)
 
-Before digital notifications, you actually had to _remember_ to go and check Facebook, Twitter and your email. Can you imagine? Thank God somebody invented notifications (special shout out to the inventor of the “[badge app icon](http://en.wikipedia.org/wiki/IOS)”).Unfortunately Apple has recently made it very easy to turn them all off, so please make sure to turn on **all** of your notifications. _Note: for extra effectiveness, make sure not to turn off your phone at night._
+Before digital notifications, you actually had to _remember_ to go and check Facebook, Twitter and your email. Can you imagine? Thank God somebody invented notifications (special shout out to the inventor of the “[badge app icon](http://en.wikipedia.org/wiki/IOS)”).
+
+Unfortunately Apple has recently made it very easy to turn them all off, so please make sure to turn on **all** of your notifications. _Note: for extra effectiveness, make sure not to turn off your phone at night._
 
 ## Work environment
 

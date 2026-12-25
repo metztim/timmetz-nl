@@ -25,19 +25,19 @@ As the upper and middle classes move into office jobs, you can see the trend sta
 
 This short history of tanning doesn’t only equip you with useful trivia for your next pub quiz. It shows societal trends and behaviour are not always driven by the obvious reasons we take at face value. If you dig deeper, you might find a very different motivation, which can help to explain and maybe even predict changes as to what lies ahead.
 
-———
+---
 
-** Having lived in Bulgaria from 2011 — 2013, it’s fascinating to see how many people, especially in Western Europe, still associate the country with mafia violence and just outright danger (I learned this from the typical responses of shock and awe I would get when people found out I was living in Sofia). Though it’s true Bulgaria was a very dangerous place in the 90’s, with a lot of Wild West style violence going on openly in the streets of Sofia, those days are long passed. Nevertheless, the image still persists 15 years later on the other side of the continent.*
+*\* Having lived in Bulgaria from 2011 — 2013, it’s fascinating to see how many people, especially in Western Europe, still associate the country with mafia violence and just outright danger (I learned this from the typical responses of shock and awe I would get when people found out I was living in Sofia). Though it’s true Bulgaria was a very dangerous place in the 90’s, with a lot of Wild West style violence going on openly in the streets of Sofia, those days are long passed. Nevertheless, the image still persists 15 years later on the other side of the continent.*
 
-**Other references**
+## Other references
 
 - *Header image credits: “Coat Lightly With Oil And Roast Until Golden”,* [*Flickr photo by Brittney Bush Bollay*](https://www.flickr.com/photos/tzofia/125755302)*, under* [*Creative Commons license*](https://creativecommons.org/licenses/by-nc-nd/2.0/)*. No changes made to original picture.*
 - *Passage on tanning history from* [*Wikipedia*](http://en.wikipedia.org/wiki/Sun_tanning#Cultural_history)*.*
 - *Survey results of Brittons on tanning from an article in* [*The Guardian*](http://www.theguardian.com/commentisfree/2012/feb/19/history-of-tanning)*.*
 
-— — —
+---
 
-**Related posts:**
+## Related posts
 
 [Why Not Busy is the New Black](/writing/busy-new-black)\
 *Post #9, 2014.10.24 | An Idiot’s Guide to the Future*

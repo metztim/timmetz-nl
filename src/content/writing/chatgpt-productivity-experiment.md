@@ -68,13 +68,13 @@ Because of ChatGPT’s ~18,000 character limit, I could only feed it one week of
 
 > “After analyzing the provided data, here are some patterns and habits that I've noticed, which may be beneficial or harmful:  
 >   
-> Higher quality ratings seem to be associated with longer sleep durations. **On the days when your sleep duration was 7 hours or more, your self-rated quality ratings were consistently higher.** This suggests that ensuring sufficient sleep might be crucial for maintaining high-quality work.**  
+> Higher quality ratings seem to be associated with longer sleep durations. **On the days when your sleep duration was 7 hours or more, your self-rated quality ratings were consistently higher.** This suggests that ensuring sufficient sleep might be crucial for maintaining high-quality work.  
 >   
-> Your productivity seems to peak around mid-morning (10 AM - 12 PM) and early afternoon (2 PM - 4 PM). During these time slots, you tend to have higher quality ratings**, which could indicate that you're more focused and efficient during these periods. Scheduling more demanding tasks during these timeframes might lead to better overall performance.**  
+> **Your productivity seems to peak around mid-morning (10 AM - 12 PM) and early afternoon (2 PM - 4 PM). During these time slots, you tend to have higher quality ratings**, which could indicate that you're more focused and efficient during these periods. Scheduling more demanding tasks during these timeframes might lead to better overall performance.  
 >   
-> On the days when you had a break of 2 hours or more between work sessions, your self-rated quality ratings were relatively lower in the subsequent sessions.** This could indicate that taking long breaks might disrupt your focus and flow. Experimenting with shorter breaks or using a consistent break schedule (e.g., the Pomodoro technique) could help you maintain focus and productivity throughout the day.**  
+> **On the days when you had a break of 2 hours or more between work sessions, your self-rated quality ratings were relatively lower in the subsequent sessions.** This could indicate that taking long breaks might disrupt your focus and flow. Experimenting with shorter breaks or using a consistent break schedule (e.g., the Pomodoro technique) could help you maintain focus and productivity throughout the day.  
 >   
-> On days when you exercise in the morning, your overall self-rated quality ratings seem to be higher.** Engaging in morning physical activity might be helping you stay energized and focused during work hours. Incorporating a regular exercise routine into your mornings could be beneficial for your productivity.”
+> **On days when you exercise in the morning, your overall self-rated quality ratings seem to be higher.** Engaging in morning physical activity might be helping you stay energized and focused during work hours. Incorporating a regular exercise routine into your mornings could be beneficial for your productivity.”
 
 None of these tips are earth-shattering, but they're based on only one week of information. I can't wait to see what ChatGPT will discover and suggest once we connect to its API and load up weeks' or even months' worth of data—something we'll do soon.
 
@@ -84,6 +84,6 @@ ChatGPT, especially when powered by GPT-4, is an incredibly useful writing and c
 
 I’ve launched [a new publication called _We Eat Robots_](https://www.weeatrobots.com/) to help content marketers and writers work with AI. I’ll share my journey—and soon those of others—on learning to work with AI as a writer. I’ll publish interviews, practical tips, and the prompt templates I’m building, testing, and using.
 
-\--
+---
 
 Footnote: If you are wondering or worried about the speed at which AI is developing and what might happen, I highly recommend the episode [_Freaked Out? We Really Can Prepare for A.I._](https://youtu.be/TUrhso4t_Yk) In this podcast, New York Times journalist Ezra Klein discusses this topic with Kelsey Piper, a senior writer at Vox who has been covering advanced AI for years.

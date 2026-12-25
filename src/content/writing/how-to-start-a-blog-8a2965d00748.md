@@ -26,8 +26,8 @@ I’ll try to refrain from rambling and stick to some sort of coherence, without
 
 My blogging purpose is both selfish and altruistic: writing helps me to formalise and develop my own thoughts. Putting them up for public scrutiny will test the depth of my own ignorance. On the other hand, I aspire to make each post informative, inspirational and/or entertaining for you. No reading junk food, or so I’ll try.
 
-— — —
+---
 
-**References:**
+## References
 
 - *Header image credits: “Surfer”,* [*Flickr photo by Jose Padin*](https://www.flickr.com/photos/hermanolobo/15417916141)*, under* [*Creative Commons license*](https://creativecommons.org/licenses/by-nc-sa/2.0/)*. No changes made to original picture.*

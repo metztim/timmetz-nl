@@ -11,7 +11,7 @@ Originally published on kaiostech.com on 24 January 2020. The original page is n
 
 ![KaiOS logo with the tagline enable tomorrow on a purple background](/images/kaios/enable-tomorrow-the-next-phase-for-kaios/Enable-tomorrow-featured-image.jpg)
 
-### Purpose and mission
+## Purpose and mission
 
 This week we launched our new website and, with it, the revamped KaiOS brand.
 
@@ -32,13 +32,13 @@ This insight led us to the viewpoint of those who come online for the first time
 
 From this angle, we arrived at a much more compelling concept that still fits our “formal” mission of closing the digital divide. We captured this in a big idea, a manifesto, and, ultimately, a new tagline.
 
-### Big idea, manifesto, and tagline
+## Big idea, manifesto, and tagline
 
-#### Big idea
+### Big idea
 
 Unleash unexpected potential
 
-#### Manifesto
+### Manifesto
 
 By always competing for bigger and faster  
 We forget what really matters about technology:  
@@ -61,7 +61,7 @@ KaiOS, **enable tomorrow**
 
 ![Animated manifesto slides, opening with the line By always competing for bigger and faster](/images/kaios/enable-tomorrow-the-next-phase-for-kaios/Manifesto-slides-animated.gif)
 
-#### Tagline
+### Tagline
 
 *Enable* captures the essence of an operating system: a platform that allows others to build their lives and businesses on top of it. We can also use the word in versatile ways for marketing, for example:
 
@@ -73,7 +73,7 @@ KaiOS, **enable tomorrow**
 
 <iframe src="https://www.youtube.com/embed/Ff2_s1BTH_o" title="Enable tomorrow, the next phase for KaiOS" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
 
-### Enable tomorrow
+## Enable tomorrow
 
 With this new direction for our brand, we’ve truly put our mission at the heart of everything we do. We hope this will inspire our team, partners, and users to advance digital inclusion and unleash unexpected potential everywhere.
 

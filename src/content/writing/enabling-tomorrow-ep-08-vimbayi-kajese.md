@@ -21,15 +21,15 @@ In *Enabling Tomorrow* we interview changes agents working at the forefront of t
 
 [**Subscribe to our YouTube channel**](http://www.youtube.com/channel/UCseXACn7lCZfkFFNkHkUqZw?sub_confirmation=1) to catch all future episodes.
 
-### More on Vimbayi
+## More on Vimbayi
 
 Vimbayi is the founder and CEO of [\#Adtags](https://www.adtags.co/), a marketplace for trendy images of people of color. The first African woman to headline news in China, Vimbayi has received numerous honors, including a World Economic Forum (WEF) [Young Global Leader](https://www.younggloballeaders.org/) nomination in 2017. She is a sought-out interviewer and public speaker. 
 
-Watch [her TEDx Talk  
-](https://www.youtube.com/watch?v=BVUdvmjxZqY)Follow [\#Adtags on Instagram  
-](https://www.instagram.com/adtags.co/)Connect with [Vimbayi on LinkedIn](https://www.linkedin.com/in/vimbayikajese/)
+Watch [her TEDx Talk](https://www.youtube.com/watch?v=BVUdvmjxZqY)  
+Follow [\#Adtags on Instagram](https://www.instagram.com/adtags.co/)  
+Connect with [Vimbayi on LinkedIn](https://www.linkedin.com/in/vimbayikajese/)
 
-### Other show details
+## Other show details
 
 Host: Tim Metz — Marketing Director KaiOS  
 Recording date: 24th of July 2020

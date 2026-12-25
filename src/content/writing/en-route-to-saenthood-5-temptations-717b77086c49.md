@@ -17,14 +17,14 @@ Going [cold turkey from a decent monthly salary](/writing/en-route-to-saenthood-
 
 Why should you?
 
-**1. Job offers\**
+## 1. Job offers
 Clearly, a job offer will interfere with the building of your startup. There are few business ideas which you can properly pursue in your spare time. For this reason, taking on a job offer usually means the end of your startup adventure.
 
 Unfortunately, that doesn’t make it less tempting: your girlfriend wants an iPhone 6, you have no sight at a holiday and your money will run out within a few months. And how good is your idea anyways? Can it really be the next Facebook?
 
 These are the early moments where courage, perhaps mixed with a healthy dose of craziness, needs to trump logic. [Following your gut](/writing/follow-your-gut) and choosing the unknown path, as opposed to making a u-turn back onto the safe road called *Monthly Salary*.
 
-**2. Consultancy gigs and part-time work\**
+## 2. Consultancy gigs and part-time work
 These are even trickier. It seems like a fair trade-off: give up, say, 20% of your weekly time, in exchange for some financial security.
 
 The problem here is that reality usually turns out to be different:

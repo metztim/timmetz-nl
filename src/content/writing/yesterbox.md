@@ -40,7 +40,7 @@ Follow these steps to **create a Yesterbox filter in Gmail**:
 
 _This short animation shows how to create a Yesterbox section in your Gmaill inbox._
 
-‍**Starting with Yesterbox in Outlook** is simple: collapse the "Today" group of emails in the left panel and you're ready to go.
+**Starting with Yesterbox in Outlook** is simple: collapse the "Today" group of emails in the left panel and you're ready to go.
 
 Here's how to setup Yesterbox in Apple Mail:
 

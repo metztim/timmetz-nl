@@ -21,7 +21,9 @@ No major game changers, but enough small gains to further smooth out my day.
 
 ## 2\. Scheduling of tasks
 
-Using my calendar to schedule my tasks in the morning, has made me much more productive. I’m also more focused and feel better by the end of my day (who doesn’t want that?).The secret to doing it successfully is not just using your calendar to schedule _some_, but _all_ of your tasks. Catch up on the details of this approach in my recent article titled "[Simply Use Your Calendar and Turbocharge Your Day](http://saentproductivity.com/use-your-calendar-turbocharge-your-day/)”.
+Using my calendar to schedule my tasks in the morning, has made me much more productive. I’m also more focused and feel better by the end of my day (who doesn’t want that?).
+
+The secret to doing it successfully is not just using your calendar to schedule _some_, but _all_ of your tasks. Catch up on the details of this approach in my recent article titled "[Simply Use Your Calendar and Turbocharge Your Day](http://saentproductivity.com/use-your-calendar-turbocharge-your-day/)”.
 
 ## 3\. The Rise of Superman (book)
 
@@ -39,6 +41,6 @@ I came across [this seemingly absurd tip](http://blog.seangransee.com/post/35254
 
 ## 5\. iDoneThis
 
-Typing in everything you accomplish in a separate app, even if you’re already entering in, tracking and checking your tasks on a digital todo list? It sounds at least as strange as covering your clock, I’ll admit. But after [giving iDoneThis a try](http://idonethis.com), I noticed there’s something inherently satisfying about keeping track of your accomplishments. With a todo list, tasks vanish as soon as you tick them off. This is of course the purpose, but it sometimes leaves you wondering by the end of the day: “I was super-busy, but what exactly did I manage to get done today? "This is where iDoneThis comes in. It’s being a bit more mindful about all the things you _do_ get done in a day. Instead of just crossing things off, you consciously put them into a kind of journal. Not sure if the habit will last, but for now I’m enjoying it a lot.
+Typing in everything you accomplish in a separate app, even if you’re already entering in, tracking and checking your tasks on a digital todo list? It sounds at least as strange as covering your clock, I’ll admit. But after [giving iDoneThis a try](http://idonethis.com), I noticed there’s something inherently satisfying about keeping track of your accomplishments. With a todo list, tasks vanish as soon as you tick them off. This is of course the purpose, but it sometimes leaves you wondering by the end of the day: “I was super-busy, but what exactly did I manage to get done today?” This is where iDoneThis comes in. It’s being a bit more mindful about all the things you _do_ get done in a day. Instead of just crossing things off, you consciously put them into a kind of journal. Not sure if the habit will last, but for now I’m enjoying it a lot.
 
-‍**Your highlights for January and February?** That’s it from my side. How about yourself? What were the most important changes and things you learned in January and February? Feel free to share in the comments below!
+**Your highlights for January and February?** That’s it from my side. How about yourself? What were the most important changes and things you learned in January and February? Feel free to share in the comments below!

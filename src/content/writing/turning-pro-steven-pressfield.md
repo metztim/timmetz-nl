@@ -28,13 +28,13 @@ The guy knows about persistence and what he calls beating “Resistance.”
 
 **About trusting The Process:**
 
-> _Tenets for days when Resistance is really strong:  
+> _Tenets for days when Resistance is really strong:_
 >   
-> 1\. Take what you can get and stay patient. The defense may crack late in the game.  
+> _1\. Take what you can get and stay patient. The defense may crack late in the game._
 >   
-> 2\. Play for tomorrow. Our role on tough-nut days is to maintain our composure and keep chipping away. We're pros. We're not amateurs. We have patience. We can handle adversity. Tomorrow the defense will give us more, and tomorrow we'll take it. There's a third tenet that underlies the first two:  
+> _2\. Play for tomorrow. Our role on tough-nut days is to maintain our composure and keep chipping away. We're pros. We're not amateurs. We have patience. We can handle adversity. Tomorrow the defense will give us more, and tomorrow we'll take it. There's a third tenet that underlies the first two:_
 >   
-> 3\. We're in this for the long haul. Our work is a practice. One bad day is nothing to us. Ten bad days are nothing. In the scheme of our lifelong practice, twenty-four hours when we can't gain yardage is only a speed bump. We'll forget it by breakfast tomorrow and be back again, ready to hurl our bodies into the fray._
+> _3\. We're in this for the long haul. Our work is a practice. One bad day is nothing to us. Ten bad days are nothing. In the scheme of our lifelong practice, twenty-four hours when we can't gain yardage is only a speed bump. We'll forget it by breakfast tomorrow and be back again, ready to hurl our bodies into the fray._
 
 **About how turning pro isn't the moment you make it, but the moment you start doing the work:**
 
@@ -53,11 +53,11 @@ Here are Pressfield’s characteristics of a pro:
 > _1\. The professional shows up every day  
 > 2\. The professional stays on the job all day  
 > 3\. The professional is committed over the long haul  
-> 4\. For the professional, the stakes are high and real  
+> 4\. For the professional, the stakes are high and real_
 >   
 > Further:  
 >   
-> 5\. The professional is patient  
+> _5\. The professional is patient  
 > 6\. The professional seeks order  
 > 7\. The professional demystifies  
 > 8\. The professional acts in the face of fear  
@@ -87,4 +87,4 @@ These are some of our most popular articles on productivity books:
 -   [A book review and summary of Essentialism by Greg McKeown](/writing/essentialism-greg-mckeown)
 -   [The Coaching Habit: quick reference guide](/writing/the-coaching-habit-michael-bungay-stanier-book-summary)
 
-_Note: ‍Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase, Saent receives a commission at no additional cost to you._
+_Note: Links to the book mentioned in this article are Amazon affiliate links. When you click one and make a purchase, Saent receives a commission at no additional cost to you._

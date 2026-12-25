@@ -6,23 +6,22 @@ sourceName: "Saent"
 tags: ["saent"]
 ---
 
-Registration for our first challenge of 2022 is now closed. **Join our community here** **or leave your email address below if you'd like to know when registration for similar challenges opens in the future.**
+Registration for our first challenge of 2022 is now closed.
 
-     Submit
 
 Below is a copy of the original text announcing our Find Your Focus challenge. Have a look so you know what to expect with future Saent challenges around themes like focus, time-boxing, work-life balance, and the four-day workweek.
 
-\------------
+---
 
 Cal Newport, the author who coined the term "[deep work](/writing/deep-work-cal-newport-book-review-summary)," calls distraction-free concentration the "key currency" of knowledge workers. He wrote this back in 2016, and most of us are still struggling to find focus and get our deep work done nearly six years later.
 
 **Our Find Your Focus ebook is temporarily available for free** to help find your focus in the new year (request your invite below 👇️). We're also launching **a free, ten-day challenge in January** to accompany the ten short chapters of the book. During that program, we'll explore the practices of the book together and build a lasting habit of ultimate concentration.
 
-## **The Find Your Focus eBook**
+## The Find Your Focus eBook
 
 Find Your Focus leads you to a higher _return on attention_ through ten short chapters of two pages each. You'll learn how to **destroy distractions, single-task, prioritize, and recharge** through tips you can apply to your daily workflow immediately, without much effort.
 
-## **The Find Your Focus Challenge**
+## The Find Your Focus Challenge
 
 The challenge complements each step of the eBook—one day for each chapter. It **starts on Monday, January 10th**, and includes:
 

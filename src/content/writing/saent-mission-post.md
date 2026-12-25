@@ -31,7 +31,7 @@ _💬_ **_I'd love to hear what you would change about these ideas_** _in the co
 
 We believe the future of work isn't a place for Inbox Zero and overwork heroes. Instead, it's a world that values creativity, deep work, and balance:
 
--   **Creativity** = thinking, valuable & meaningful ideas, creating, problem-solving, decision making. [](https://roamresearch.com/#/app/timmetz/page/ssRjnb8WE)_Robots and automation will take over most everything else._
+-   **Creativity** = thinking, valuable & meaningful ideas, creating, problem-solving, decision making. _Robots and automation will take over most everything else._
 -   **Deep work** = _"Professional activities performed in a state of distraction-free concentration that push your cognitive capabilities to their limit. These efforts create new value, improve your skill, and are hard to replicate."_ - Cal Newport in [Deep Work](/writing/deep-work-cal-newport-book-review-summary)
 -   **Balance** = disconnecting, rest, reflection, learning, sprinting (focus-rest, focus-rest), harmony across all life's areas. _Inspiration is creativity’s fuel, and it usually strikes when you're not working._
 
@@ -106,7 +106,7 @@ Instead, the journey to peak creativity involves daily deep work interspersed wi
 
 ### **Hit your deep work rhythm**
 
-[All great artists](/writing/lifeline-five-principles#:~:text=the%20first%20place.-,4.%20Routine,-in%20your%20life) and activities have rhythm. But rhythm doesn't happen by accident—you need to craft, practice, refine, and maintain it. Lifeline's reports and timeline visualize your daily rhythm so you can compose and practice yours. You'll see how much you've focused and when it's time to rest. [](https://roamresearch.com/#/app/timmetz/page/SxtpCugNq)And Saent's community, challenges, and other content help you refine rhythm over time.
+[All great artists](/writing/lifeline-five-principles#:~:text=the%20first%20place.-,4.%20Routine,-in%20your%20life) and activities have rhythm. But rhythm doesn't happen by accident—you need to craft, practice, refine, and maintain it. Lifeline's reports and timeline visualize your daily rhythm so you can compose and practice yours. You'll see how much you've focused and when it's time to rest. And Saent's community, challenges, and other content help you refine rhythm over time.
 
 > _One woman shifted a hairpin from one container to another whenever she wrote a page of her book. Another man moved a marble from one bin to the next after each set of push-ups. Making progress is satisfying, and visual measures—like moving paper clips or hairpins or marbles—provide clear evidence of your progress._ - James Clear in [Atomic Habits](https://amzn.to/3fofnxq)
 

@@ -25,7 +25,7 @@ But Ross goes deeper than mere curiosities. He also looks at the impact all thes
 
 While his book is by no means only about robotics, this quote symbolizes the overall premise of the book: lots of change and disruption is ahead of us, and we can only survive (and hopefully) thrive if we adapt not only ourselves, but also our systems of government, education and economics.
 
-&gt; [**The Industries of the Future**](http://amzn.to/1SQskB8)
+[**The Industries of the Future**](http://amzn.to/1SQskB8)
 
 Goes well with: the rise of automation and robotics is a recurring theme in *The Industries of the Future*. Combined with [*The Second Machine Age*](http://amzn.to/1T1yHAG), you’ll get a good idea of how we might cope with this oncoming change.
 

@@ -23,7 +23,9 @@ Farnam Street, a blog for lifelong learners, has a simple suggestion: [aim for r
 -   Make reading a habit.
 -   Learn to focus.
 
-**Make reading a habit** Going into the details of habit formation is beyond the scope of this article (try "[Understanding Your Inner Autopilot: Do You Know These 4 Common Habits of Habits?](https://www.saent.com/2015/01/02/habits-of-habits/)”). But here’s a simple trick: connect your new reading habit to things you’re already doing every day (a “cue”). For example, instead of wasting time on your phone, you can resolve to read:
+### Make reading a habit
+
+Going into the details of habit formation is beyond the scope of this article (try "[Understanding Your Inner Autopilot: Do You Know These 4 Common Habits of Habits?](https://www.saent.com/2015/01/02/habits-of-habits/)”). But here’s a simple trick: connect your new reading habit to things you’re already doing every day (a “cue”). For example, instead of wasting time on your phone, you can resolve to read:
 
 1.  …when traveling on public transport.
 2.  …for five minutes after lunch.
@@ -37,7 +39,9 @@ If you pick a few of these throughout your day, you’ll hit 25 pages in no time
 
 ![Reading a book](/images/saent/reading-tips/60852d5d0cb6a2ca99ee83d2_pexels-photo-287336-750x500.webp)
 
-**Learn to focus** Reading a book requires undivided attention. Most of us have forgotten how to find our focus. As [this monk explains](https://www.youtube.com/watch?v=4O2JK_94g3Y), concentration is something you train like a muscle, not something you’re born with. Unfortunately, modern technology teaches us to be easily distracted instead. Reading a book by itself is good training for your focus muscle, but there are other ways to practice. Those in turn will make reading the book easier and train your concentration further. It’s a positive reinforcement loop. To train yourself for better focus, you need to practice doing only one thing at a time. Whatever that thing is, keep your full attention on it. This can be a task at work like writing a report or fixing a bug in some code, but also something mundane like talking to a friend or your spouse. As long as you practice putting all of your attention on the activity at hand, you’ll be exercising your focus muscle. Most importantly, put your phone to _Do Not Disturb_ as often as possible!
+### Learn to focus
+
+Reading a book requires undivided attention. Most of us have forgotten how to find our focus. As [this monk explains](https://www.youtube.com/watch?v=4O2JK_94g3Y), concentration is something you train like a muscle, not something you’re born with. Unfortunately, modern technology teaches us to be easily distracted instead. Reading a book by itself is good training for your focus muscle, but there are other ways to practice. Those in turn will make reading the book easier and train your concentration further. It’s a positive reinforcement loop. To train yourself for better focus, you need to practice doing only one thing at a time. Whatever that thing is, keep your full attention on it. This can be a task at work like writing a report or fixing a bug in some code, but also something mundane like talking to a friend or your spouse. As long as you practice putting all of your attention on the activity at hand, you’ll be exercising your focus muscle. Most importantly, put your phone to _Do Not Disturb_ as often as possible!
 
 ### 📚️ Looking for more book reviews and summaries?
 

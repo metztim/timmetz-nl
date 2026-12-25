@@ -48,9 +48,8 @@ Enjoy the journey, and see you next time!
 
 Tim
 
-[Subscribe now](https://www.weeatrobots.com/subscribe?)
 
-[^1]: Gregory Shove 's Section School offers a [helpful overview of different AI models](https://www.sectionschool.com/ai/llm-guide) and updates it regularly.
+[^1]: Gregory Shove's Section School offers a [helpful overview of different AI models](https://www.sectionschool.com/ai/llm-guide) and updates it regularly.
 
 [^2]: I'm talking about everyday prompting here, where you use AI tools for your personal productivity, creativity, and life. There are use cases where prompt templates matter a lot more.
 

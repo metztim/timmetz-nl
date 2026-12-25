@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/@timmetz/return-of-the-logo-1dc632ed6d56"
 tags: ["medium"]
 ---
 
-## #31 Return of The Logo
 
 *This series is about what we’re learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 5 minutes reading time.*
 

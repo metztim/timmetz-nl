@@ -10,9 +10,9 @@ I’ve put together a practical framework to help you keep up with the rapid cha
 
 I wrote this article for fellow creatives who follow my other publication, _We Eat Robots_, but the situation and approach I lay out apply to any knowledge worker or organization. From the article:
 
-> _When you start the flywheel of AI transformation, you create a process that delivers compounding results:_ **_The more AI enhances your performance, creativity, and well-being, the more time, energy, or money you have to accelerate further._** _Naturally, the inverse is true: Any person or organization not on that flywheel falls further and further behind…  
+> _When you start the flywheel of AI transformation, you create a process that delivers compounding results:_ **_The more AI enhances your performance, creativity, and well-being, the more time, energy, or money you have to accelerate further._** _Naturally, the inverse is true: Any person or organization not on that flywheel falls further and further behind…_
 >   
-> With AI’s growing capabilities and the explosion of apps, there are tools that can impact your work immediately and dramatically—in the 50%+ range._ **_You can find an AI tool today that will save you hours right away, and days in the long run._**
+> _With AI’s growing capabilities and the explosion of apps, there are tools that can impact your work immediately and dramatically—in the 50%+ range._ **_You can find an AI tool today that will save you hours right away, and days in the long run._**
 
 This piece explores the intersections of AI, creativity, and productivity. I hope you find it insightful and helpful.
 

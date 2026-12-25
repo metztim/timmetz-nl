@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/special-saent-offer-on-prod
 tags: ["medium", "saent"]
 ---
 
-## Hi there,
+Hi there,
 
 **As a follower of the Saent journey on Medium, I’m excited to share a special offer now live on Product Hunt:**
 

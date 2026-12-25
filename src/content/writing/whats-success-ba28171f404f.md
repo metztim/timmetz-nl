@@ -13,7 +13,7 @@ tags: ["medium"]
 
 ---
 
-> *“What’s money? A man is a success if he gets up in the morning and goes to bed at night, and in between does what he wants to do.”\*
+> *“What’s money? A man is a success if he gets up in the morning and goes to bed at night, and in between does what he wants to do.”*\
 > — Bob Dylan
 
 By Dylan’s account, I’m fortunate enough to already have been successful quite a few times. And not as in, fooling around and doing nothing the whole day (though I’ve done that too, mainly in high school). But having dreams, wishes and hopes and seeing many of those become reality, such as:
@@ -35,22 +35,22 @@ By Dylan’s account, I’m fortunate enough to already have been successful qui
 
 On Dylan’s and my own definition of success, I dare to call myself successful. For me it’s being able to 1) do what you love, 2) learn from others, 3) learn how to be happy and 4) realise your dreams. If that also sounds like success to you, I’m hopeful you’ll be able to find inspiration and learnings in my future writings.
 
-— — —
+---
 
-** If you’re not familiar with the lyrics of “Life in the Fast Lane” by The Eagles, check them out* [*here on azlyrics.com*](http://www.azlyrics.com/lyrics/eagles/lifeinthefastlane.html)*. Though I’m not trying to suggest I’m brutally handsome nor good in bed, that’s for others to judge. It’s more about the crazy party- and working-lifestyle of always jetsetting around, trying to do everything at once and not always getting enough sleep, while believing you can change the world along the way.*
+*\* If you’re not familiar with the lyrics of “Life in the Fast Lane” by The Eagles, check them out* [*here on azlyrics.com*](http://www.azlyrics.com/lyrics/eagles/lifeinthefastlane.html)*. Though I’m not trying to suggest I’m brutally handsome nor good in bed, that’s for others to judge. It’s more about the crazy party- and working-lifestyle of always jetsetting around, trying to do everything at once and not always getting enough sleep, while believing you can change the world along the way.*
 
-*** In the formal educational sense of the word. Of course there are countless people I’ve learned from while working together, as well as by reading A LOT. Just not at the direction of a school or university, but by following the pulse of my own interests and curiosity when choosing books***.*
+*\*\* In the formal educational sense of the word. Of course there are countless people I’ve learned from while working together, as well as by reading A LOT. Just not at the direction of a school or university, but by following the pulse of my own interests and curiosity when choosing books\*\*\*.*
 
-**** In his book “*[*Antifragile*](http://www.fooledbyrandomness.com/Antifragile.htm)*”, the great philosopher Nassim Nicholas Taleb suggests this is the best way of reading and learning. He remembers all books read on his own account, and none that were obligatory reading as part of his school’s curriculum (though I’m sure he’s exaggerating a bit, as there seem to be few books he has no knowledge about).*
+*\*\*\* In his book “*[*Antifragile*](http://www.fooledbyrandomness.com/Antifragile.htm)*”, the great philosopher Nassim Nicholas Taleb suggests this is the best way of reading and learning. He remembers all books read on his own account, and none that were obligatory reading as part of his school’s curriculum (though I’m sure he’s exaggerating a bit, as there seem to be few books he has no knowledge about).*
 
-**Other references:**
+## Other references
 
 - *Header image credits: “Success”,* [*Flickr photo by Dr. Wendy Longo*](https://www.flickr.com/photos/wtlphotos/968530732)*, under* [*Creative Commons license*](https://creativecommons.org/licenses/by-nd/2.0/)*. No changes made to original picture.*
 - [*Bob Dylan quote on money and success*](http://quotes.lifehack.org/quote/bob-dylan/whats-money-a-man-is-a-success/)
 
-— — —
+---
 
-**Related postings:**
+## Related postings
 
-[Uncredible Achievements (introductions, part 1 of 2](/writing/uncredible-achievements-6689e64e13dc))\
+[Uncredible Achievements (introductions, part 1 of 2)](/writing/uncredible-achievements-6689e64e13dc)\
 *Prologue | Post #2, 2014.10.08*

@@ -15,7 +15,7 @@ In less than two weeks, the entire Saent team will be attending The Next Web’s
 
 You can support Saent by clicking the below link and leaving your vote. It literally takes around a minute:
 
-**&gt;** [**http://thenextweb.com/scale/vote/getsaent**](http://thenextweb.com/scale/vote/getsaent)
+[**http://thenextweb.com/scale/vote/getsaent**](http://thenextweb.com/scale/vote/getsaent)
 
 Voting closes in a few hours, so it’s now or never!
 

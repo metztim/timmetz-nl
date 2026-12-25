@@ -7,7 +7,6 @@ mediumUrl: "https://medium.com/en-route-to-saenthood/the-crowdsourced-slogan-2b4
 tags: ["medium", "saent"]
 ---
 
-## #23 The Crowdsourced Slogan
 
 *This series is about what I’m learning, observing and experiencing while building our startup* [*Saent*](http://saent.com) *(pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words.*
 
@@ -37,10 +36,10 @@ While “a *Fitbit* for work” might give investors an idea of what we’re try
 - A connection to *work-life balance*.
 - A dose of informality.
 
-*Work-life balance\*
+## Work-life balance
 Along our journey this year, we realized Saent can play an important role in helping our users find work-life balance. Our product is not only about doing *more*, but can also challenge you to finish work on time, try a 24 hour Facebook detox or take sufficient breaks. None of that is reflected in the earlier slogans.
 
-*Informality\*
+## Informality
 [Saent is a *productivity rebel*](https://medium.com/en-route-to-saenthood/en-route-to-saenthood-99f6719a5aaf#.vh94ann9k). We’re not another typical tool for the efficiency nerds, nor do we take ourselves too seriously all the time. We *are* a solution for professionals, but we also like to have some fun along the way.
 
 With this in mind, we started our internal brainstorming on possible taglines. Some of my personal favorites:
