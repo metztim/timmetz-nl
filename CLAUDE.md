@@ -114,7 +114,7 @@ Not every `<iframe>` in the content is a real element; some live inside a `docum
 
 * **Color:** ink on white, or white on ink. Orange (`--mark`: light `#d63a0f`, dark `#ff6f3c`) means his writing, and links. All colors are variables at the top of `global.css`.
 
-* **Font metrics:** the `@font-face` overrides center capitals in the line box, so `align-items: center` lines a mark up with its text. Keep them when a font changes.
+* **Font metrics:** the `@font-face` overrides center capitals in the line box, so `align-items: center` lines a mark up with its text. Keep them when a font changes. Safari reads these overrides only from version 27.3, so the two Literata files in `public/fonts/` carry the same numbers inside (ascender 930, descender -230, line gap 0). Repeat that with fontTools when Literata is replaced, under a new file name, because fonts are cached for a year.
 
 * **Layout:** left sidebar from 1000px (200px, 240px from 1500px), top bar below that. Article text is 644px wide.
 

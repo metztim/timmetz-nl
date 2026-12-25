@@ -82,12 +82,14 @@ const OPEN = 2;
   const total = document.querySelector<HTMLOutputElement>('output')!;
   // Words are matched from their start, whatever apostrophe or quote the keyboard types.
   const plain = (text: string) => ` ${text.toLowerCase().replace(/['‘’]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim()} `;
+  // "ChatGPT" is also found as "gpt" and "chat gpt".
+  const names = (title: string) => `${title} ${title.replace(/(\p{Ll})(\p{Lu})/gu, '$1 $2')}`;
   const groups = [...document.querySelectorAll<HTMLDetailsElement>('.year')].map(element => ({
     element,
     count: element.querySelector('.count')!,
     wasOpen: element.open,
     rows: [...element.querySelectorAll<HTMLElement>('.entry')].map(row => ({
-      row, text: plain(`${row.querySelector('.title')!.textContent} ${row.dataset.extra} ${element.querySelector('h3')!.textContent}`),
+      row, text: plain(`${names(row.querySelector('.title')!.textContent!)} ${row.dataset.extra} ${element.querySelector('h3')!.textContent}`),
     })),
   }));
   let searching = false;

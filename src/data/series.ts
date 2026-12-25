@@ -67,7 +67,7 @@ export const series: Series[] = [
   {
     slug: 'inside-africa',
     title: 'Inside Africa',
-    description: 'My diary of six months in Kenya in 2006, with a trip into Uganda and the return home.',
+    description: 'My diary of six months in Kenya, with a trip into Uganda and the return home.',
     ids: [
       'the-lords-of-slum',
       'on-the-road-again',

@@ -1097,4 +1097,47 @@ Tim asked for two Animalz articles on the site, a cleanup of the Projects list, 
 ### Continuation prompt
 Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-12-10 - projects-cleanup-audit-decisions-kaios-recovery" (Session ID 8106b465-fd89-4a51-abd3-a0868643642a). Context: the December audit of timmetz.nl is applied and live as c20f3ba. Continue with: the two open items above, if Tim asks. Paths: `src/content/writing/`, `public/_redirects`, `CLAUDE.md`.
 
+## Session Log: 2026-12-25 - v2-overhaul
+
+**Project**: timmetz-nl (`/Users/timmetz/Developer/Projects/Personal/timmetz-nl`)
+**Session ID**: f7dc1164-3480-4467-bc4b-bbbf9f6cac4c
+**Account**: personal
+**Started / saved**: 2026-12-25T12:23:00+0700 / 2026-12-25T15:30:00+0700
+
+### Summary
+Tim asked for a full overhaul of the site: technical foundation, design, UX, information architecture, and content, taken all the way to a v2 at the session's own judgment. The result is on the branch `worktree-v2`, built and reviewed, and waits for Tim's go before it is pushed to `main`.
+
+### What v2 is
+- **One idea:** everything since 1998 on one line. Jobs are bars, projects rings, articles orange ticks, media ink ticks. The line is on the home page and on top of the Timeline.
+- **Structure:** Timeline, Writing, Projects, Media, About. New: the Media page (59 items), 11 topic pages, 11 series pages, search in the archive, and preview images for every hosted article and project.
+- **Foundation:** Astro 6 with plain CSS and no Tailwind, content schemas that fail the build on a mistake, links between old articles resolved at build time, JSON-LD, `llms.txt`, and a Markdown copy of every hosted article.
+- **Content:** migration damage repaired in 217 articles, 24 missing articles added, a topic and a description for each article, and project pages corrected against public sources.
+
+### Decisions (Claude's, for Tim to confirm in the browser)
+- Serif type marks what Tim wrote, sans everything else, and orange means his writing and links. The orange is brighter than the terracotta of v1 and sits in one variable (`--mark`).
+- Lifeline starts on 2018-11-02, the date of the article that calls it "our newest product". Version 1 said 2020.
+- The Animalz row on the home page counts from 2021, when Tim joined; About and the Timeline list each role with its own years.
+- Three heavy animations stay as they are: smaller files showed visible blotches, and they load only when a reader scrolls to them.
+- Astro stays on 6. Astro 7 needs Node 22.23 or later.
+
+### Reviews
+- Round one: 56 confirmed findings, all handled. Two were left on purpose: the animations, and the head of `public/realm-of-lewilyn/`, which is another project's page.
+- Round two: 17 separate new findings, 15 fixed in code. One is a Cloudflare setting to check (below), and one was declined (the 2021 start year above).
+- Safari's engine was part of round two. It showed the external-link arrow as a dark box and the serif type sitting too low, which Chrome does not. Both are fixed.
+- Not tested: Firefox, a real iPhone, screen readers, and a real Cloudflare build.
+
+### Referenced
+- `scripts/audit-site.py` and `scripts/audit-medium.py` - run after every build; no missing links, no failures against the Medium export
+- `public/fonts/` - the two Literata files carry corrected line metrics, explained in `CLAUDE.md`
+
+### Tracked in Notion
+- **"Timmetz.nl: full v2 overhaul (design, structure, content, technical foundation)"** (Personal Tasks, `441edc77-7df2-8181-b9d1-cdde0cd9e903`, personal) - open until Tim has reviewed v2
+
+### Open items
+- [ ] Tim's go to publish, then check the Cloudflare build. If the Pages project still has the variable `NODE_VERSION=20` from the first setup, the Astro 6 build stops and the old site stays live; remove the variable, and `.node-version` decides
+- [ ] Move to Astro 7 once the build machine and the Mac run Node 22.23 or later
+
+### Continuation prompt
+Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-12-25 - v2-overhaul" (Session ID f7dc1164-3480-4467-bc4b-bbbf9f6cac4c). Context: v2 of timmetz.nl is finished on the branch `worktree-v2`. Continue with: the open items above. Paths: `src/`, `CLAUDE.md`, `public/_redirects`.
+
 <!-- END_OF_SESSION_LOG -->

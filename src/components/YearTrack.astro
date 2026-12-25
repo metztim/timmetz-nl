@@ -56,7 +56,7 @@ const link = (href: string) => (highlight ? {} : { href, tabindex: -1 });
         const shift = beside || (!right && bar.from === 0 && rings.some(ring => part(ring.start) < .02)) ? 16 : 0;
         return (
           <span class:list={['label', { low: bar.lane, starts: bar.starts, right }]} style={right ? `right:${((1 - bar.to) * 100).toFixed(2)}%` : `--l:calc(${(bar.from * 100).toFixed(2)}% + ${shift + (bar.forks ? 16 : 0)}px)`}>
-            <b>{full ? bar.job.company : bar.job.short}</b>{full && <span class="more"> {bar.job.title}{!highlight && ` ${yearRange(bar.job.start, bar.job.endDate)}${bar.job.place ? `, ${bar.job.place}` : ''}`}</span>}
+            <b>{bar.job.short}</b>{full && <span class="more"> {bar.job.title}{!highlight && ` ${yearRange(bar.job.start, bar.job.endDate)}`}{!highlight && bar.job.place && <span class="place">, {bar.job.place}</span>}</span>}
           </span>
         );
       })()}
@@ -81,12 +81,13 @@ const link = (href: string) => (highlight ? {} : { href, tabindex: -1 });
   .bar.forked { left: calc(var(--a) + 15px); width: calc(var(--w) - 15px); }
   .bar.starts { border-left: 2px solid var(--paper); }
   .fork { left: var(--a); top: calc(var(--y) - 2px); fill: none; stroke: var(--bar, var(--ink)); stroke-width: 5; }
-  .label { top: calc(var(--y) + 8px); font-size: 12px; line-height: 16px; color: var(--ink-2); white-space: nowrap; padding-right: 6px; left: var(--l); max-width: calc(100% - var(--l)); overflow: hidden; text-overflow: ellipsis; }
+  .label { top: calc(var(--y) + 8px); font-size: 12px; line-height: 16px; color: var(--ink-2); white-space: nowrap; left: var(--l); max-width: calc(100% - var(--l)); overflow: hidden; text-overflow: ellipsis; }
   .label.low { top: calc(var(--y) + 36px); }
   .label b { font-weight: 400; }
   .label.starts b, .still .label b { color: var(--ink); font-weight: 600; }
   .label.right { padding: 0; left: auto; max-width: none; }
   .more { display: none; }
+  @media (max-width: 819px) { .place { display: none; } }
   .tick { left: var(--m); bottom: calc(100% - var(--y) + 5px); width: 2px; height: var(--h); background: var(--mark); }
   .tick.media { background: var(--ink); }
   a.tick::before { content: ""; position: absolute; inset: -6px -1px -4px; }

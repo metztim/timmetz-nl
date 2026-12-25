@@ -26,7 +26,7 @@
 .prose pre { font: 14px/1.6 var(--mono); padding: 16px 18px; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--wash) !important; }
 .prose pre code { font: inherit; background: none; padding: 0; }
 .prose pre, .prose pre span { color: var(--shiki-light); }
-.dark .prose pre, .dark .prose pre span { color: var(--shiki-dark); }
+@media screen { .dark .prose pre, .dark .prose pre span { color: var(--shiki-dark); } }
 .prose table { display: block; overflow-x: auto; border-collapse: collapse; font: 400 15px/1.45 var(--sans); }
 .prose :is(th, td) { text-align: left; vertical-align: top; padding: 9px 18px 9px 0; border-bottom: 1px solid var(--rule); }
 .prose th { font-weight: 600; border-color: var(--ink); }

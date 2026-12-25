@@ -17,6 +17,8 @@ const { project } = Astro.props;
 const { title, description, role, startDate, endDate, status, url, urlLabel, repo, image, topic } = project.data;
 const { Content } = await render(project);
 const size = image && await sizeOf(image.src);
+// At most 780px wide and 640px high. A width that is known beforehand keeps the text still while the picture loads.
+const width = size && `width: min(100%, 780px, ${Math.round(640 * size.width / size.height)}px)`;
 const press = media.filter(item => item.project === project.id);
 // A project lists the articles on its topic, or the ones published under its own name.
 const all = topic ? onTopic(topic) : allWriting.filter(post => post.data.sourceName === title);
@@ -34,7 +36,7 @@ const allHref = topic ? `/writing/topics/${topic}/` : `/writing/?q=${encodeURICo
       {url && <a class="link" href={url}>{urlLabel ?? 'Visit'}<Out /></a>}
       {repo && repo !== url && <a class="link" href={repo}>Source<Out /></a>}
     </p>
-    {image && <img class="picture" src={image.src} alt={image.alt} {...size} />}
+    {image && <img class="picture" src={image.src} alt={image.alt} {...size} style={width} />}
     <div class="prose plain"><Content /></div>
   </article>
 
@@ -58,7 +60,7 @@ const allHref = topic ? `/writing/topics/${topic}/` : `/writing/?q=${encodeURICo
   .about { font-size: 20px; line-height: 1.35; color: var(--ink-2); margin-top: 12px; max-width: 32em; }
   .facts { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: baseline; margin: 18px 0 28px; font-size: 15px; color: var(--ink-2); }
   .facts .link { margin: 0; color: var(--ink); }
-  .picture { margin-bottom: 32px; max-width: min(100%, 780px); max-height: 640px; width: auto; outline: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); outline-offset: -1px; }
+  .picture { margin-bottom: 32px; height: auto; outline: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); outline-offset: -1px; }
   .rows :global(.entry a) { grid-template-columns: 92px minmax(0, 1fr); }
   .press a { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 0 8px; padding: 10px 0; align-items: baseline; }
   .press span:last-child { grid-column: 2; font-size: 14px; color: var(--ink-2); }

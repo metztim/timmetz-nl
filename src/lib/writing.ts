@@ -40,7 +40,7 @@ export function seriesOf(post: Post): { series: Series; part: number; posts: Pos
   return { series: found, part: found.ids.indexOf(post.id) + 1, posts: found.ids.map(getPost) };
 }
 
-/** Three pieces a reader of this one may want next: same main topic, nearest in time, selected first. */
+/** Three pieces a reader of this one may want next: on its main topic, selected first, nearest in time. */
 export function related(post: Post, count = 3): Post[] {
   const inSeries = new Set(seriesOf(post)?.series.ids ?? []);
   const picks = new Set(selected.map(item => item.id));
@@ -49,7 +49,7 @@ export function related(post: Post, count = 3): Post[] {
     (other.data.topics[0] === post.data.topics[0] ? 0 : 2) + (picks.has(other.id) ? 0 : 1);
   return allWriting
     .filter(other => other.id !== post.id && !other.data.minor && isHosted(other) && !inSeries.has(other.id)
-      && other.data.topics.some(topic => post.data.topics.includes(topic)))
+      && other.data.topics.includes(post.data.topics[0]))
     .sort((a, b) => score(a) - score(b) || distance(a) - distance(b))
     .slice(0, count);
 }

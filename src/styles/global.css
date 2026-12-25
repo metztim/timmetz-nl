@@ -86,8 +86,10 @@ a:hover > .title, a:hover h2, a:hover h3, a:hover b { color: var(--mark); }
   :root, :root.dark { --paper: Canvas; --ink: CanvasText; --ink-2: CanvasText; --axis: CanvasText; --mark: LinkText; }
   .base, .bar, .brick, .tick, .ring, .fork, .glyph, .bars i, .filters [aria-pressed="true"] { forced-color-adjust: none; }
   .out::after { forced-color-adjust: none; background: LinkText; }
+  .tooltip, .skip:focus { forced-color-adjust: none; }
 }
 @media print {
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .theme, .side nav, .foot, .filters, .find { display: none !important; }
+  h1, h2, h3, h4 { break-after: avoid; }
 }

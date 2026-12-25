@@ -2,14 +2,14 @@
 import Out from './Out.astro';
 import { isoDay, monthDay, year } from '../lib/dates';
 import { topics } from '../lib/topics';
-import { hrefOf, isHosted, readingMinutes, type Post } from '../lib/writing';
+import { hrefOf, isHosted, readingMinutes, summaryOf, type Post } from '../lib/writing';
 
 interface Props { post: Post; fullDate?: boolean }
 const { post, fullDate = false } = Astro.props;
 const { title, pubDate, updatedDate, sourceName, tags, minor, lang } = post.data;
 const refreshed = updatedDate && (year(updatedDate) === year(pubDate) ? monthDay(updatedDate) : `${year(updatedDate)}.${monthDay(updatedDate)}`);
 // What the archive search should find beyond the visible text.
-const extra = [sourceName ?? '', ...tags.map(tag => tag.replaceAll('-', ' ')), ...post.data.topics.map(topic => topics[topic].label)].join(' ').toLowerCase();
+const extra = [sourceName ?? '', ...tags.map(tag => tag.replaceAll('-', ' ')), ...post.data.topics.map(topic => topics[topic].label), summaryOf(post)].join(' ').toLowerCase();
 ---
 <li class:list={['entry', { minor }]} data-extra={extra}>
   <a href={hrefOf(post)}>

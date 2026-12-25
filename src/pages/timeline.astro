@@ -106,29 +106,36 @@ const FEW = 4;
   // Once the bar is stuck to the top, a change of filter keeps the year under it in place.
   const bar = buttons[0].closest('.bar')!;
   const rows = [...years.querySelectorAll<HTMLElement>('.row')];
+  const visible = (row: HTMLElement) => row.getClientRects().length > 0;
+  // The year a visitor was at counts until they scroll, also when a filter has no row for it.
+  let kept = -1, keptAt = -1;
   function change(kind: string) {
     const { top, bottom } = bar.getBoundingClientRect();
-    const at = top > 0 ? -1 : rows.findIndex(row => row.checkVisibility() && row.getBoundingClientRect().bottom > bottom + 16);
+    const at = kept >= 0 && Math.abs(scrollY - keptAt) < 1 ? kept
+      : top > 0 ? -1 : rows.findIndex(row => visible(row) && row.getBoundingClientRect().bottom > bottom + 16);
     show(kind);
+    kept = at;
     if (at < 0) return;
-    const shown = rows.filter(row => row.checkVisibility());
     const away = (row: HTMLElement) => Math.abs(rows.indexOf(row) - at);
-    shown.sort((a, b) => away(a) - away(b))[0]?.scrollIntoView();
+    rows.filter(visible).sort((a, b) => away(a) - away(b))[0]?.scrollIntoView();
+    keptAt = scrollY;
   }
   buttons.forEach(button => button.addEventListener('click', () => {
     change(button.dataset.kind!);
     history.replaceState(null, '', button.dataset.kind ? `#${button.dataset.kind}` : location.pathname);
   }));
   // The legend links to #work, #project, #writing, and #media; the line links to years.
-  function fromAddress() {
+  // Only a new visit or a new address scrolls: a reload or the Back button keeps the reader's place.
+  const fresh = (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined)?.type === 'navigate';
+  function fromAddress(event?: Event) {
     const target = location.hash.slice(1);
     if (buttons.some(button => button.dataset.kind && button.dataset.kind === target)) {
       show(target);
-      years.scrollIntoView();
+      if (event || fresh) years.scrollIntoView();
       return;
     }
     const row = rows.find(row => row.id === target);
-    if (row && !row.checkVisibility()) {
+    if (row && !visible(row)) {
       show('');
       row.scrollIntoView();
     }
@@ -147,7 +154,7 @@ const FEW = 4;
   .filters [aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
   .months { display: grid; grid-template-columns: repeat(12, 1fr); font: 12px/16px var(--mono); color: var(--ink-2); padding: 8px 0 5px; margin-left: var(--years); }
   .years { --years: 50px; scroll-margin-top: 80px; overflow-anchor: none; }
-  .years a, .years summary { scroll-margin-top: 92px; }
+  .years :global(a), .years summary { scroll-margin-top: 92px; }
   .row { display: grid; grid-template-columns: var(--years) minmax(0, 1fr); padding-top: 14px; scroll-margin-top: 92px; }
   .row h2 { font: 700 15px/20px var(--sans); letter-spacing: -.01em; padding-top: 10.5px; }
   .row.tall h2 { padding-top: 48.5px; }
