@@ -1,11 +1,12 @@
 ---
-// Marks a link that leaves the site. The no-break space keeps the arrow on the line of the last word,
-// and the arrow is painted in the middle of that line box, which is the middle of its capitals.
+// Marks a link that leaves the site. The no-break space keeps the arrow on the line of the last word.
+// The arrow is a box of its own, because Safari can't mask a piece of running text.
 ---
 <span class="out" role="img" aria-label="external">&nbsp;</span>
 <style>
-  .out {
-    padding-left: 10px; background: currentColor; opacity: .8;
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' fill='none' stroke='%23000' stroke-width='1.3'%3E%3Cpath d='M2 8 8 2M3.2 2H8v4.8'/%3E%3C/svg%3E") right center / 9px 9px no-repeat;
+  .out { position: relative; padding-left: 10px; opacity: .8; }
+  .out::after {
+    content: ""; position: absolute; right: 0; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; background: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' fill='none' stroke='%23000' stroke-width='1.3'%3E%3Cpath d='M2 8 8 2M3.2 2H8v4.8'/%3E%3C/svg%3E") center / contain no-repeat;
   }
 </style>

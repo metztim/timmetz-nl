@@ -85,7 +85,7 @@ a:hover > .title, a:hover h2, a:hover h3, a:hover b { color: var(--mark); }
 @media (forced-colors: active) {
   :root, :root.dark { --paper: Canvas; --ink: CanvasText; --ink-2: CanvasText; --axis: CanvasText; --mark: LinkText; }
   .base, .bar, .brick, .tick, .ring, .fork, .glyph, .bars i, .filters [aria-pressed="true"] { forced-color-adjust: none; }
-  .out { forced-color-adjust: none; background: LinkText; }
+  .out::after { forced-color-adjust: none; background: LinkText; }
 }
 @media print {
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
