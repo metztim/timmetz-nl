@@ -4,12 +4,14 @@ title: "Enabling Tomorrow Ep 08: Vimbayi Kajese"
 description: "Interview with the founder/CEO of #Adtags on increasing Black representation."
 pubDate: 2020-07-31
 sourceName: "KaiOS"
+topics: [digital-inclusion]
+kind: interview
 tags: ["enabling-tomorrow","digital-inclusion","emerging-markets"]
 ---
 
 Originally published on kaiostech.com on 31 July 2020. The original page is no longer online; this is the text from [an archived copy](https://web.archive.org/web/20250216123018/https://www.kaiostech.com/enabling-tomorrow-ep-08-vimbayi-kajese/).
 
-![Enabling Tomorrow title card for episode 08 with a portrait of Vimbayi Kajese, founder and CEO of #Adtags](/images/kaios/enabling-tomorrow-ep-08-vimbayi-kajese/Enabling-Tomorrow-Ep-08-Vimbayi-Kajese_Hero.png)
+![Enabling Tomorrow title card for episode 08 with a portrait of Vimbayi Kajese, founder and CEO of #Adtags](/images/kaios/enabling-tomorrow-ep-08-vimbayi-kajese/Enabling-Tomorrow-Ep-08-Vimbayi-Kajese_Hero.webp)
 
 In *Enabling Tomorrow* we interview changes agents working at the forefront of tech, innovation, and digital inclusion in emerging markets. **New episodes every week.**
 

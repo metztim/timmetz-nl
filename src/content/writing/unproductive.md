@@ -1,8 +1,11 @@
 ---
 title: "How to Be as Unproductive as Possible"
-description: "For most of us, the challenge is to get more productive. But there are some folks out there wondering how to be less productive."
+description: "A tongue-in-cheek guide to getting less done, from constant notifications to a second bottle of wine."
 pubDate: 2015-04-24
 sourceName: "Saent"
+topics: [focus, life]
+kind: essay
+saentEnded: true
 tags: ["saent","change-distraction-habits-prioritising-productivity-self-improvement-tricks"]
 mediumUrl: "https://medium.com/@timmetz/how-to-be-as-unproductive-as-possible-aa0f96c89fc6"
 ---

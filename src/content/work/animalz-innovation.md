@@ -1,7 +1,7 @@
 ---
-title: "Director of Marketing & Innovation"
+title: "Director of AI & Product"
 company: "Animalz"
-description: "Leading marketing and AI innovation at a B2B content marketing agency."
+description: "Building the AI systems of a B2B content marketing agency."
 startDate: 2024-01-01
 location: "Remote (Koh Samui, Thailand)"
 highlights:
@@ -11,4 +11,4 @@ highlights:
 relatedProjects: ["claude-code-plugins"]
 ---
 
-Leading marketing and AI innovation at Animalz. The core of the role is building the agency's AI infrastructure: capturing brand voice, automating content workflows, and figuring out what AI-assisted editorial quality actually looks like in production.
+I started this role as Director of Marketing & Innovation. The core of the work is the agency's AI infrastructure: capturing brand voice, automating content workflows, and finding out what good AI-assisted editing looks like in daily production.

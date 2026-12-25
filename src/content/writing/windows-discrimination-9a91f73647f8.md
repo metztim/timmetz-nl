@@ -4,6 +4,9 @@ description: "How we neglected Windows during our software development and what 
 pubDate: 2016-04-22
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/windows-discrimination-9a91f73647f8"
+topics: [startup, technology]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

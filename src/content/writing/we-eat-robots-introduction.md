@@ -1,9 +1,12 @@
 ---
 # Source: We Eat Robots post 1, https://www.weeatrobots.com/p/we-eat-robots-introduction, published 2023-03-21
 title: "We Eat Robots: An Introduction"
-description: "Become a productive superhero, not an algorithm's lunch."
+description: "Why I started We Eat Robots, a newsletter about using AI at work and in life."
 pubDate: 2023-03-21
 draft: false
+topics: [ai]
+kind: announcement
+minor: true
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 21 March 2023.

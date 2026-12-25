@@ -1,8 +1,10 @@
 ---
 title: "Why Saent is a remote company"
-description: "Working from home, a coffee shop, or even a remote tropical island all sound fantastic. Combined with the entrepreneurial dream of owning your own business it might even be heaven. But here’s what building a remote company is really like."
+description: "What two years of running Saent across six countries taught me about solitude, hiring, communication, and trust in a remote team."
 pubDate: 2017-01-09
 sourceName: "Saent"
+topics: [teams, startup]
+kind: essay
 tags: ["saent","remote-work"]
 ---
 

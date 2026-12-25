@@ -1,8 +1,11 @@
 ---
 title: "Calm Your Mind and Overcome Almost Any Challenge"
-description: "What is the most important thing you’ve ever learned? Walking? Reading? Counting? Or perhaps how to take care of yourself? Managing money? Do your job? Recognize emotions? Human psychology? Loving someone else? Loving yourself? It’s a simple question, yet not an easy one."
+description: "How meditation and Stoicism taught me to separate what happens from what I think about it, and helped me start a company again."
 pubDate: 2015-04-12
 sourceName: "Saent"
+topics: [life, focus]
+kind: essay
+saentEnded: true
 tags: ["saent","books-brain-change-essentialism-lifestyle-mindfulness-mindset-self-improvement-stoicism-thinking"]
 ---
 

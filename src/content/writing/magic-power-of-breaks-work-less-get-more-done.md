@@ -1,8 +1,10 @@
 ---
 title: "The Magic Power of Breaks: Work Less and Get More Done"
-description: "An important component of our macOS application Lifeline is taking sufficient breaks, and in this article, I’ll explain why."
+description: "Why working more hours gets less done, what keeps us at our desks anyway, and why a break every hour is the simplest fix."
 pubDate: 2018-06-16
 sourceName: "Saent"
+topics: [focus, lifeline]
+kind: essay
 tags: ["saent"]
 ---
 

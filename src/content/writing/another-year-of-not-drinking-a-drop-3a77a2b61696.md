@@ -1,9 +1,11 @@
 ---
 title: "Another Year of Not Drinking a Drop"
-description: "After four years of drinking, the main question is still \"why?\", why would anyone want to completely give up drinking alcohol?"
+description: "After four years without alcohol I have a simple answer to why I stopped: I’m happier, and more consistently so."
 pubDate: 2018-06-06
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/another-year-of-not-drinking-a-drop-3a77a2b61696"
+topics: [life]
+kind: essay
 tags: ["medium"]
 ---
 

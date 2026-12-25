@@ -1,9 +1,11 @@
 ---
 title: "Return of The Logo"
-description: "Why to put a logo on your product?"
+description: "We took the logo off the Saent button on principle. Testing the prototypes showed why we had to put it back."
 pubDate: 2016-04-30
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/return-of-the-logo-1dc632ed6d56"
+topics: [startup, technology]
+kind: essay
 tags: ["medium"]
 ---
 

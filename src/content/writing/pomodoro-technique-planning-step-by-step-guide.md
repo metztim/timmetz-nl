@@ -1,8 +1,10 @@
 ---
 title: "Pomodoro planning: Step-by-step guide to track and finish work with 🍅s (incl. free template)"
-description: "By tracking your 🍅 average, you get a more accurate picture of how much productive work you can do in a day or week."
+description: "How I count 25-minute tomatoes to plan my work and estimate how much I can finish in a day or week."
 pubDate: 2023-02-18
 sourceName: "Saent"
+topics: [focus, lifeline]
+kind: how-to
 tags: ["saent"]
 ---
 

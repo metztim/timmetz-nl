@@ -1,9 +1,12 @@
 ---
 title: "About Those Rumors of the Business Plan’s Death…"
-description: "Thank God startup founders are no longer expected to go through the ordeal of writing a 40+ page business plan."
+description: "Why I wrote a 42-page business plan for Saent when investors no longer ask for one, and what the month of writing taught us."
 pubDate: 2015-10-15
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/about-those-rumors-of-the-business-plan-s-death-1bbafe31b929"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

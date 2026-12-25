@@ -1,9 +1,11 @@
 ---
 title: "Contrast Is What Makes Life Interesting"
-description: "I realized how little I actually need, and how much fun you have when everything is not perfectly smooth and arranged and taken care of."
+description: "Going from a Hong Kong Hyatt to my wife’s rural Chinese hometown within 24 hours showed me that contrast is what makes life interesting."
 pubDate: 2018-05-30
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/contrast-is-what-makes-life-interesting-8eadcecf974f"
+topics: [life]
+kind: essay
 tags: ["medium"]
 ---
 

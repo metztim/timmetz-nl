@@ -1,9 +1,11 @@
 ---
 title: "The Devil Is In The Details"
-description: "I thought this saying means details are important. That details is where the battle is won. I was wrong."
+description: "We perfected time zones on Saent’s leaderboard before the core worked. Basecamp’s Getting Real showed me the mistake."
 pubDate: 2018-06-07
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/the-devil-is-in-the-details-d0248253354b"
+topics: [startup]
+kind: essay
 tags: ["medium"]
 ---
 

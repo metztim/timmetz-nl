@@ -1,8 +1,10 @@
 ---
 title: "A theory from 1865 explains why you keep getting busier"
-description: "Why are we busier despite our productivity tools becoming more advanced? Why do improved time management skills not result in less work and more leisure time?"
+description: "Jevons Paradox says efficiency increases consumption. It explains why better productivity tools make us busier, and what to do about it."
 pubDate: 2022-12-21
 sourceName: "Saent"
+topics: [focus, technology]
+kind: essay
 tags: ["saent"]
 ---
 

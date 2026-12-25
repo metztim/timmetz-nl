@@ -1,9 +1,12 @@
 ---
 title: "What You Can Learn About Strategy From Elon Musk’s SpaceX"
-description: "Good strategy almost always looks simple and does not take a thick deck of PowerPoint slides to explain."
+description: "Elon Musk can explain his plan for Mars in a few sentences. I needed 3,000 words for our crowdfunding strategy."
 pubDate: 2015-08-25
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/what-you-can-learn-about-strategy-from-elon-musk-s-spacex-c19dde3fef5c"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

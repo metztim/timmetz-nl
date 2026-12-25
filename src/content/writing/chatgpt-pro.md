@@ -6,5 +6,7 @@ updatedDate: 2026-05-01
 originalUrl: "https://www.animalz.co/blog/chatgpt-pro"
 sourceName: "Animalz"
 excerpt: "Breaks down OpenAI's ChatGPT subscription tiers and model families to guide the upgrade decision."
+topics: [ai]
+kind: how-to
 tags: ["ai","chatgpt","tools"]
 ---

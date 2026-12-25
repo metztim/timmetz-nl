@@ -1,8 +1,10 @@
 ---
 title: "Thrive book review and summary"
-description: "In Thrive, Arianna Huffington makes an impassioned and compelling case for the need to redefine what it means to be successful in today's world."
+description: "My review of Thrive by Arianna Huffington: a message I support, buried under repetition and quotes."
 pubDate: 2021-08-29
 sourceName: "Saent"
+topics: [books]
+kind: book-review
 tags: ["saent"]
 mediumUrl: "https://medium.com/just-finished/thrive-e1f72470c487"
 ---

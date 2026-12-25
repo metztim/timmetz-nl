@@ -3,6 +3,8 @@ title: "The Scar of War"
 description: "Diary from Moroto, Uganda, on the legacy of war."
 pubDate: 2006-02-02
 sourceName: "Inside Africa"
+topics: [travel]
+kind: travel-diary
 tags: ["inside-africa", "africa", "travel"]
 ---
 

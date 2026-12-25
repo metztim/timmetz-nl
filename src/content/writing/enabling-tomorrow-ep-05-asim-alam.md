@@ -5,5 +5,7 @@ pubDate: 2020-06-15
 originalUrl: "https://www.youtube.com/watch?v=eqfjLKA3qNE"
 sourceName: "KaiOS"
 excerpt: "Interview with the CEO of WebDoc (former Telenor digital & financial inclusion director) on online medical assistance in Pakistan."
+topics: [digital-inclusion]
+kind: interview
 tags: ["enabling-tomorrow","digital-inclusion","healthtech"]
 ---

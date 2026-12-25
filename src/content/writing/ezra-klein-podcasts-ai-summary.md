@@ -4,6 +4,8 @@ title: "Inside the Minds of AI Pioneers: Lessons from Ezra Klein's Podcast"
 description: "Nine takeaways from three insightful Ezra Klein podcasts on AI."
 pubDate: 2024-05-12
 draft: false
+topics: [ai, technology]
+kind: roundup
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 12 May 2024.

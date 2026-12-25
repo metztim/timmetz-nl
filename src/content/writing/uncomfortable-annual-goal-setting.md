@@ -1,8 +1,10 @@
 ---
 title: "Time to get uncomfortable: set a goal you dread (mine is about 💰)"
-description: "I set a bold and uncomfortable goal for this year: double my income. Here's the process I followed so you can create an ambitious objective and push yourself to grow, too."
+description: "My one goal for 2023 is to double my income to $200,000. How I got there, and how to set a goal that scares you."
 pubDate: 2023-01-16
 sourceName: "Saent"
+topics: [life, startup]
+kind: essay
 tags: ["saent"]
 ---
 

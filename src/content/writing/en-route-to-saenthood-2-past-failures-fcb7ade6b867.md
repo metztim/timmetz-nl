@@ -1,9 +1,12 @@
 ---
 title: "En Route to Saenthood: #2 Past Failures"
-description: "What would you do if you were absolutely certain you couldn’t fail?"
+description: "How one question on a night outside Beijing made me face past failures and decide to build a company again."
 pubDate: 2015-03-05
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-2-past-failures-fcb7ade6b867"
+topics: [startup, life]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

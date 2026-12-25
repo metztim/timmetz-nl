@@ -4,6 +4,9 @@ description: "“I want to build a productivity button,” I told Russell in our
 pubDate: 2015-05-02
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-11-ignorance-is-hardware-bliss-22a38ff7fb01"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

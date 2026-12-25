@@ -4,6 +4,8 @@ title: "How KaiOS helps carriers transform their business models"
 description: "How mobile carriers in emerging markets can transform their business models to serve subscribers still stuck on 2G networks."
 pubDate: 2018-05-14
 sourceName: "KaiOS"
+topics: [digital-inclusion, startup]
+kind: essay
 tags: ["kaios","mobile","emerging-markets"]
 ---
 

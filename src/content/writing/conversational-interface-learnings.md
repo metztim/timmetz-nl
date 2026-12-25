@@ -1,8 +1,11 @@
 ---
 title: "What we learned designing our conversational interface"
-description: "We announced Saent’s first conversational user interface in a blog post in January 2016. Now almost a full year later, we’ve gone through several iterations on that initial design and learned a lot along the way."
+description: "A pointer to my InVision guest post on what we got right and wrong designing Saent’s conversational interface."
 pubDate: 2016-12-22
 sourceName: "Saent"
+topics: [technology, lifeline]
+kind: announcement
+minor: true
 tags: ["saent","design-guest-post-product"]
 ---
 

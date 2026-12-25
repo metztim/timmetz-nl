@@ -1,9 +1,12 @@
 ---
 title: "The Next Chapter of The Saent Story"
-description: "Hi there,"
+description: "A request to followers of our startup diary to vote Saent onto the main stage at a conference by The Next Web in New York, in November 2016."
 pubDate: 2016-11-04
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/the-next-chapter-of-the-saent-story-3e3d44bee8d8"
+topics: [startup]
+kind: announcement
+minor: true
 tags: ["medium", "saent"]
 ---
 

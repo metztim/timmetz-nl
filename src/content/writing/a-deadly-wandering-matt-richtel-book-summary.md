@@ -1,8 +1,10 @@
 ---
 title: "A Deadly Wandering book summary"
-description: "There are many things we can all learn from the story of Regie Shaw. The one that stands out most is probably this: each one of us could have easily been him, and still any one of us can easily become him."
+description: "Matt Richtel’s book on a fatal texting-while-driving crash changed how I see the pull of devices on our attention."
 pubDate: 2015-01-30
 sourceName: "Saent"
+topics: [books, focus]
+kind: book-review
 tags: ["saent","books-distraction-focus-habits-lifestyle-trends"]
 mediumUrl: "https://medium.com/@timmetz/a-deadly-wandering-living-with-distraction-book-review-698ad6e2d722"
 ---

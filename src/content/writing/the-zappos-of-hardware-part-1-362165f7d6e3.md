@@ -1,9 +1,12 @@
 ---
 title: "The Zappos of Hardware? - Part 1"
-description: "Many pioneering companies are thriving without managers. Can we?"
+description: "Companies such as Buffer and Zappos run without traditional managers. I consider why that appeals to me and whether Saent could do it."
 pubDate: 2015-06-07
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-362165f7d6e3"
+topics: [teams, startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

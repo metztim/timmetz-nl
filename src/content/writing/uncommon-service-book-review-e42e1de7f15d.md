@@ -1,9 +1,11 @@
 ---
 title: "Uncommon Service (book review)"
-description: "Learn why the customer is not king plus many other surprising insights and strategies to achieve service excellence."
+description: "My review of Uncommon Service by Frances Frei and Anne Morriss: to excel at service, choose what to do badly."
 pubDate: 2016-10-09
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/uncommon-service-book-summary-e42e1de7f15d"
+topics: [books]
+kind: book-review
 tags: ["medium"]
 ---
 

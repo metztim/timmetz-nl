@@ -1,8 +1,11 @@
 ---
 title: "20 Easy Things You Can Do This Weekend, to Improve Productivity Next Week"
-description: "Let’s not waste your time with a fluffy intro about why you should improve productivity. I’m sure the title of this article caught your eye for a reason, else you wouldn’t be here."
+description: "Twenty simple tweaks to notifications, planning, automation, and learning that you can set up on a Sunday afternoon."
 pubDate: 2015-03-19
 sourceName: "Saent"
+topics: [focus]
+kind: roundup
+saentEnded: true
 tags: ["saent","automation-distraction-evernote-focus-goals-pomodoro-technique-saying-no-time-management-tricks"]
 ---
 

@@ -1,8 +1,11 @@
 ---
 title: "Overheat warning (Lifeline feature)"
-description: "As a Lifeline user, I want to get nudged when I've been in a session for too long without a break. This feature addresses that need."
+description: "The feature spec for Lifeline’s overheat warning, which nudges you to take a break after 90 minutes of work."
 pubDate: 2021-07-23
 sourceName: "Saent"
+topics: [lifeline, focus]
+kind: announcement
+minor: true
 tags: ["saent"]
 ---
 

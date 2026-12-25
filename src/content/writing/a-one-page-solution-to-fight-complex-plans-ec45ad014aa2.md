@@ -1,9 +1,12 @@
 ---
 title: "A One Page Solution To Fight Complex Plans"
-description: "How to make even the most complex plans simple? Greg Brenneman, CEO of CCMP Capital, has the answer."
+description: "Tips from CEO Greg Brenneman on getting a complex plan down to one page."
 pubDate: 2018-05-27
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/a-one-page-solution-to-fight-complex-plans-ec45ad014aa2"
+topics: [teams]
+kind: essay
+minor: true
 tags: ["medium"]
 ---
 

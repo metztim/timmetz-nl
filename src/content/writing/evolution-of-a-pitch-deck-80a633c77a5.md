@@ -1,9 +1,11 @@
 ---
 title: "Evolution of a Pitch (Deck)"
-description: "Putting a pitch deck together is a fine art. Here’s the evolution of Saent’s."
+description: "How Saent's pitch changed over four rounds of fundraising, what each version got wrong, and what investors told us."
 pubDate: 2017-01-23
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/evolution-of-a-pitch-deck-80a633c77a5"
+topics: [startup, content]
+kind: essay
 tags: ["medium", "saent"]
 ---
 

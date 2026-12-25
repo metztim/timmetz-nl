@@ -1,8 +1,10 @@
 ---
 title: "The Five Principles of Saent Lifeline"
-description: "Find calm, do great work, and live a fulfilling life. That’s what Saent is all about. Our newest product—a desktop application for macOS called Saent Lifeline—helps you achieve these goals."
+description: "Five ideas behind our app Lifeline, from ending Swiss cheese days to using routine to fuel creative work."
 pubDate: 2018-11-02
 sourceName: "Saent"
+topics: [lifeline, focus]
+kind: essay
 tags: ["saent"]
 ---
 

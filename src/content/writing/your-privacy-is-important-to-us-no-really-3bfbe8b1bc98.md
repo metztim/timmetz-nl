@@ -1,9 +1,12 @@
 ---
 title: "Your Privacy is Important to Us (No, Really)"
-description: "Treating your data the right way."
+description: "What Saent does with your data, from peer-to-peer encryption to full deletion, and why privacy takes actions."
 pubDate: 2016-08-17
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/your-privacy-is-important-to-us-no-really-3bfbe8b1bc98"
+topics: [startup, technology]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

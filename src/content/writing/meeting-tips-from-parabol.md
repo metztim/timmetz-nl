@@ -1,8 +1,11 @@
 ---
 title: "Meeting tips you haven't heard before"
-description: "I recently wrote an article with meeting tips for the blog of Parabol, an agile meeting tool for remote teams."
+description: "Four meeting tips that were new to me when I wrote a list of 29 for Parabol’s blog."
 pubDate: 2022-12-07
 sourceName: "Saent"
+topics: [teams]
+kind: announcement
+minor: true
 tags: ["saent"]
 ---
 

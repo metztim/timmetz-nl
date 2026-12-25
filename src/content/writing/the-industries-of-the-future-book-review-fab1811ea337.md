@@ -1,9 +1,11 @@
 ---
 title: "The Industries of The Future — book review"
-description: "This book gives you a front-row seat peeking into the future of a wide range of fascinating industries and other upcoming innovations."
+description: "A review of Alec Ross's The Industries of the Future, a tour of robotics, finance, and cybersecurity by a former State Department advisor."
 pubDate: 2016-05-08
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/the-industries-of-the-future-book-review-fab1811ea337"
+topics: [books, technology]
+kind: book-review
 tags: ["medium"]
 ---
 

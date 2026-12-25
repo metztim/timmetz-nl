@@ -1,9 +1,12 @@
 ---
 title: "Will this face save my Apple Watch?"
-description: "My Apple Watch experience has mainly been a disappointment. For the past two years, I’ve sometimes used it for running."
+description: "After two disappointing years with my Apple Watch, the new Siri watch face finally makes it useful."
 pubDate: 2017-09-24
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/will-this-face-save-my-apple-watch-796984196192"
+topics: [technology]
+kind: essay
+minor: true
 tags: ["medium"]
 ---
 

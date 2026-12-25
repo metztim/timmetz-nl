@@ -3,6 +3,8 @@ title: "On the Road Again"
 description: "Diary from the road to Lodwar, Kenya."
 pubDate: 2006-01-27
 sourceName: "Inside Africa"
+topics: [travel]
+kind: travel-diary
 tags: ["inside-africa", "africa", "travel"]
 ---
 

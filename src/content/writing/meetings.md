@@ -1,8 +1,10 @@
 ---
 title: "The Best Meetings of My Life"
-description: "What do meetings have in common with the following conversation topics? Banks. The weather. Pollution in Beijing (for those living in China). Facebook. Taxes. Politicians. Your football team’s coach after a lost match."
+description: "Six types of meetings that worked for me, from the daily huddle to the one-on-one, and how to run each of them."
 pubDate: 2015-03-27
 sourceName: "Saent"
+topics: [teams]
+kind: how-to
 tags: ["saent","coaching-management-meetings"]
 ---
 

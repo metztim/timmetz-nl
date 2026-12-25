@@ -4,6 +4,8 @@ description: "Running outside builds mental strength and makes a visit to the gy
 pubDate: 2018-05-26
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/the-lion-in-the-gym-81d34fcca37a"
+topics: [life, focus]
+kind: essay
 tags: ["medium"]
 ---
 

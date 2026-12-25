@@ -1,9 +1,12 @@
 ---
 title: "What We’re Learning During Our Crowdfunding Campaign"
-description: "(Reporting Mid-Flight)"
+description: "Nine days into our $100,000 Indiegogo campaign: ten lessons about press, launch day, goals, and staying sane."
 pubDate: 2015-07-16
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/what-we-re-learning-during-our-crowdfunding-campaign-9cbe261073b9"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

@@ -3,6 +3,8 @@ title: "The Pomodoro Technique book summary and review: Master your time"
 description: "Uncover overlooked elements of the Pomodoro Technique with insights from the official book."
 pubDate: 2023-04-17
 sourceName: "Saent"
+topics: [books, focus]
+kind: book-review
 tags: ["saent"]
 ---
 

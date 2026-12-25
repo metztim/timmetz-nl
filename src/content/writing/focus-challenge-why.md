@@ -1,8 +1,11 @@
 ---
 title: "The 30 Minutes of Focus Challenge: Why?"
-description: "Can you focus for half an hour on one thing? If research by Gloria Mark is correct, there’s a good chance the answer is “no.”"
+description: "Most of us can’t focus on one thing for half an hour. Why that is, and why we started a daily 30-minute challenge."
 pubDate: 2016-12-07
 sourceName: "Saent"
+topics: [focus]
+kind: essay
+saentEnded: true
 tags: ["saent","focus-productivity"]
 ---
 

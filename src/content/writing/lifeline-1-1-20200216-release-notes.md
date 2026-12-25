@@ -1,8 +1,11 @@
 ---
 title: "Lifeline 1.1 (20200216) release notes"
-description: "A new version of Lifeline is out. Here are the main updates: Keyboard shortcuts are here; check them out in Preferences. You can now disable the auto-timer popup, handy when you’re not using your computer for work."
+description: "Lifeline 1.1 adds keyboard shortcuts, an option to turn off the auto-timer popup, and redesigned reminders."
 pubDate: 2020-02-25
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent","lifeline-product-release-notes"]
 ---
 

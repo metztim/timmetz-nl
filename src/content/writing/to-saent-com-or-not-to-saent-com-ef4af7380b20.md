@@ -1,9 +1,12 @@
 ---
 title: "To Saent.com or Not to Saent.com?"
-description: "Is spending hard-earned cash on an expensive .com name worth if for a startup?"
+description: "How we bargained a domain broker down from $5,000 to $2,000 for saent.com, and why it was worth the money."
 pubDate: 2016-11-02
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/to-saent-com-or-not-to-saent-com-ef4af7380b20"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

@@ -1,9 +1,13 @@
 ---
 title: "Special Saent offer on Product Hunt"
-description: "Hi there,"
+description: "A July 2015 Product Hunt offer: two Saent buttons with lifetime software for $99."
 pubDate: 2015-07-27
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/special-saent-offer-on-product-hunt-1f22fe685693"
+topics: [startup]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["medium", "saent"]
 ---
 

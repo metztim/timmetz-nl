@@ -1,8 +1,10 @@
 ---
 title: "The surprising ups and downs of my ChatGPT productivity experiment"
-description: "A week-long ChatGPT productivity experiment reveals both its shortcomings and potential."
+description: "I spent a week with ChatGPT as my productivity assistant. It failed at planning my days but proved useful in three other ways."
 pubDate: 2023-03-31
 sourceName: "Saent"
+topics: [ai, focus]
+kind: essay
 tags: ["saent"]
 ---
 

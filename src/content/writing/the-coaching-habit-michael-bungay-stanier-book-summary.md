@@ -1,8 +1,10 @@
 ---
 title: "The Coaching Habit: quick reference guide"
-description: "In Michael Bungay Stanier's The Coaching Habit, coaching becomes a regular, informal part of your day so managers and their teams can work less hard and have more impact."
+description: "A quick reference guide to the seven questions and the main tactics in Michael Bungay Stanier’s The Coaching Habit."
 pubDate: 2021-08-29
 sourceName: "Saent"
+topics: [books, teams]
+kind: book-review
 tags: ["saent"]
 mediumUrl: "https://medium.com/just-finished/the-coaching-habit-quick-reference-guide-2ffe057a3354"
 ---

@@ -1,9 +1,11 @@
 ---
 title: "Superforecasting"
-description: "The Art and Science of Prediction"
+description: "My review of Superforecasting by Philip Tetlock and Dan Gardner: useful for better predictions, but twice as long as needed."
 pubDate: 2016-01-23
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/superforecasting-4f25ebddcc3"
+topics: [books]
+kind: book-review
 tags: ["medium"]
 ---
 

@@ -1,8 +1,10 @@
 ---
 title: "Hamlet’s Blackberry book review and summary"
-description: "if you’ve ever felt technology (especially the internet) is getting the better of you or those around you, this book provides a unique view on the problem and how we might get ourselves out of it."
+description: "William Powers looks to Socrates, Seneca, and Franklin for ways to live well with devices that are always connected."
 pubDate: 2021-08-21
 sourceName: "Saent"
+topics: [books, technology]
+kind: book-review
 tags: ["saent"]
 mediumUrl: "https://medium.com/just-finished/hamlet-s-blackberry-432c28c7d456"
 ---

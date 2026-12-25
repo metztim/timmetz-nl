@@ -1,8 +1,11 @@
 ---
 # Source: We Eat Robots post 20, https://www.weeatrobots.com/p/increase-your-productivity-with-ai, published 2024-04-28
+description: "Eight steps for working with AI, from paying for the right tools to building a reference library and asking it to challenge you."
 title: "Increase Your Productivity with AI: A Step-by-Step Beginner’s Guide"
 pubDate: 2024-04-28
 draft: false
+topics: [ai, focus]
+kind: how-to
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 28 April 2024.
@@ -81,7 +84,7 @@ The solution? **Create a simple system to store and organize your AI prompts.** 
 
 Within tools like ChatGPT and Claude, mark conversations you often return to with emojis. That way, you can quickly find them instead of searching through a wall of text.
 
-![Claude conversation list with most titles pixelated and several marked with magnifying glass and memo emojis](/images/we-eat-robots/increase-your-productivity-with-ai/3093da3d-383b-48af-8c44-f41c5889a396_1266x1532.png)
+![Claude conversation list with most titles pixelated and several marked with magnifying glass and memo emojis](/images/we-eat-robots/increase-your-productivity-with-ai/3093da3d-383b-48af-8c44-f41c5889a396_1266x1532.webp)
 
 *I use different emojis for different types of tasks and conversations. For example, the 📝 indicates an article I’m working on.*
 
@@ -125,7 +128,7 @@ For example, Gregory Shove, [CEO at Section](https://www.linkedin.com/posts/greg
 
 The key is to identify the pain points in your workflow and experiment with different AI solutions until you find the ones that make the most significant difference in your productivity.
 
-![xkcd table of how long you can spend making a routine task faster, by time saved and how often you do it](/images/we-eat-robots/increase-your-productivity-with-ai/df55d6b4-c50c-4281-bb59-55e62435d4d4_1141x927.jpg)
+![xkcd table of how long you can spend making a routine task faster, by time saved and how often you do it](/images/we-eat-robots/increase-your-productivity-with-ai/df55d6b4-c50c-4281-bb59-55e62435d4d4_1141x927.webp)
 
 *This overview from [Is It Worth the Time?](https://xkcd.com/1205/) shows when the time invested in making a task more efficient pays off. AI dramatically changes the stakes because the potential to shave off large amounts of time has increased exponentially.*
 

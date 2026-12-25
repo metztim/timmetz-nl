@@ -1,8 +1,10 @@
 ---
 title: "The Case Against Scheduling in The Evening"
-description: "Many productivity experts recommend planning your next day the evening before. It allows you to “hit the ground running.” For me this doesn’t work."
+description: "I plan my day in the morning, not the evening before, because prioritizing takes the energy I no longer have at night."
 pubDate: 2018-05-20
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent"]
 ---
 

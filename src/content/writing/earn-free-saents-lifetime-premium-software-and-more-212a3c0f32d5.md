@@ -1,9 +1,13 @@
 ---
 title: "Earn free Saents, lifetime Premium software and more"
-description: "Hi there!"
+description: "A referral offer from the last weeks of our Indiegogo campaign: free Saent devices and software for bringing in backers."
 pubDate: 2015-08-19
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/earn-free-saents-lifetime-premium-software-and-more-212a3c0f32d5"
+topics: [startup, lifeline]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["medium", "saent"]
 ---
 

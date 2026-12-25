@@ -1,9 +1,12 @@
 ---
 title: "34 Mistakes We Made During Our Crowdfunding Campaign"
-description: "After publishing our entire strategy online before launch, we kicked off our campaign to raise $100K in one month. Here’s what happened."
+description: "Everything that went wrong when we set out to raise $100K for Saent on Indiegogo, from a weak email list to a goal we had to halve."
 pubDate: 2015-11-10
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/34-mistakes-we-made-during-our-crowdfunding-campaign-8fdf877015d1"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

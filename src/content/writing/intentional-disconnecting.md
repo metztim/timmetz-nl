@@ -1,8 +1,10 @@
 ---
 title: "2011-2012: The crazy idea of intentional disconnecting"
-description: "Hamlet's Blackberry argues we are getting too connected, with ramifications for our mental well-being, relationships, and happiness. What author William Powers described instantly resonated."
+description: "How constant travel for DanceTrippin and the book Hamlet's Blackberry led me to Doctor Disconnect, my first attempt to help people go offline."
 pubDate: 2022-05-02
 sourceName: "Saent"
+topics: [focus, startup]
+kind: essay
 tags: ["saent"]
 ---
 

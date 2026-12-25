@@ -1,9 +1,12 @@
 ---
 title: "WANTED: Editor to join long writing journey and make it less winding"
-description: "I’ve been writing on and off for large parts of my life. Until late 2020 it was always on the fringes of other jobs and activities. Since…"
+description: "My 2022 call for an editor to help me finish several book drafts about productivity."
 pubDate: 2022-03-20
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/wanted-editor-to-join-long-writing-journey-and-make-it-less-winding-86902abb364e"
+topics: [content, life]
+kind: announcement
+minor: true
 tags: ["medium"]
 ---
 

@@ -1,9 +1,11 @@
 ---
 title: "In Search of The Perfect Day"
-description: "Imagine a perfect day. Wouldn’t you want more of those?"
+description: "Why I want more perfect days, and why no template or five-step list can give them to you."
 pubDate: 2018-02-01
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/in-search-of-the-perfect-day-2648b7500404"
+topics: [focus, life]
+kind: essay
 tags: ["medium", "saent"]
 ---
 

@@ -1,8 +1,10 @@
 ---
 title: "Get More Done by Taking Your Time"
-description: "\"Having a lot to do isn’t the same as actually getting a lot done. Most of the time, people who have a lot to do end up doing a lot of unimportant, unnecessary things.” Leo Babauta"
+description: "Six habits that helped me get more done in fewer hours, from 90-minute blocks to letting important emails wait a day."
 pubDate: 2014-12-03
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent","decision-making-email-essentialism-evernote-planning-prioritising-saying-no-time-management-work-rhythm"]
 mediumUrl: "https://medium.com/@timmetz/get-more-done-by-taking-your-time-d42117d503ae"
 ---

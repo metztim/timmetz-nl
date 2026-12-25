@@ -1,8 +1,11 @@
 ---
 title: "The 30 Minutes of Focus Challenge: How?"
-description: "How can you carve out half an hour of completely uninterrupted time when you’re under constant attack from notifications, social media, and email?"
+description: "Five principles for protecting half an hour of uninterrupted time every day: small steps, planning, eliminating, training, and social pressure."
 pubDate: 2016-12-13
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
+saentEnded: true
 tags: ["saent","focus-productivity"]
 ---
 

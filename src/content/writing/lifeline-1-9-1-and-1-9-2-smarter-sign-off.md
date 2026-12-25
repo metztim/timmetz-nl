@@ -3,10 +3,13 @@ title: "Lifeline 1.9.1 and 1.9.2: A smarter Sign Off Challenge"
 description: "Sign Off is now on by default for everyone, and it knows about your meetings. Plus a Check for Updates menu item, a popover that doesn't crowd your panels, and a handful of fixes across both releases."
 pubDate: 2026-05-27
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 
-Lifeline 1.9.1 and 1.9.2 are live in [the App Store](https://apps.apple.com/app/saent-lifeline/id1492352560). Both patches refine the Sign Off Challenge introduced in 1.9: making it visible to everyone, and teaching it to play nice with your calendar.
+Lifeline 1.9.1 and 1.9.2 are live in [the App Store](https://apps.apple.com/app/id1526186940). Both patches refine the Sign Off Challenge introduced in 1.9: making it visible to everyone, and teaching it to play nice with your calendar.
 
 ## Sign Off is on by default now
 
@@ -47,7 +50,7 @@ A handful of other improvements:
 
 ## How to update
 
-Lifeline 1.9.1 and 1.9.2 are free updates. Update from the Mac App Store, or grab a fresh copy at [the App Store listing](https://apps.apple.com/app/saent-lifeline/id1492352560).
+Lifeline 1.9.1 and 1.9.2 are free updates. Update from the Mac App Store, or grab a fresh copy at [the App Store listing](https://apps.apple.com/app/id1526186940).
 
 We'd love to hear how the meeting-aware Sign Off is working for you. Send [an email](mailto:support@saent.com) or find us on [LinkedIn](https://www.linkedin.com/company/saent), and let us know your thoughts, ideas, or any questions.
 

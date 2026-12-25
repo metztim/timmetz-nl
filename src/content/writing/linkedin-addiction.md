@@ -3,6 +3,9 @@ title: "Hey LinkedIn, let’s kick that LinkedIn addiction together"
 description: "In the new year, let's check LinkedIn just once a day, and not on weekends. Join me? Here’s how we'll kick our LinkedIn addiction."
 pubDate: 2021-12-29
 sourceName: "Saent"
+topics: [focus, life]
+kind: essay
+minor: true
 tags: ["saent"]
 ---
 

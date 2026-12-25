@@ -1,8 +1,11 @@
 ---
 title: "Go beyond Pomodoro with Lifeline Pro"
-description: "Today we’ve launched Lifeline Pro, our macOS app that lets you go beyond Pomodoro with visual session progress, session labels, and our Calendar integration."
+description: "The April 2021 launch of Lifeline Pro, with custom sessions, labels, meeting tracking, and calendar integration."
 pubDate: 2021-04-18
 sourceName: "Saent"
+topics: [lifeline]
+kind: announcement
+minor: true
 tags: ["saent","lifeline-product"]
 ---
 

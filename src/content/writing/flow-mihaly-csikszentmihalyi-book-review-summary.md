@@ -1,8 +1,10 @@
 ---
 title: "Flow book review and summary"
-description: "This book is an exploration of happiness. a large part of the book discusses the why: why flow is important for anyone’s life, not just for athletes and other super-performers."
+description: "My review and summary of Flow by Mihaly Csikszentmihalyi, a readable book on why deep engagement makes us happy."
 pubDate: 2021-08-28
 sourceName: "Saent"
+topics: [books, focus]
+kind: book-review
 tags: ["saent"]
 mediumUrl: "https://medium.com/just-finished/flow-book-review-5990dd8b8ab7"
 ---

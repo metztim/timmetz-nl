@@ -1,8 +1,10 @@
 ---
 title: "BrainChains book review and summary"
-description: "World-class collection of research on what technology is doing to our brains, degraded to amateur level by author’s writing style."
+description: "A review of Theo Compernolle's BrainChains: valuable research on what technology does to our brains, held back by its angry tone."
 pubDate: 2021-08-28
 sourceName: "Saent"
+topics: [books, focus]
+kind: book-review
 tags: ["saent"]
 mediumUrl: "https://medium.com/just-finished/brainchains-book-review-224fc99ee015"
 ---

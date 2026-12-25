@@ -1,9 +1,12 @@
 ---
 title: "March Reads: Homo Deus and The Lean Startup"
-description: "The most notable books I read last month were “Homo Deus” and “The Lean Startup.”"
+description: "Two books I read in March 2017: Homo Deus, on where humans are headed, and The Lean Startup, which I should have read sooner."
 pubDate: 2017-03-30
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/march-reads-homo-deus-and-the-lean-startup-3d85d2988e02"
+topics: [books, startup]
+kind: roundup
+minor: true
 tags: ["medium"]
 ---
 

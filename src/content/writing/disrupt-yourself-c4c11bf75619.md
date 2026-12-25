@@ -1,9 +1,12 @@
 ---
 title: "Disrupt Yourself"
-description: "Disruption. Steve Jobs was a fan. TechCrunch named an event after it. CNBC produces an annual ranking list. But does it apply to startups?"
+description: "With our product 90% done, we threw out the Saent interface, twice. On sunk cost and why removing features is harder than adding them."
 pubDate: 2016-03-22
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/disrupt-yourself-c4c11bf75619"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

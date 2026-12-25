@@ -1,9 +1,11 @@
 ---
 title: "The Girl in The Shop"
-description: "I dread the sound. Not that it’s particularly unpleasant. It just does what it’s supposed to do. “He entered,” it always seems to announce…"
+description: "A short story about a man who rehearses his visit to the shop, and the woman behind the counter."
 pubDate: 2016-01-27
 sourceName: "Medium"
 mediumUrl: "https://medium.com/awkward-shorts/the-girl-in-the-shop-e64a88c3667d"
+topics: [life]
+kind: essay
 tags: ["medium"]
 ---
 

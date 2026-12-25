@@ -1,9 +1,11 @@
 ---
 title: "Throwing Rocks at The Google Bus: book review"
-description: "Find out what’s wrong with capitalism and modern society, and what to do about it."
+description: "My review of Douglas Rushkoff’s book on how growth at any cost broke the digital economy, and what could replace it."
 pubDate: 2016-10-25
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/throwing-rocks-at-the-google-bus-book-review-782e45b26065"
+topics: [books, technology]
+kind: book-review
 tags: ["medium"]
 ---
 

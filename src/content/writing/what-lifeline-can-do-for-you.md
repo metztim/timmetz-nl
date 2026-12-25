@@ -1,8 +1,10 @@
 ---
 title: "What Lifeline can do for you (and what it looks like!)"
-description: "Saent Lifeline is our macOS application that helps you develop an optimal daily working rhythm. The app combines the power of modern software with the best elements of the classic Pomodoro Technique: working in cycles of focused sprints and restorative breaks."
+description: "A visual tour of Lifeline, our macOS app that turns your day into a timeline of focused sprints and breaks."
 pubDate: 2020-01-11
 sourceName: "Saent"
+topics: [lifeline, focus]
+kind: how-to
 tags: ["saent","breaks-how-to-lifeline-pomodoro-technique-timeboxing-tools"]
 ---
 

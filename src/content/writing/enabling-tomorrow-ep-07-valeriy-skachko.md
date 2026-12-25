@@ -1,14 +1,17 @@
 ---
 # Source: kaiostech.com, https://www.kaiostech.com/enabling-tomorrow-ep-07-valeriy-skachko-2/, published 2020-07-24; the page is gone, text recovered from the Wayback Machine capture 20260519012327
+description: "I talk with Valeriy Skachko, a former university teacher who became one of the most active KaiOS app developers."
 title: "Enabling Tomorrow Ep 07: Valeriy Skachko"
 pubDate: 2020-07-24
 sourceName: "KaiOS"
+topics: [digital-inclusion, technology]
+kind: interview
 tags: ["enabling-tomorrow","digital-inclusion","emerging-markets"]
 ---
 
 Originally published on kaiostech.com on 24 July 2020. The original page is no longer online; this is the text from [an archived copy](https://web.archive.org/web/20260519012327/https://www.kaiostech.com/enabling-tomorrow-ep-07-valeriy-skachko-2/).
 
-![Enabling Tomorrow title card for episode 07 with a portrait of Valeriy Skachko, mobile app developer](/images/kaios/enabling-tomorrow-ep-07-valeriy-skachko/Enabling-Tomorrow-Ep-07-Valeriy-Skachko_Hero-1.png)
+![Enabling Tomorrow title card for episode 07 with a portrait of Valeriy Skachko, mobile app developer](/images/kaios/enabling-tomorrow-ep-07-valeriy-skachko/Enabling-Tomorrow-Ep-07-Valeriy-Skachko_Hero-1.webp)
 
 In *Enabling Tomorrow* we interview changes agents working at the forefront of tech, innovation, and digital inclusion in emerging markets. **New episodes every week.**
 

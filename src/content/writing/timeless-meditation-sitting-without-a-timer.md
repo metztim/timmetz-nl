@@ -3,6 +3,8 @@ title: "Timeless meditation: sitting without a timer"
 description: "Meditation shouldn't be about performance, but using a timer does precisely that. How can we enjoy meditation without feeling forced to perform during our practice?"
 pubDate: 2022-07-27
 sourceName: "Saent"
+topics: [focus, life]
+kind: essay
 tags: ["saent"]
 ---
 

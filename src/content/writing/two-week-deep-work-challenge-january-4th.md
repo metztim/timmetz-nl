@@ -1,8 +1,12 @@
 ---
 title: "Join our two-week Deep Work Challenge starting January 4th"
-description: "Improving your productivity on your own is hard. That’s why Saent is launching monthly, cohort-based Challenges. Together with a coach and peers, you’ll build profound productivity skills in just two weeks."
+description: "The announcement of a free two-week Deep Work Challenge that I coached in January 2021."
 pubDate: 2020-12-28
 sourceName: "Saent"
+topics: [focus]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["saent","books-challenges-community-deep-work-focus"]
 ---
 

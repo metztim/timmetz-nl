@@ -1,8 +1,10 @@
 ---
 title: "The Pomodoro Technique and other work rhythms - which one suits you?"
-description: "The Pomodoro Technique is so simple you can start using it by the end of this article, and it’s one of the most effective ways to boost productivity."
+description: "How the Pomodoro Technique works, where it falls short, and which session lengths from 5 to 125 minutes to try instead."
 pubDate: 2023-03-12
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent","distraction-energy-focus-pomodoro-technique-time-management-timeboxing-tools-tricks-work-rhythm"]
 mediumUrl: "https://medium.com/@timmetz/pomodoro-technique-and-other-work-rhythms-which-one-suits-you-34c2d05fe46e"
 ---

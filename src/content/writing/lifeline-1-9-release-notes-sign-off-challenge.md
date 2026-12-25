@@ -1,12 +1,15 @@
 ---
 title: "Lifeline 1.9: The Sign Off Challenge"
-description: "Lifeline 1.9 introduces the Sign Off Challenge: a daily commitment ritual that helps you stop work on time. Plus phone notifications, click-to-edit activities, a new Privacy pane, and a fully editable Activity Log from 1.8.1 and 1.8.2."
+description: "Lifeline 1.9 adds the Sign Off Challenge, which locks your screen after the stop time you chose that morning."
 pubDate: 2026-05-12
 sourceName: "Saent"
+topics: [lifeline, focus]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 
-Lifeline 1.9 is live in [the App Store](https://apps.apple.com/app/saent-lifeline/id1492352560). Below is what's new, plus everything from 1.8.1 and 1.8.2, which shipped quietly over the past weeks.
+Lifeline 1.9 is live in [the App Store](https://apps.apple.com/app/id1526186940). Below is what's new, plus everything from 1.8.1 and 1.8.2, which shipped quietly over the past weeks.
 
 ## The Sign Off Challenge
 

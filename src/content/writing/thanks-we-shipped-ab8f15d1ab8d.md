@@ -1,9 +1,12 @@
 ---
 title: "Thanks, We Shipped!"
-description: "Saent has shipped! Thanks to the people who made it happen: our team, our partners, and our customers."
+description: "Saent shipped its first hardware to backers in 59 countries. I thank the people who made it happen, often against the odds."
 pubDate: 2016-06-08
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/thanks-we-shipped-ab8f15d1ab8d"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

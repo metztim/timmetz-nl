@@ -4,6 +4,8 @@ description: "Some of the books listed in this post changed my life this year, a
 pubDate: 2016-01-10
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/what-i-ve-been-reading-in-2015-3177b193eb54"
+topics: [books]
+kind: roundup
 tags: ["medium"]
 ---
 

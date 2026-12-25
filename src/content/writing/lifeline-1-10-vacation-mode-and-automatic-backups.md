@@ -1,12 +1,15 @@
 ---
 title: "Lifeline 1.10: Vacation mode and automatic backups"
-description: "Set your dates and Lifeline guards your time off with a calm full-screen rest screen instead of tracking your day. Plus automatic backups of your activity history, faster session naming, and a cleaner Preferences window."
+description: "Lifeline 1.10 adds a vacation mode, automatic backups of your activity history, and a cleaner Preferences window."
 pubDate: 2026-05-31
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 
-Lifeline 1.10 is live in [the App Store](https://apps.apple.com/app/saent-lifeline/id1492352560). This release is about stepping away from work without losing anything along the way: a proper vacation mode for when you are off the clock, and automatic backups that keep your history safe.
+Lifeline 1.10 is live in [the App Store](https://apps.apple.com/app/id1526186940). This release is about stepping away from work without losing anything along the way: a proper vacation mode for when you are off the clock, and automatic backups that keep your history safe.
 
 ## Take real time off with Vacation mode
 
@@ -44,7 +47,7 @@ A few more improvements in this release:
 
 ## How to update
 
-Lifeline 1.10 is a free update. Update from the Mac App Store, or grab a fresh copy at [the App Store listing](https://apps.apple.com/app/saent-lifeline/id1492352560).
+Lifeline 1.10 is a free update. Update from the Mac App Store, or grab a fresh copy at [the App Store listing](https://apps.apple.com/app/id1526186940).
 
 We would love to hear how Vacation mode works for your next trip. Send [an email](mailto:support@saent.com) or find us on [LinkedIn](https://www.linkedin.com/company/saent), and let us know your thoughts, ideas, or any questions.
 

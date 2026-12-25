@@ -1,8 +1,10 @@
 ---
 title: "2021: Flexibility for more balance and more Saent"
-description: "It wasn't until the pandemic that topics like focus, balance, and everything else Saent had always been about hit the mainstream, and so I wanted to spend more time on Saent again."
+description: "Why I left KaiOS to write for Animalz, how close I came to resigning, and what the job taught me about productivity."
 pubDate: 2022-05-07
 sourceName: "Saent"
+topics: [life, content]
+kind: essay
 tags: ["saent"]
 ---
 

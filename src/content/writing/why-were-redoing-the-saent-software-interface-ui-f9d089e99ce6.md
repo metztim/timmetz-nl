@@ -1,9 +1,12 @@
 ---
 title: "Why We’re Redoing The Saent Software Interface (UI)"
-description: "Before we get going: If you just want to see the new Saent UI, and don’t care about how we got there, just scroll straight through to the…"
+description: "Why we threw out Saent’s dashboard shortly before shipping and rebuilt the whole app as a chat, with the old and new screens."
 pubDate: 2016-01-15
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/why-we-re-redoing-the-saent-software-interface-ui-f9d089e99ce6"
+topics: [technology, startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

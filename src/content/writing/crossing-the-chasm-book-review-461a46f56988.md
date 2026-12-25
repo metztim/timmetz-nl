@@ -4,6 +4,8 @@ description: "Great when you’re doing b2b business development for a tech comp
 pubDate: 2016-06-05
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/crossing-the-chasm-book-review-461a46f56988"
+topics: [books, startup]
+kind: book-review
 tags: ["medium"]
 ---
 

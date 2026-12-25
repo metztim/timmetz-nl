@@ -3,6 +3,8 @@ title: "Mo & Me"
 description: "Review of the documentary \u201cMo & Me\u201d about photojournalist Mohamed Amin."
 pubDate: 2006-05-26
 sourceName: "Inside Africa"
+topics: [travel]
+kind: essay
 tags: ["inside-africa", "africa", "film-review"]
 ---
 

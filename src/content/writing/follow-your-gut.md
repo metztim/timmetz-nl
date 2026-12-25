@@ -1,7 +1,10 @@
 ---
 title: "How to Follow Your Gut?"
+description: "When should you trust your gut over reason? My guidelines for big, unfamiliar decisions, such as moving to China."
 pubDate: 2014-10-18
 sourceName: "Saent"
+topics: [life]
+kind: essay
 tags: ["saent","decision-making-instinct"]
 mediumUrl: "https://medium.com/@timmetz/79d00ca51c96"
 ---

@@ -1,9 +1,12 @@
 ---
 title: "The Product Hunt Bounce"
-description: "Today we decided to both extend the length of our crowdfunding campaign, as well as low its funding goal. Here’s why."
+description: "Why we extended our crowdfunding campaign and halved its goal, and what missing out on Product Hunt at launch cost us."
 pubDate: 2015-08-06
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/in-the-rebound-with-product-hunt-26d51f8ae1e"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

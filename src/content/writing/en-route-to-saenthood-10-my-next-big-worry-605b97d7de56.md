@@ -1,9 +1,12 @@
 ---
 title: "En Route to Saenthood: #10 My Next Big Worry"
-description: "As you get caught up in the hustle of running your startup, an eye on the long-term is the first thing to go. Here’s a solution."
+description: "How I keep an eye on the long term while running a startup: a list that holds only my next biggest worry."
 pubDate: 2015-04-26
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-10-my-next-big-worry-605b97d7de56"
+topics: [startup, focus]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

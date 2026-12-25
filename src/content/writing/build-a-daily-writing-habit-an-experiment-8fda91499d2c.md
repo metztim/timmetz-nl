@@ -1,9 +1,11 @@
 ---
 title: "Build a daily writing habit — an experiment"
-description: "I used to write regularly about topics I like and have expertise in. In my role as Marketing Director at KaiOS. As Cofounder at Saent. And…"
+description: "I plan a one-month experiment in early 2022: at least 500 words a day, to find a writing habit that fits around work and family."
 pubDate: 2022-01-25
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/build-a-daily-writing-habit-an-experiment-8fda91499d2c"
+topics: [content, focus]
+kind: essay
 tags: ["medium"]
 ---
 

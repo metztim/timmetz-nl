@@ -1,9 +1,12 @@
 ---
 title: "It IS The Idea, Stupid"
-description: "“Nobody cares about your idea,” because, “ideas are cheap.”"
+description: "Startup wisdom says ideas are cheap and execution is everything. I argue that ideas matter more as execution gets easier."
 pubDate: 2017-02-20
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/it-is-the-idea-stupid-9259740ac78b"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

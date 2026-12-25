@@ -1,8 +1,10 @@
 ---
 title: "Simba & Friends"
-description: "Diary from the Masai Mara, Kenya."
+description: "Three days on safari in the Masai Mara, chasing lions with fifteen other white vans."
 pubDate: 2006-06-04
 sourceName: "Inside Africa"
+topics: [travel]
+kind: travel-diary
 tags: ["inside-africa", "africa", "travel"]
 ---
 

@@ -1,9 +1,13 @@
 ---
 title: "Are you ready to focus and be less distracted with Saent?"
-description: "Hi there,"
+description: "The email announcing the launch of our Indiegogo campaign for the Saent button."
 pubDate: 2015-07-07
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/are-you-ready-to-focus-and-be-less-distracted-with-saent-467708f2f51a"
+topics: [startup, lifeline]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["medium", "saent"]
 ---
 

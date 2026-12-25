@@ -1,8 +1,11 @@
 ---
 title: "9 Things You Can Learn From BuzzFeed’s CEO and Founder"
-description: "Jonah Peretti is to BuzzFeed what Howard Schultz is to Starbucks. And since BuzzFeed is to media what Starbucks is to coffee, the analogy runs deeper than them just sharing the same job titles."
+description: "Nine lessons I took from a 91-minute interview with BuzzFeed founder Jonah Peretti, from luck and regret to misleading metrics."
 pubDate: 2014-11-06
 sourceName: "Saent"
+topics: [startup, life]
+kind: roundup
+minor: true
 tags: ["saent"]
 mediumUrl: "https://medium.com/@timmetz/9-things-you-can-learn-from-buzzfeeds-ceo-and-founder-2d1f93705c47"
 ---

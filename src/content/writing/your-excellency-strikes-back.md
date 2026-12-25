@@ -1,8 +1,10 @@
 ---
 title: "Your Excellency Strikes Back!"
-description: "Diary from Nairobi, a follow-up to reader feedback."
+description: "After I criticized the Dutch ambassador to Kenya in public, she invited me over for coffee to explain her job."
 pubDate: 2006-05-30
 sourceName: "Inside Africa"
+topics: [travel]
+kind: travel-diary
 tags: ["inside-africa", "africa", "travel"]
 ---
 

@@ -1,8 +1,11 @@
 ---
 title: "Lifeline 1.6.2: ⏰ Ticking clock sounds, enhanced auto-launch snooze, and a new break screen"
-description: "Lifeline 1.6.2 is now available in the macOS App Store."
+description: "Lifeline 1.6.2 adds a ticking clock sound, a new break screen, and an easier way to snooze auto-launch."
 pubDate: 2023-05-02
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 

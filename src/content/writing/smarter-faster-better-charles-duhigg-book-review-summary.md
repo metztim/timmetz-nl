@@ -1,8 +1,10 @@
 ---
 title: "Smarter Faster Better book review and summary"
-description: "Does not do as advertised; more about management and team collaboration than about (personal) productivity."
+description: "A review of Charles Duhigg's Smarter Faster Better, which says more about management and teams than about personal productivity."
 pubDate: 2021-08-28
 sourceName: "Saent"
+topics: [books, focus]
+kind: book-review
 tags: ["saent"]
 mediumUrl: "https://medium.com/just-finished/smarter-faster-better-book-review-a9bc0f0634c4"
 ---

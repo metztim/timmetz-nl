@@ -1,8 +1,10 @@
 ---
 title: "How to Use More of Your Brain"
-description: "A blacksmith is useless without his hammer. The factory is nothing without a conveyor belt. A jockey gets nowhere without his horse. Jimi Hendrix is lost without a guitar. What is thunder without lightning… OK, that last one was a joke."
+description: "Eight ways to get more out of your brain, from closing open loops and spotting biases to Stoicism and mindfulness."
 pubDate: 2015-02-14
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent","brain-decision-making-mindfulness-mindset-self-improvement-thinking"]
 mediumUrl: "https://medium.com/@timmetz/how-to-use-more-of-your-brain-de7a66ab42d8"
 ---

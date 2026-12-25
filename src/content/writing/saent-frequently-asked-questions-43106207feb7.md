@@ -1,9 +1,13 @@
 ---
 title: "Saent Frequently Asked Questions"
-description: "Here are a few of the questions we’ve regularly seen pop up about our upcoming hardware and software product."
+description: "Answers from February 2016 on how Saent worked: focus sessions, categorizing distractions, Monk-mode, privacy, and pricing."
 pubDate: 2016-02-19
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/saent-frequently-asked-questions-43106207feb7"
+topics: [lifeline, focus]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["medium", "saent"]
 ---
 

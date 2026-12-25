@@ -1,8 +1,10 @@
 ---
 title: "Your Lifeline data x AI = Productivity insights ❤️"
-description: "Unlock hidden productivity tools: Turn on session star ratings and Lifeline's points system."
+description: "How to export your Lifeline data and let ChatGPT or Claude find patterns in when and how you work."
 pubDate: 2024-09-26
 sourceName: "Saent"
+topics: [lifeline, ai]
+kind: how-to
 tags: ["saent"]
 ---
 

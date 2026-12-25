@@ -1,8 +1,10 @@
 ---
 title: "The Adventures of Idiot"
-description: "Diary from Nairobi about a scam."
+description: "I’ve been conned twice, in Bangkok and in Nairobi. Here is how a stranger talked me out of 4,800 shillings."
 pubDate: 2006-05-28
 sourceName: "Inside Africa"
+topics: [travel, life]
+kind: travel-diary
 tags: ["inside-africa", "africa", "travel"]
 ---
 

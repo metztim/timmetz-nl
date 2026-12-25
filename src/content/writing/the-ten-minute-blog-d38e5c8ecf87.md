@@ -1,9 +1,12 @@
 ---
 title: "The Ten Minute Blog"
-description: "Quality blog posts written in under ten minutes."
+description: "Why I started a blog of posts written in ten minutes or less, and the rules I set myself."
 pubDate: 2018-05-25
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/the-ten-minute-blog-d38e5c8ecf87"
+topics: [life, content]
+kind: announcement
+minor: true
 tags: ["medium"]
 ---
 

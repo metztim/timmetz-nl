@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { kindIds, topicIds } from './lib/topics';
 
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
@@ -11,12 +12,16 @@ const projects = defineCollection({
     role: z.string(),
     startDate: z.coerce.date(),
     endDate: z.coerce.date().optional(),
-    url: z.string().url().optional(),
-    repo: z.string().url().optional(),
+    url: z.url().optional(),
+    // What the url opens: "App Store", "Play in the browser". Defaults to "Visit".
+    urlLabel: z.string().optional(),
+    repo: z.url().optional(),
     tags: z.array(z.string()).default([]),
     featured: z.boolean().default(false),
     sortOrder: z.number().default(0),
-    relatedWork: z.array(z.string()).default([]),
+    image: z.object({ src: z.string(), alt: z.string() }).optional(),
+    // Topic whose articles are listed under the project.
+    topic: z.enum(topicIds).optional(),
   }),
 });
 
@@ -24,16 +29,24 @@ const writing = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/writing' }),
   schema: z.object({
     title: z.string(),
-    // Optional: pointer entries (originalUrl set) carry only title/date/excerpt.
+    // Pointer entries (originalUrl set) may carry an excerpt instead.
     description: z.string().optional(),
+    excerpt: z.string().optional(),
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
+    // First topic is the main one: it decides the "more on" links under an article.
+    topics: z.array(z.enum(topicIds)).min(1),
+    kind: z.enum(kindIds),
+    // Expired announcements and release notes: in the archive, never recommended.
+    minor: z.boolean().default(false),
+    // Offers the Saent button, app, or community, which ended in 2025: shows a note above the text.
+    saentEnded: z.boolean().default(false),
+    // Tags from the original platforms. Used by search only.
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
-    originalUrl: z.string().url().optional(),
+    originalUrl: z.url().optional(),
     sourceName: z.string().optional(),
-    mediumUrl: z.string().url().optional(),
-    excerpt: z.string().optional(),
+    mediumUrl: z.url().optional(),
     lang: z.string().optional(),
   }),
 });
@@ -42,7 +55,7 @@ const posts = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
   schema: z.object({
     pubDate: z.coerce.date(),
-    linkedinUrl: z.string().url().optional(),
+    linkedinUrl: z.url().optional(),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
   }),
@@ -59,7 +72,6 @@ const work = defineCollection({
     location: z.string().optional(),
     highlights: z.array(z.string()).default([]),
     relatedProjects: z.array(z.string()).default([]),
-    relatedMedia: z.array(z.string()).default([]),
   }),
 });
 
@@ -79,15 +91,16 @@ const workflows = defineCollection({
 });
 
 const media = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/media' }),
+  loader: file('./src/data/media.json'),
   schema: z.object({
     title: z.string(),
-    type: z.enum(['interview', 'podcast', 'video', 'article', 'press']),
-    date: z.coerce.date(),
-    url: z.string().url(),
-    publication: z.string().optional(),
+    type: z.enum(['interview', 'podcast', 'talk', 'press', 'award', 'video']),
+    // "2015", "2015-07", or "2015-07-08": only as precise as the source.
+    date: z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/),
+    url: z.url(),
+    publication: z.string(),
     description: z.string().optional(),
-    embedUrl: z.string().url().optional(),
+    youtubeId: z.string().optional(),
   }),
 });
 

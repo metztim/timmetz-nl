@@ -4,6 +4,9 @@ description: "At the start of this year, our startup was just the two of us. Fas
 pubDate: 2015-05-10
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-2f9f30699e28"
+topics: [startup, teams]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

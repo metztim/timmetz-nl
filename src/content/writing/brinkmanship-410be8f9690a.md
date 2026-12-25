@@ -1,9 +1,12 @@
 ---
 title: "Brinkmanship"
-description: "“Brinkmanship deliberately creates a situation that is slightly out of control. It often remains something of an adventure.”"
+description: "What game theory says about running a startup with little money, many unknowns, and no clear edge to the cliff."
 pubDate: 2015-12-04
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/brinkmanship-410be8f9690a"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

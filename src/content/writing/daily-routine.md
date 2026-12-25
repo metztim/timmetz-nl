@@ -1,8 +1,10 @@
 ---
 title: "Build a daily routine that sticks, even during big change"
-description: "When Michael Phelps woke up at 6:30 am on August 13th of 2008, he wasn’t in his own home. In fact, he was far from it, as he was rising to a new day in the Olympic Village in Beijing."
+description: "What Michael Phelps taught me about routines, how travel wrecked mine, and four steps to keep one going through big changes."
 pubDate: 2016-06-22
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent","change-habits-lifestyle-planning-pomodoro-technique-productivity-self-improvement-work-rhythm"]
 ---
 

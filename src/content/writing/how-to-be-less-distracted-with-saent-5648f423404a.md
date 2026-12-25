@@ -1,9 +1,13 @@
 ---
 title: "How To Be Less Distracted With Saent"
-description: "Our upcoming product makes you less distracted and more productive. I’m going to explain exactly how that works, by walking you through the…"
+description: "The four ideas behind the first Saent product: single-tasking, saving willpower, peer pressure, and a physical button."
 pubDate: 2015-05-31
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/how-to-be-less-distracted-with-saent-5648f423404a"
+topics: [lifeline, focus]
+kind: essay
+saentEnded: true
+minor: true
 tags: ["medium", "saent"]
 ---
 

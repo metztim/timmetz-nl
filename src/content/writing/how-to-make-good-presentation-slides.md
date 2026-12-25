@@ -1,8 +1,10 @@
 ---
 title: "How to make good presentation slides—this process made millions"
-description: "Here's an approach to presentation building that has nothing to do with graphic design. The looks of your slides matter, but it all starts with the content—the story you tell and how you structure it."
+description: "The five-step process I used at KaiOS to build presentations, starting with the story and leaving design for last."
 pubDate: 2022-05-16
 sourceName: "Saent"
+topics: [content]
+kind: how-to
 tags: ["saent"]
 ---
 

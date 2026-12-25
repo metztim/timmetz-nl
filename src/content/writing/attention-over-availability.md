@@ -3,6 +3,8 @@ title: "Attention Over Availability: A Poem"
 description: "People prioritize Availability over Attention, but checking messages is always a toss, stacked towards attention loss."
 pubDate: 2023-01-31
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent"]
 ---
 

@@ -1,9 +1,12 @@
 ---
 title: "Running Observations: You Don't Know What Other People Are Going Through"
-description: "When I run into other runners while I'm running, my animal brain seems to kick in with all kinds of nasty, passive-aggressive thoughts."
+description: "The nasty thoughts I have when I overtake other runners, and why I know nothing about the race they are running."
 pubDate: 2018-06-03
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/running-observations-you-dont-know-what-other-people-are-going-through-6b645e511d2f"
+topics: [life]
+kind: essay
+minor: true
 tags: ["medium"]
 ---
 

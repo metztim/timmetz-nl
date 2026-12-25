@@ -1,9 +1,12 @@
 ---
 title: "The Why of Saent"
-description: "Presented to journalists and companies, one question kept returning: “why did you come up with this product?”"
+description: "Why I started Saent, in three principles: make better work habits need less time and willpower, encourage focus, and add some fun."
 pubDate: 2015-09-02
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/the-why-of-saent-fc0140635ece"
+topics: [startup, focus]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

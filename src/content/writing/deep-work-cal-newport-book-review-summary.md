@@ -1,8 +1,10 @@
 ---
 title: "Deep Work book summary and review"
-description: "for anyone who has problems focussing on their work or getting the stuff that matters done, look no further; this is the book for you."
+description: "My review and summary of Cal Newport’s Deep Work, for anyone who struggles to focus on the work that matters."
 pubDate: 2021-08-16
 sourceName: "Saent"
+topics: [books, focus]
+kind: book-review
 tags: ["saent"]
 mediumUrl: "https://medium.com/just-finished/deep-work-33db8bf14cdd"
 ---

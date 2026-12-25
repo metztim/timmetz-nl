@@ -1,8 +1,11 @@
 ---
 title: "Bimonthly Productivity Top 5: Slack and Tomatoes"
-description: "In the Bimonthly Productivity Top 5, I look back at the most important productivity hacks I’ve implemented in the past two months. This one covers March and April of 2015."
+description: "Five things that improved my productivity in March and April 2015, from Slack and Pomodoro to the Next Big Worry List."
 pubDate: 2015-05-02
 sourceName: "Saent"
+topics: [focus, startup]
+kind: roundup
+minor: true
 tags: ["saent","collaboration-communication-decision-making-pomodoro-technique-productivity"]
 ---
 

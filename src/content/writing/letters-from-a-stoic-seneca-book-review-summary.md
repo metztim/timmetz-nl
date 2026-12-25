@@ -3,6 +3,8 @@ title: "Letters From a Stoic book review and summary"
 description: "While not an easy read, this is an invaluable and timeless guide on how to live a virtuous and fulfilling life."
 pubDate: 2021-08-29
 sourceName: "Saent"
+topics: [books, life]
+kind: book-review
 tags: ["saent"]
 mediumUrl: "https://medium.com/just-finished/letters-from-a-stoic-book-summary-4f9cf20d80b6"
 ---

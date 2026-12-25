@@ -1,8 +1,11 @@
 ---
 title: "Use Yesterbox to tame your email"
-description: "The Yesterbox concept is straightforward: instead of trying to keep up with every new email that lands in your inbox today, your only goal is to clear out mail from yesterday."
+description: "Yesterbox means answering only yesterday’s email. Here is why it works and how to set it up in Gmail, Outlook, and Apple Mail."
 pubDate: 2022-05-25
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
+saentEnded: true
 tags: ["saent","email"]
 mediumUrl: "https://medium.com/@timmetz/use-yesterbox-to-ace-your-email-productivity-tip-e900e6631336"
 ---

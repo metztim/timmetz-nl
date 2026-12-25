@@ -3,6 +3,9 @@ title: "A simple demo of the results of single versus multitasking (VIDEO)"
 description: "Agile coach Henrik Kniberg shows the adverse effects of working on many things simultaneously versus on just one."
 pubDate: 2022-06-08
 sourceName: "Saent"
+topics: [focus, teams]
+kind: announcement
+minor: true
 tags: ["saent"]
 ---
 

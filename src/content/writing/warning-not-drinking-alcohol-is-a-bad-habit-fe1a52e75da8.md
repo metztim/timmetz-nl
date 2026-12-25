@@ -1,9 +1,11 @@
 ---
 title: "Warning: not drinking alcohol is a bad habit"
-description: "I never developed a real drinking problem. No emptying glasses the morning after a party, or a secret shot of Whiskey on a Tuesday lunch."
+description: "Six months after my last drink, I look back on years of partying and at how others react when you simply stop."
 pubDate: 2014-12-13
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/warning-not-drinking-alcohol-is-a-bad-habit-fe1a52e75da8"
+topics: [life]
+kind: essay
 tags: ["medium"]
 ---
 

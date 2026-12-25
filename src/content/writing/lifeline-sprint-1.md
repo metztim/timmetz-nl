@@ -1,8 +1,11 @@
 ---
 title: "Lifeline Sprint Report #1: break launch button and cleaned Preferences"
-description: "Here's what we did for Lifeline in Sprint #1 and what you can expect for the next one."
+description: "What changed in Lifeline during the first sprint, including a break launch option and tidier Preferences, and what comes next."
 pubDate: 2021-05-30
 sourceName: "Saent"
+topics: [lifeline, teams]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 

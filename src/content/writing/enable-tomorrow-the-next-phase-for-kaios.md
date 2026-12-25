@@ -1,9 +1,11 @@
 ---
 # Source: kaiostech.com, https://www.kaiostech.com/enable-tomorrow-the-next-phase-for-kaios/, published 2020-01-24; the page is gone, text recovered from the Wayback Machine capture 20210121074739
 title: "Enable tomorrow, the next phase for KaiOS"
-description: "Behind-the-scenes on the KaiOS rebrand and its new 'enable tomorrow' tagline and brand identity."
+description: "How we arrived at “enable tomorrow”, the tagline, manifesto, and brand idea behind the 2020 rebrand of KaiOS."
 pubDate: 2020-01-24
 sourceName: "KaiOS"
+topics: [digital-inclusion, content]
+kind: announcement
 tags: ["kaios","branding","digital-inclusion"]
 ---
 

@@ -1,9 +1,12 @@
 ---
 title: "Saent Turns One"
-description: "This series is about what I’m learning, observing and experiencing while building our startup Saent (pronounce “Saint”). The good, the bad and especially the ugly, each time in under 500 words."
+description: "On Saent’s first birthday I look back at the book that started it and ahead to the company I hope it becomes."
 pubDate: 2016-01-31
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/saent-turns-one-fb8228270fb"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

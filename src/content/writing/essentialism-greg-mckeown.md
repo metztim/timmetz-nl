@@ -1,8 +1,10 @@
 ---
 title: "A book review and summary of Essentialism by Greg McKeown"
-description: "In Greg McKeown's 2014 book, Essentialism, he explains the way of the Essentialist—the disciplined pursuit of less but better. \"It's about making the trade-off between pursuing lots of good things OR a few really great things.\""
+description: "My summary and review of Greg McKeown’s Essentialism, a book about doing fewer things and saying no by default."
 pubDate: 2015-01-15
 sourceName: "Saent"
+topics: [books, focus]
+kind: book-review
 tags: ["saent","books-decision-making-essentialism-focus-goals-planning-prioritising-saying-no"]
 ---
 

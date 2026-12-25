@@ -1,9 +1,11 @@
 ---
 title: "Irritation And Self-loathing Are Bad Habits, Not Facts of Nature"
-description: "When something doesn’t go your way, it’s ok to curse a little. Or to be upset. Or to have a bad day. Right?"
+description: "I used to get irritated with myself over nothing. My wife showed me it is a habit you can unlearn."
 pubDate: 2018-06-02
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/irritation-and-self-loathing-are-bad-habits-not-facts-of-nature-3c03c8dafd9c"
+topics: [life]
+kind: essay
 tags: ["medium"]
 ---
 

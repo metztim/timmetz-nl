@@ -1,8 +1,11 @@
 ---
 title: "The way we're working is broken, but we can fix it"
-description: "We’re still working in a manner designed for factories at the turn of the 19th century, even as digital technology has completely changed the nature of the work we do."
+description: "A pointer to my guest post for Blinkist on why the factory workday no longer suits knowledge work, and what to change."
 pubDate: 2017-01-16
 sourceName: "Saent"
+topics: [focus]
+kind: announcement
+minor: true
 tags: ["saent","guest-post"]
 ---
 

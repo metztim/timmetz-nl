@@ -1,8 +1,10 @@
 ---
 title: "Waking up early and getting to work isn't just for workaholics"
-description: "There is a substantial group of elite achievers who wake up at ungodly hours: Former U.S. Secretary of State Condoleezza Rice used to get up at 4:30 am. Virgin Group founder Richard Branson at 5 am."
+description: "I’m not a workaholic, but I started getting up at 5 am. What it does for me, and tips for trying it yourself."
 pubDate: 2016-12-05
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent","early-rising-habits-productivity"]
 ---
 

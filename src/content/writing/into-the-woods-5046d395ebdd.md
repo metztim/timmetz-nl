@@ -1,9 +1,11 @@
 ---
 title: "Into The Woods"
-description: "Story creation dissected into clear and usable building blocks; why and how does it work."
+description: "John Yorke takes stories apart into their building blocks and explains how and why they work."
 pubDate: 2016-02-23
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/into-the-woods-5046d395ebdd"
+topics: [books, content]
+kind: book-review
 tags: ["medium"]
 ---
 

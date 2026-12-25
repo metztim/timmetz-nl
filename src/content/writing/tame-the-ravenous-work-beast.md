@@ -1,8 +1,10 @@
 ---
 title: "2022: Tame the ravenous work beast"
-description: "You can't outcompete robots and algorithms on overwork and insomnia. Working with constant interruptions and without breaks is detrimental to those qualities we need most in the future of work."
+description: "You can’t outwork robots and algorithms, so I argue for doing less, finding balance, and shorter workweeks."
 pubDate: 2022-05-08
 sourceName: "Saent"
+topics: [focus, life]
+kind: essay
 tags: ["saent"]
 ---
 

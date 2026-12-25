@@ -1,8 +1,10 @@
 ---
 title: "Stop sLARPing: Let go of the pressure to reply to every message"
-description: "Don't resent yourself or others for being slow in responding—or not keeping in touch. Appreciate you didn't sLARP each other."
+description: "On replying just to keep a conversation going, which I call social LARPing, and why I prefer slow and thoughtful messages."
 pubDate: 2023-01-18
 sourceName: "Saent"
+topics: [life, focus]
+kind: essay
 tags: ["saent"]
 ---
 

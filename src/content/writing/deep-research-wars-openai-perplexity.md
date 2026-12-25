@@ -1,9 +1,12 @@
 ---
 # Source: We Eat Robots post 26, https://www.weeatrobots.com/p/deep-research-wars-openai-perplexity, published 2025-02-17
 title: "The Week in AI: Deep Research Wars"
-description: "Perplexity follows OpenAI follows Google with a Deep Research function."
+description: "AI news from February 2025: Perplexity’s answer to OpenAI’s Deep Research, upcoming models, and things to read and listen to."
 pubDate: 2025-02-17
 draft: false
+topics: [ai]
+kind: newsletter
+minor: true
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 17 February 2025.

@@ -1,8 +1,10 @@
 ---
 title: "Stay Flexible and Feel Good with this Powerful Asana Feature"
-description: "What is the first word that comes to mind when you think of productivity? Probably not “flexible“. Most tools, systems and methods require you to follow a rigid procedure."
+description: "How Asana’s Today, Upcoming, and Later sections freed me from rescheduling overdue tasks every day."
 pubDate: 2015-01-21
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent","asana-planning-prioritising-tools"]
 mediumUrl: "https://medium.com/@timmetz/stay-flexible-and-feel-good-with-this-powerful-asana-feature-842ebd465c54"
 ---

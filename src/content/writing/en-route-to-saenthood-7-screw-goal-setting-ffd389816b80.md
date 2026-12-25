@@ -1,9 +1,12 @@
 ---
 title: "En Route to Saenthood: #7 Screw Goal Setting"
-description: "Have no goals and you’re driving blind. Have goals and you might become enslaved to them."
+description: "Instead of setting goals, I write our next shareholder update and pitch deck in advance, the way I would like them to read."
 pubDate: 2015-04-01
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-7-screw-goal-setting-ffd389816b80"
+topics: [startup, focus]
+kind: how-to
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

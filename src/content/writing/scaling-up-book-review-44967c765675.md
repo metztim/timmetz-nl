@@ -1,9 +1,11 @@
 ---
 title: "Scaling Up book review"
-description: "if you’re looking to bring some structure to your organization, this is the book for you."
+description: "My review of Scaling Up by Verne Harnish, a framework that connects long-term plans to daily work through a fixed meeting rhythm. 4/5."
 pubDate: 2016-07-14
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/scaling-up-44967c765675"
+topics: [books, teams]
+kind: book-review
 tags: ["medium"]
 ---
 

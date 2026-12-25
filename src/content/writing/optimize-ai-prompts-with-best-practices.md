@@ -1,9 +1,11 @@
 ---
 # Source: We Eat Robots post 18, https://www.weeatrobots.com/p/optimize-ai-prompts-with-best-practices, published 2024-04-14
 title: "Ingest Learnings of a Lifetime into Your Work in Seconds"
-description: "Tap into the internet’s collective knowledge and insert it into your tasks."
+description: "How to collect best practices on any task, attach them to an AI prompt, and have the model check your work against them."
 pubDate: 2024-04-14
 draft: false
+topics: [ai]
+kind: newsletter
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 14 April 2024.
@@ -24,7 +26,7 @@ A more powerful option is to use [Perplexity](https://perplexity.ai). Perplexity
 
 Both approaches work, but the Perplexity one is much, much faster.
 
-![Perplexity Pro Search on writing a Substack About page, with sources above a bulleted answer](/images/we-eat-robots/optimize-ai-prompts-with-best-practices/2a2a0683-fe33-42a7-a063-823b80b03fed_1998x1396.jpg)
+![Perplexity Pro Search on writing a Substack About page, with sources above a bulleted answer](/images/we-eat-robots/optimize-ai-prompts-with-best-practices/2a2a0683-fe33-42a7-a063-823b80b03fed_1998x1396.webp)
 
 *Perplexity’s synthesized answer from 16 sources on best practices and tips for writing a Substack About page.*
 

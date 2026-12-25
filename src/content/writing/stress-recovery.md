@@ -1,8 +1,11 @@
 ---
 title: "How do you recover from stress?"
-description: "Recovery is the process of restoring symptoms of work stress (anxiety, exhaustion, and elevated levels of the stress hormone cortisol) back to pre-stressor levels."
+description: "Notes on a Harvard Business Review article about stress recovery: the more we need a break, the less likely we take one."
 pubDate: 2022-11-09
 sourceName: "Saent"
+topics: [focus]
+kind: roundup
+minor: true
 tags: ["saent"]
 ---
 

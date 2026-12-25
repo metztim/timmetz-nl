@@ -1,9 +1,12 @@
 ---
 title: "What’s success?"
-description: "In what undertakings have I been successful so far (without becoming a neurotic productivity psychopath)."
+description: "By Bob Dylan’s definition I have been successful quite a few times. A list of what I count, and why."
 pubDate: 2014-10-09
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/ba28171f404f"
+topics: [life]
+kind: essay
+minor: true
 tags: ["medium"]
 ---
 

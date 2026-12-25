@@ -1,8 +1,11 @@
 ---
 title: "Why You Absolutely Need To Time Your Work (Even When You’re Not a Lawyer)"
-description: "Imagine this: you’re headed for the supermarket to buy groceries. You plan to spend $25 on a bunch of tomatoes, fresh juice, a bottle of wine, and half a loaf of bread."
+description: "We guard our money but give our time away. Why I work in timed blocks, what my morning looks like, and which tools help."
 pubDate: 2018-12-23
 sourceName: "Saent"
+topics: [focus, lifeline]
+kind: how-to
+saentEnded: true
 tags: ["saent","focus-pomodoro-technique-time-management-tools-work-rhythm"]
 ---
 

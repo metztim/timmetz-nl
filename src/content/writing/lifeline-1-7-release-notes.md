@@ -3,6 +3,9 @@ title: "Lifeline 1.7: Lock in your breaks with Committed Mode"
 description: "Lifeline 1.7 is now available in the macOS App Store. This version introduces Committed Mode and custom emoji colors."
 pubDate: 2026-02-23
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 

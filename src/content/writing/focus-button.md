@@ -3,6 +3,8 @@ title: "2015: Press a button for focus"
 description: "I wanted to crowdfund our software, but doing so for apps was rare at the time. A friend suggested a physical button to control the software—hit it to end distractions and start a focus session."
 pubDate: 2022-05-04
 sourceName: "Saent"
+topics: [startup]
+kind: essay
 tags: ["saent"]
 ---
 

@@ -1,9 +1,11 @@
 ---
 title: "Five Reasons for a New Saent"
-description: "Why we continue with our startup Saent."
+description: "After a hard year we nearly gave up on Saent. Five lessons from version 1.0 that convinced us to build a new one."
 pubDate: 2018-05-22
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/five-reasons-for-a-new-saent-da1863723c3a"
+topics: [startup]
+kind: essay
 tags: ["medium", "saent"]
 ---
 

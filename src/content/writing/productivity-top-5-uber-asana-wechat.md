@@ -1,8 +1,12 @@
 ---
 title: "Bimonthly Productivity Top 5: Travel Companions"
-description: "In the Bimonthly Productivity Top 5, I look back at the most important productivity hacks I’ve implemented in the past two months. This one covers May and June of 2015."
+description: "The apps that kept me productive in May and June 2015, on the road in the USA and at home in Beijing."
 pubDate: 2015-07-19
 sourceName: "Saent"
+topics: [focus, travel]
+kind: roundup
+saentEnded: true
+minor: true
 tags: ["saent","asana-communication-evernote-lifestyle-tools-travel"]
 ---
 

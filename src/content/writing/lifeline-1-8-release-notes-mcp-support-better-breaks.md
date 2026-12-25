@@ -3,6 +3,9 @@ title: "Lifeline 1.8: MCP support and better breaks"
 description: "Lifeline now talks to ChatGPT, Claude, and other AI tools via MCP. Plus: configurable break ratios, debt-based warnings, and AppleScript automation."
 pubDate: 2026-04-05
 sourceName: "Saent"
+topics: [lifeline, ai]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 
@@ -41,7 +44,7 @@ There's now a dedicated Breaks pane in Preferences with a basic explanation of b
 
 ## How to update
 
-Lifeline 1.8 is free for existing users. Update from the Mac App Store, or grab a fresh copy at [the App Store listing](https://apps.apple.com/app/saent-lifeline/id1492352560). If you want to hook Lifeline up to your AI tools, start with the [lifeline-mcp repo](https://github.com/metztim/lifeline-mcp).
+Lifeline 1.8 is free for existing users. Update from the Mac App Store, or grab a fresh copy at [the App Store listing](https://apps.apple.com/app/id1526186940). If you want to hook Lifeline up to your AI tools, start with the [lifeline-mcp repo](https://github.com/metztim/lifeline-mcp).
 
 We'd love to hear how these new features are working for you! Send [an email](mailto:support@saent.com) or find us [on X](https://x.com/getsaent) and let us know your thoughts, ideas, or any questions.
 

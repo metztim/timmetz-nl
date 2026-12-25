@@ -4,5 +4,7 @@ pubDate: 2025-11-20
 originalUrl: "https://www.animalz.co/blog/ai-onion"
 sourceName: "Animalz"
 excerpt: "A three-layer framework for why most AI projects fail and how to implement AI workflows successfully."
+topics: [ai]
+kind: essay
 tags: ["ai","workflows","strategy"]
 ---

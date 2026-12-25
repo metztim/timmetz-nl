@@ -1,8 +1,10 @@
 ---
 title: "The Digital Diet Plan"
-description: "There’s a new form of obesity — one caused by digital junk food. We’re online all the time. We fragment our attention between a million things."
+description: "Five simple rules for a healthier digital life, from undivided attention to more time in airplane mode."
 pubDate: 2017-01-31
 sourceName: "Saent"
+topics: [focus, technology]
+kind: how-to
 tags: ["saent","digital-diet-plan"]
 ---
 

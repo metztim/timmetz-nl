@@ -1,8 +1,12 @@
 ---
 title: "Join the Find Your Focus Challenge 2022"
-description: "Registration for our first challenge of 2022 is now closed. Join our community or leave your email address in the form in this page if you'd like to know when registration for similar challenges opens in the future."
+description: "The announcement of our free ten-day focus challenge in January 2022, built around the Find Your Focus ebook."
 pubDate: 2021-12-20
 sourceName: "Saent"
+topics: [focus, lifeline]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["saent"]
 ---
 

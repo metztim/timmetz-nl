@@ -1,9 +1,11 @@
 ---
 title: "Emergence (book review)"
-description: "“The movement from low-level rules to higher-level sophistication is what we call emergence.” There you go, this book explained."
+description: "A review of Steven Johnson's Emergence, on how ant colonies, cities, and online communities organize themselves without a leader."
 pubDate: 2016-12-11
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/book-review-emergence-89c70cf75f61"
+topics: [books]
+kind: book-review
 tags: ["medium"]
 ---
 

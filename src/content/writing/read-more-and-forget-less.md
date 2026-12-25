@@ -1,8 +1,10 @@
 ---
 title: "5 Tips to Read More and Forget Less"
-description: "Reading. A skill we all possess, yet not all readers are created equal. Most of us struggle to read a 3,000+ word article, let alone a book. We’re too busy and too distracted."
+description: "Five habits I borrowed from avid readers: clip articles, wait before you read, choose well, take notes, and drop bad books."
 pubDate: 2015-03-14
 sourceName: "Saent"
+topics: [focus, books]
+kind: how-to
 tags: ["saent","books-evernote-reading-self-improvement-thinking"]
 ---
 

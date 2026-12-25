@@ -3,6 +3,9 @@ title: "Lifeline 1.6.4: Supercharge your productivity with our auto-launch enhan
 description: "Lifeline 1.6.4 is now available in the macOS App Store. This version brings significant improvements to the auto-launch feature."
 pubDate: 2023-05-30
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 

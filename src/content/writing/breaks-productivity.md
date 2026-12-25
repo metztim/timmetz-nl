@@ -1,8 +1,11 @@
 ---
 title: "Are you taking enough breaks?"
-description: "Breaks are important for a number of reasons, and not taking them can lead to stress, burnout, poor productivity, and poor work quality."
+description: "A pointer to my guest post for Remotive on why we skip breaks, why they matter, and how to take them."
 pubDate: 2016-12-26
 sourceName: "Saent"
+topics: [focus]
+kind: announcement
+minor: true
 tags: ["saent","guest-post"]
 ---
 

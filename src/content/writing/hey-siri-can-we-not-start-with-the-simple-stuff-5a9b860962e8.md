@@ -1,9 +1,11 @@
 ---
 title: "Hey Siri, Can We Not Start With The Simple Stuff?"
-description: "Self-driving cars, robot armies, the Singularity; everything related to Artificial Intelligence is big stuff. Life-changing innovations…"
+description: "I would like AI to fix small daily annoyances first, such as the wrong Wi-Fi network my Mac joins every morning."
 pubDate: 2018-06-05
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/hey-siri-can-we-not-start-with-the-simple-stuff-5a9b860962e8"
+topics: [ai, technology]
+kind: essay
 tags: ["medium"]
 ---
 

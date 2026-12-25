@@ -1,8 +1,10 @@
 ---
 title: "Give yourself a break: start meetings 5 minutes later"
-description: "Discover how to avoid back-to-back meetings by starting them five minutes after the hour or half-hour rather than ending them earlier."
+description: "Meetings rarely end early, so I start mine five minutes late. How this small scheduling trick guarantees a break."
 pubDate: 2023-03-01
 sourceName: "Saent"
+topics: [teams, focus]
+kind: how-to
 tags: ["saent"]
 ---
 

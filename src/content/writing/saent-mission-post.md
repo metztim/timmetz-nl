@@ -1,8 +1,11 @@
 ---
 title: "Saent's mission and Lifeline's UX overhaul - What do you think?"
-description: "We're about to overhaul the user experience (UX) of our app Lifeline. To do so, we had to ask tough questions about what Saent wants to achieve and for whom. Here are our thoughts."
+description: "What Saent stands for: creative work built on deep work and balance, and why we rethought Lifeline around it."
 pubDate: 2022-02-23
 sourceName: "Saent"
+topics: [lifeline, focus]
+kind: essay
+saentEnded: true
 tags: ["saent"]
 mediumUrl: "https://medium.com/en-route-to-saenthood/saents-mission-and-lifeline-s-ux-overhaul-what-do-you-think-c28a2bece764"
 ---

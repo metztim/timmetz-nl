@@ -3,6 +3,10 @@ title: "2021 wrap-up: Find Your Focus challenge, Saent Community, and Lifeline U
 description: "A wrap-up of 2021 by Saent cofounder Tim Metz, featuring the Find Your Focus Challenge, the Saent community we've (soft-)launched, and upcoming user research for Lifeline's UX."
 pubDate: 2021-12-22
 sourceName: "Saent"
+topics: [lifeline, focus]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["saent","lifeline","saent-community","focus"]
 ---
 

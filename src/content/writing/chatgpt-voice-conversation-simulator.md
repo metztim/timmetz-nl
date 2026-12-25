@@ -1,8 +1,11 @@
 ---
 # Source: We Eat Robots post 25, https://www.weeatrobots.com/p/chatgpt-voice-conversation-simulator, published 2024-08-01
+description: "How to brief ChatGPT on a role and practice a job review, sales call, or hard conversation out loud, with a prompt template."
 title: "Talk Through Any Scenario: ChatGPT's New Voice Conversation Simulator"
 pubDate: 2024-08-01
 draft: false
+topics: [ai]
+kind: how-to
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 1 August 2024.
@@ -21,13 +24,13 @@ And the roles it takes on are not generic people in a random context. The AI wil
 
 OpenAI released GPT-4o on May 13, 2024. This model’s release was accompanied by the ChatGPT macOS app, which offers an option called *Voice Conversations*.
 
-![ChatGPT macOS app window with the headphones icon highlighted next to the message field](/images/we-eat-robots/chatgpt-voice-conversation-simulator/8de69dfb-610d-4882-a00d-58ed4a0a5587_1672x1304.png)
+![ChatGPT macOS app window with the headphones icon highlighted next to the message field](/images/we-eat-robots/chatgpt-voice-conversation-simulator/8de69dfb-610d-4882-a00d-58ed4a0a5587_1672x1304.webp)
 
 *ChatGPT’s macOS version offers Voice Conversations under the headphone icon. This feature is different from the voice recording option, which lets you send voice messages into the chat.*
 
 When you click the headphones icon, ChatGPT’s interface changes and you can start talking to it. Whenever you stop talking, it thinks for one to three seconds and then responds to you through voice, not text.
 
-![ChatGPT voice conversation screen with a large gray circle and the prompt Start speaking](/images/we-eat-robots/chatgpt-voice-conversation-simulator/adb79fa2-5b2d-4258-8890-1d52228c5f26_1672x1304.png)
+![ChatGPT voice conversation screen with a large gray circle and the prompt Start speaking](/images/we-eat-robots/chatgpt-voice-conversation-simulator/adb79fa2-5b2d-4258-8890-1d52228c5f26_1672x1304.webp)
 
 While this lag in its responses takes a little getting used to, it’s not unbearable, and OpenAI [has started](https://www.technologyreview.com/2024/07/30/1095489/openai-has-released-a-new-chatgpt-bot-that-you-can-talk-to/) rolling out a version that responds in real-time (like a human), which really turns this into a natural conversation.
 
@@ -109,7 +112,7 @@ You can also get a transcript of your conversation afterward. Once you exit Voic
 
 This approach can simulate almost any conversation. Below is an overview of the types of talks you could use it for and the required information to include in your prompt.
 
-![Table of conversation types, from job performance review to chat with a friend, with the AI's role, styles, and context](/images/we-eat-robots/chatgpt-voice-conversation-simulator/6110476e-888f-4b73-a9cb-d42a62433ef7_1422x2585.png)
+![Table of conversation types, from job performance review to chat with a friend, with the AI's role, styles, and context](/images/we-eat-robots/chatgpt-voice-conversation-simulator/6110476e-888f-4b73-a9cb-d42a62433ef7_1422x2585.webp)
 
 Besides adding these details to the prompt template, you can give the AI additional context in the form of attachments. Some ideas:
 

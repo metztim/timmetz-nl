@@ -1,9 +1,12 @@
 ---
 # Source: We Eat Robots post 16, https://www.weeatrobots.com/p/chatgpt-research-process-for-writers, published 2023-05-31
 title: "Transform Your Research Process with ChatGPT"
-description: "A Step-by-Step Guide"
+description: "How I used ChatGPT's Browse feature and plugins for research in May 2023, in three steps from quick lookups to reading PDFs."
 pubDate: 2023-05-31
 draft: false
+topics: [ai, content]
+kind: how-to
+minor: true
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 31 May 2023.

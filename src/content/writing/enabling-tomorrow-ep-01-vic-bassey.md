@@ -1,15 +1,17 @@
 ---
 # Source: kaiostech.com, https://www.kaiostech.com/enabling-tomorrow-ep-01-vic-bassey/, published 2020-05-21; the page is gone, text recovered from the Wayback Machine capture 20210121073813
 title: "Enabling Tomorrow Ep 01: Vic Bassey"
-description: "First episode of Tim's interview series with change agents in tech, innovation, and digital inclusion in emerging markets."
+description: "A video interview with Vic Bassey, founder of Games Industry Africa, on games journalism, moving to Sweden, and gaming in Africa."
 pubDate: 2020-05-21
 sourceName: "KaiOS"
+topics: [digital-inclusion]
+kind: interview
 tags: ["enabling-tomorrow","digital-inclusion","emerging-markets"]
 ---
 
 Originally published on kaiostech.com on 21 May 2020. The original page is no longer online; this is the text from [an archived copy](https://web.archive.org/web/20210121073813/https://www.kaiostech.com/enabling-tomorrow-ep-01-vic-bassey/).
 
-![Enabling Tomorrow title card for episode 01 with a portrait of Vic Bassey, founder and editor of Games Industry Africa](/images/kaios/enabling-tomorrow-ep-01-vic-bassey/Artboard-1-copy-100-1.jpg)
+![Enabling Tomorrow title card for episode 01 with a portrait of Vic Bassey, founder and editor of Games Industry Africa](/images/kaios/enabling-tomorrow-ep-01-vic-bassey/Artboard-1-copy-100-1.webp)
 
 In our video interviews series we meet the people who are enabling tomorrow. Change agents working at the forefront of tech, innovation, and digital inclusion in emerging markets.
 

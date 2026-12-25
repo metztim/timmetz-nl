@@ -1,8 +1,10 @@
 ---
 title: "You Say Yes, I Say No – 7 Tips to Help Minimize Commitments"
-description: "Saying yes is easy: We want to please others. We don’t want to disappoint. We want to be able to do everything. We don’t want to miss any opportunities. Saying no, on the other hand, is hard."
+description: "Seven ways to say no more often, from stock non-committal answers to an importance list you can show your boss."
 pubDate: 2015-02-01
 sourceName: "Saent"
+topics: [focus, teams]
+kind: how-to
 tags: ["saent","communication-decision-making-essentialism-prioritising-saying-no"]
 mediumUrl: "https://medium.com/@timmetz/you-say-yes-i-say-no-7-tips-to-help-minimize-commitments-77d99d85e05e"
 ---

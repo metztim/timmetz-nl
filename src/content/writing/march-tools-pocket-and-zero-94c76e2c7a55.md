@@ -1,9 +1,12 @@
 ---
 title: "March Tools: Pocket and Zero"
-description: "To clip articles I want to read, I’ve switched from Evernote to Pocket. I’ve also started using Zero to fast."
+description: "Why I switched from Evernote to Pocket for reading, and what a daily 13-hour fast with the Zero app does for me."
 pubDate: 2017-03-30
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/march-tools-pocket-and-zero-94c76e2c7a55"
+topics: [focus]
+kind: roundup
+minor: true
 tags: ["medium"]
 ---
 

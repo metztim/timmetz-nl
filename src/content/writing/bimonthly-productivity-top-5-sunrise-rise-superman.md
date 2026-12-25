@@ -1,8 +1,11 @@
 ---
 title: "Bimonthly Productivity Top 5: Sunrise and The Rise of Superman"
-description: "In the Bimonthly Productivity Top 5, I look back at the most important productivity hacks I’ve implemented in the past two months. This one covers January and February of 2015."
+description: "Five things that helped my productivity in early 2015: Sunrise, scheduling tasks, The Rise of Superman, hiding the clock, and iDoneThis."
 pubDate: 2015-03-05
 sourceName: "Saent"
+topics: [focus, books]
+kind: roundup
+minor: true
 tags: ["saent","books-change-kaizen-productivity-time-management-tools-tricks"]
 mediumUrl: "https://medium.com/@timmetz/bimonthly-productivity-top-5-sunrise-and-the-rise-of-superman-100a8241392e"
 ---

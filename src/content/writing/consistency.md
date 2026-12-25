@@ -1,8 +1,10 @@
 ---
 title: "Consistency is the key to lasting behavior change"
-description: "I often get asked, \"what is your number one productivity tip?\" The answer is \"consistency.\" This article explores why and how to implement consistency in your life."
+description: "My number one productivity tip is consistency. How I went from quitting alcohol to rising at 5 am by adding one habit at a time."
 pubDate: 2017-01-02
 sourceName: "Saent"
+topics: [focus, life]
+kind: essay
 tags: ["saent","behavior-change-habits-tips"]
 ---
 

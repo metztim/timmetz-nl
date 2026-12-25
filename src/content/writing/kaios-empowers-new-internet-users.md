@@ -4,6 +4,9 @@ title: "How KaiOS empowers new internet users"
 description: "How KaiOS smart feature phones bring first-time internet users online."
 pubDate: 2020-07-27
 sourceName: "KaiOS"
+topics: [digital-inclusion]
+kind: essay
+minor: true
 tags: ["kaios","digital-inclusion","emerging-markets"]
 ---
 

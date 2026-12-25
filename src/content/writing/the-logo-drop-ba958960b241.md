@@ -1,9 +1,12 @@
 ---
 title: "The Logo Drop"
-description: "Does every product really need to have a logo staring you in the face?"
+description: "Most products carry a logo that serves the company more than the user. In January 2016 we decided to take ours off the Saent button."
 pubDate: 2016-01-29
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-ba958960b241"
+topics: [startup, technology]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

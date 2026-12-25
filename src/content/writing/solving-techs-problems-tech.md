@@ -1,8 +1,10 @@
 ---
 title: "Solving Tech’s Problems With... More Tech?!"
-description: "A war for your attention is going on. Some suggest to solve this problem with… technology!"
+description: "Can technology cure our addiction to technology? I think so, because people decide what our devices do, not the devices."
 pubDate: 2018-05-26
 sourceName: "Saent"
+topics: [technology, focus]
+kind: essay
 tags: ["saent"]
 ---
 

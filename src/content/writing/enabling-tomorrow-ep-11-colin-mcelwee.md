@@ -1,9 +1,11 @@
 ---
 # Source: kaiostech.com, https://www.kaiostech.com/enabling-tomorrow-ep-11-colin-mcelwee-2/, published 2020-09-03; the page is gone, text recovered from the Wayback Machine capture 20201001012508
 title: "Enabling Tomorrow Ep 11: Colin McElwee"
-description: "Interview with the co-founder of Worldreader, a nonprofit providing digital book access in developing regions."
+description: "I talk with Colin McElwee, co-founder of Worldreader, about a decade of bringing digital books to readers in developing countries."
 pubDate: 2020-09-03
 sourceName: "KaiOS"
+topics: [digital-inclusion, books]
+kind: interview
 tags: ["enabling-tomorrow","digital-inclusion","literacy"]
 ---
 

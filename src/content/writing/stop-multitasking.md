@@ -1,8 +1,10 @@
 ---
 title: "2008: Empty your mind and stop multitasking"
-description: "I had just started a video production company. With it came people to manage, business partners, and clients. My email inbox and head were exploding, and I forgot things—ideas, tasks, promises."
+description: "My video production company overwhelmed me until I read Getting Things Done, which made me calmer and more creative."
 pubDate: 2022-05-01
 sourceName: "Saent"
+topics: [focus, life]
+kind: essay
 tags: ["saent"]
 ---
 

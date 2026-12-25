@@ -1,9 +1,12 @@
 ---
 title: "We’re Planning to Raise $100k on Indiegogo: Here’s Our Entire Strategy"
-description: "We’re Saent. We’re building a hardware device and companion application to help people do great work by being less distracted."
+description: "Our complete crowdfunding strategy for Saent, published before the campaign started so that hindsight could not tidy it up."
 pubDate: 2015-07-05
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/we-re-planning-to-raise-100k-on-indiegogo-here-s-our-entire-strategy-38ef0d197b74"
+topics: [startup, content]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

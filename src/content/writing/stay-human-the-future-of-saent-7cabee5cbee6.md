@@ -1,9 +1,12 @@
 ---
 title: "Stay Human: The Future of Saent"
-description: "Finally word from Saent. We’ve been quiet and some of you have experienced problems with our desktop application. So yes, something is up."
+description: "Saent ran short of money in 2017 and became a spare-time project. I explain what customers could still expect and what had to stop."
 pubDate: 2017-09-18
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/stay-human-the-future-of-saent-7cabee5cbee6"
+topics: [startup, lifeline]
+kind: announcement
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

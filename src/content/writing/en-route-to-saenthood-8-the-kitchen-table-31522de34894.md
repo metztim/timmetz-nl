@@ -1,9 +1,12 @@
 ---
 title: "En Route to Saenthood: #8 The Kitchen Table"
-description: "Great companies are born in garages. But besides treading in the footsteps of giants, I have some other reasons to work from home."
+description: "Why I run my startup from a kitchen table in Beijing, and how I deal with the downsides of working from home."
 pubDate: 2015-04-06
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/the-kitchen-table-31522de34894"
+topics: [startup, life]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

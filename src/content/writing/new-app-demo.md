@@ -1,8 +1,12 @@
 ---
 title: "The new Saent desktop app: here's a demo"
-description: "Experience a demo of the new Saent desktop app we're working on. No registration or waiting required—jump right in from the link in this blog post."
+description: "A 2022 call to try a demo of the redesigned Saent desktop app and give feedback on it."
 pubDate: 2022-07-13
 sourceName: "Saent"
+topics: [lifeline]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["saent"]
 ---
 

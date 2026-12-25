@@ -3,6 +3,8 @@ title: "How tiny interruptions tank your Return-on-Attention"
 description: "Return-on-Attention reflects how much value you create from the attention you invest in your work. Even the tiniest interruptions tank it by throwing you out of flow."
 pubDate: 2021-11-25
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent"]
 ---
 

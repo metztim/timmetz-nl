@@ -1,9 +1,12 @@
 ---
 title: "The Zappos of Hardware? - Part 2"
-description: "The Saent device. Perhaps the world’s first hardware brought to you by a self-managing organisation?"
+description: "How we planned to run Saent without bosses: open data, self-set salaries, and no more formal power for me."
 pubDate: 2015-06-27
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/the-zappos-of-hardware-part-2-f59eb0ec915a"
+topics: [startup, teams]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

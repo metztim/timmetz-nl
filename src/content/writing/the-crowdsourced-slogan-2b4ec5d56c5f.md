@@ -4,6 +4,9 @@ description: "What happens if you open up your tagline search to 1,000 people?"
 pubDate: 2015-11-03
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/the-crowdsourced-slogan-2b4ec5d56c5f"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

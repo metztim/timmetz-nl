@@ -3,6 +3,9 @@ title: "The Power of Pomodoro: Achieve anything with a tomato a day"
 description: "What's the dream, ambition, project, or goal you've put off for too long? Commit one daily tomato to it, starting today."
 pubDate: 2023-02-08
 sourceName: "Saent"
+topics: [focus, lifeline]
+kind: how-to
+saentEnded: true
 tags: ["saent"]
 ---
 

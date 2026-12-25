@@ -1,8 +1,10 @@
 ---
 title: "Why multitasking isn't a feature"
-description: "I’m working on a report while keeping an eye on my Twitter stream. I send out a few messages while having dinner with my girlfriend. I’m reading an article on my phone while queuing at Starbucks."
+description: "Apple sells multitasking as a feature, but our brains can’t do it. A two-minute test with pen and paper shows why."
 pubDate: 2016-11-30
 sourceName: "Saent"
+topics: [focus, technology]
+kind: essay
 tags: ["saent","apple-multitasking"]
 ---
 

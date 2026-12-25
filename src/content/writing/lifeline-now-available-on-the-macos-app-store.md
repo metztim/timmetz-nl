@@ -1,8 +1,11 @@
 ---
 title: "Lifeline now available on the macOS App Store"
-description: "After weeks of tweaking to meet Apple’s submission requirements, Lifeline is now live in the macOS App Store. With this step, you can trust that our application meets Apple’s strict privacy requirements and technical standards."
+description: "Lifeline arrived in the macOS App Store in October 2020; what changed and how existing users moved their data."
 pubDate: 2020-10-03
 sourceName: "Saent"
+topics: [lifeline]
+kind: announcement
+minor: true
 tags: ["saent","lifeline-product"]
 ---
 

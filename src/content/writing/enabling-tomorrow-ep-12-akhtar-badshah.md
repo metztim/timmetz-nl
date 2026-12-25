@@ -1,9 +1,11 @@
 ---
 # Source: kaiostech.com, https://www.kaiostech.com/enabling-tomorrow-ep-12-akhtar-badshah/, published 2020-09-10; the page is gone, text recovered from the Wayback Machine capture 20201001010529
 title: "Enabling Tomorrow Ep 12: Akhtar Badshah"
-description: "Interview with the author of 'Purpose Mindset', on how Microsoft inspires employees to change the world."
+description: "I talk with Akhtar Badshah, author of Purpose Mindset, about running digital inclusion programs and Microsoft’s culture of giving."
 pubDate: 2020-09-10
 sourceName: "KaiOS"
+topics: [digital-inclusion, books]
+kind: interview
 tags: ["enabling-tomorrow","digital-inclusion","social-impact"]
 ---
 

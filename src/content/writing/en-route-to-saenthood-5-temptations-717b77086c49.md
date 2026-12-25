@@ -1,9 +1,12 @@
 ---
 title: "En Route to Saenthood: #5 Temptations"
-description: "Founder temptations present itself in strange ways. Are you prepared to turn them down?"
+description: "Why I turn down job offers and consultancy gigs while building a startup, and the few exceptions worth making."
 pubDate: 2015-03-17
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-5-temptations-717b77086c49"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

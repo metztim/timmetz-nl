@@ -1,9 +1,11 @@
 ---
 title: "Etymology of “EDM”, simplified in cartoons"
-description: "During the summer of 2012, a new cartoon on DanceTrippin highlighted what was the “hot news” in the dance scene that week."
+description: "A selection of the cartoons we made at DanceTrippin in 2012 about the week’s hot news in the dance scene."
 pubDate: 2014-10-14
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/etymology-of-edm-simplified-in-cartoons-a132d48e05d5"
+topics: [life]
+kind: roundup
 tags: ["medium"]
 ---
 

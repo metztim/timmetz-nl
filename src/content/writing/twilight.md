@@ -1,8 +1,10 @@
 ---
 title: "Twilight"
-description: "Diary at London Heathrow, leaving Africa."
+description: "At Heathrow, on my way home after six months in Kenya, I feel stuck between two worlds."
 pubDate: 2006-06-07
 sourceName: "Inside Africa"
+topics: [travel, life]
+kind: travel-diary
 tags: ["inside-africa", "africa", "travel"]
 ---
 

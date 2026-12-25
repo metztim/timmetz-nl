@@ -1,8 +1,10 @@
 ---
 title: "The power of letting go"
-description: "The holy grail of productivity usually involves getting to the bottom of things; your inbox should be empty. All your tasks completed. No more paperwork to file. All red badge alerts on your mobile gone."
+description: "Why I stopped trying to finish everything, and look for peace of mind in the 20 percent of work that matters."
 pubDate: 2016-08-15
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent","change-distraction-essentialism-habits-mindset-planning-productivity-self-improvement-thinking"]
 ---
 

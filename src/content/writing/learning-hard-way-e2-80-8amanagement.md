@@ -1,8 +1,10 @@
 ---
 title: "Learning the Hard Way: Management"
-description: "In a matter of minutes, hours or days, you can sometimes learn something which initially took others weeks, months, years or even lives to figure out."
+description: "I ran a 35-person company in China on common sense until a coach called me a waste bin manager and gave me one question to ask."
 pubDate: 2014-11-04
 sourceName: "Saent"
+topics: [teams]
+kind: essay
 tags: ["saent","collaboration-communication-management"]
 mediumUrl: "https://medium.com/@timmetz/learning-the-hard-way-part-1-management-a3c9614f05df"
 ---

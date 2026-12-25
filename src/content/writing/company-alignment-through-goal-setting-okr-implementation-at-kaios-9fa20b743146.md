@@ -1,9 +1,11 @@
 ---
 title: "Company alignment through goal setting: OKR implementation at KaiOS"
-description: "“If you don’t know where you’re going, you might not get there.” - Yogi Berra"
+description: "A practical guide to setting objectives and key results, based on how we introduced OKRs at KaiOS."
 pubDate: 2020-09-21
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/company-alignment-through-goal-setting-okr-implementation-at-kaios-9fa20b743146"
+topics: [teams]
+kind: how-to
 tags: ["medium"]
 ---
 

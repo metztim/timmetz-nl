@@ -1,9 +1,12 @@
 ---
 title: "En Route to Saenthood: #14 A Big Mistake"
-description: "My trip across the Pacific was a gamble and I’ve made a mistake."
+description: "I booked a $4,000 trip to New York around a crowdfunding launch that then slipped, and had to decide what to do with the time."
 pubDate: 2015-05-28
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-5f12cce0c32f"
+topics: [startup, focus]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

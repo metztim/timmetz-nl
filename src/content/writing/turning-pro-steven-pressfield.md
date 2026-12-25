@@ -1,8 +1,10 @@
 ---
 title: "Turning Pro: A kick in the butt by a book"
-description: "Steven’s Pressfield’s first publishing deal arrived after 27 years. Turning Pro conveys his wisdom on purpose, motivation, grit, and creativity."
+description: "Passages from Steven Pressfield's Turning Pro on resistance, patience, and doing the work, and his list of what makes a professional."
 pubDate: 2023-02-21
 sourceName: "Saent"
+topics: [books, life]
+kind: book-review
 tags: ["saent"]
 ---
 

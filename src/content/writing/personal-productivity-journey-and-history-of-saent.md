@@ -1,8 +1,10 @@
 ---
 title: "My personal productivity journey and the history of Saent"
-description: "I'll walk you through my personal productivity journey and the history of Saent in this nine-part article series."
+description: "The introduction to nine articles about how I got into productivity and how that led to Saent."
 pubDate: 2022-04-30
 sourceName: "Saent"
+topics: [focus, startup]
+kind: essay
 tags: ["saent"]
 mediumUrl: "https://medium.com/en-route-to-saenthood/my-personal-productivity-journey-and-the-history-of-saent-da568b3b74ec"
 ---

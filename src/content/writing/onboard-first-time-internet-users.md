@@ -1,9 +1,11 @@
 ---
 # Source: kaiostech.com, https://www.kaiostech.com/onboard-first-time-internet-users/, published 2020-08-10; the page is gone, text recovered from the Wayback Machine capture 20210114130944
 title: "How to onboard first-time internet users"
-description: "Approaches to onboarding people coming online for the first time."
+description: "How carriers can help people who are new to the internet: train shop staff, add guides to the box, and send reminders to connect."
 pubDate: 2020-08-10
 sourceName: "KaiOS"
+topics: [digital-inclusion]
+kind: how-to
 tags: ["kaios","digital-inclusion","emerging-markets"]
 ---
 
@@ -45,7 +47,7 @@ Inspiring new customers to take advantage of free digital resources is an effect
 
 Pakistan’s leading digital communications company, Jazz, applied this tactic. Inside every box of Digit 4G phones, they placed a flyer introducing first-time users to the Life app, KaiOS’ free life skills app. As new internet users were motivated to try the app and spend more connected.
 
-![Tri-fold leaflet titled Getting started with KaiOS](/images/kaios/onboard-first-time-internet-users/Blog-200800-01-Blog-Visual-5.jpg)
+![Tri-fold leaflet titled Getting started with KaiOS](/images/kaios/onboard-first-time-internet-users/Blog-200800-01-Blog-Visual-5.webp)
 
 *Jazz included a flyer in their packaging, introducing KaiOS and Life app.*
 

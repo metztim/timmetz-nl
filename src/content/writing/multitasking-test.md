@@ -1,8 +1,11 @@
 ---
 title: "Does multitasking work? Take the test"
-description: "You might have heard some folks say multitasking doesn't work. Others—or your own experience—say the opposite"
+description: "A two-minute test with pen and paper that shows whether you are good at multitasking, from my book Find Your Focus."
 pubDate: 2022-12-14
 sourceName: "Saent"
+topics: [focus]
+kind: announcement
+minor: true
 tags: ["saent"]
 ---
 

@@ -1,9 +1,12 @@
 ---
 title: "En Route to Saenthood: #9 The Money"
-description: "Raising investment was painful, a waste of time and I swore to myself I would never do it again. But then, this happened."
+description: "I swore I would never raise investment again. Then I got 100,000 euros for 10% of Saent in five days, without slides or forecasts."
 pubDate: 2015-04-15
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-9-the-money-42a2a9e8f2a3"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

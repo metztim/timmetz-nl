@@ -1,8 +1,10 @@
 ---
 title: "The Lords of Slum"
-description: "Diary from the Mathare slum in Nairobi, Kenya."
+description: "My first visit to a slum in Nairobi, where I learned that people pay rent there and that someone profits from it."
 pubDate: 2006-01-05
 sourceName: "Inside Africa"
+topics: [travel]
+kind: travel-diary
 tags: ["inside-africa", "africa", "travel"]
 ---
 

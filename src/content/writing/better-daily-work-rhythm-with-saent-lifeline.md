@@ -1,8 +1,11 @@
 ---
 title: "Build a Better Daily Work Rhythm With Saent Lifeline"
-description: "Over the past years, we’ve quietly worked on Lifeline, a new Saent application for macOS. The app is now available on the macOS App Store."
+description: "What Saent Lifeline, a macOS app for a better daily work rhythm, does, and what was on its roadmap in 2019."
 pubDate: 2019-05-04
 sourceName: "Saent"
+topics: [lifeline, focus]
+kind: announcement
+minor: true
 tags: ["saent","focus-pomodoro-technique-productivity-timeboxing-tools-updates-work-rhythm"]
 ---
 

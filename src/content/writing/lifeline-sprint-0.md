@@ -1,8 +1,11 @@
 ---
 title: "Lifeline Sprint Report #0: starting with sprints"
-description: "Here's what we did for Lifeline over the past few weeks and what you can expect for our upcoming Sprint #1."
+description: "Why we started building Lifeline in two-week sprints, what we shipped before, and what came next."
 pubDate: 2021-05-17
 sourceName: "Saent"
+topics: [lifeline, teams]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 

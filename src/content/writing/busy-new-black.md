@@ -1,7 +1,10 @@
 ---
 title: "Why Not Busy is the New Black"
+description: "Being busy has become a status symbol. I argue that the trend will reverse, as it did with suntans, and that free time will be the new luxury."
 pubDate: 2014-10-24
 sourceName: "Saent"
+topics: [focus, life]
+kind: essay
 tags: ["saent","lifestyle-time-management-trends"]
 mediumUrl: "https://medium.com/@timmetz/234e936c721e"
 ---

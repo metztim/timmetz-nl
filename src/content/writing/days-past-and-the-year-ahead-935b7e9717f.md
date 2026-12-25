@@ -1,9 +1,12 @@
 ---
 title: "Days Past and the Year Ahead"
-description: "Like most people, I find that the end of the year and beginning of a new one is a moment to reflect, but also to look ahead. In doing so, I…"
+description: "Looking back on 2015 and ahead to 2016: why I want each year to differ from the last, and four things I plan to do."
 pubDate: 2016-01-04
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/days-past-and-the-year-ahead-935b7e9717f"
+topics: [life, startup]
+kind: essay
+minor: true
 tags: ["medium"]
 ---
 

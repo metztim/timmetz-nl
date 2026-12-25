@@ -1,8 +1,10 @@
 ---
 title: "Simply Use Your Calendar and Turbocharge Your Day"
-description: "You’ve probably heard this time-management advice before: don’t just use your calendar for meetings with other people. Also schedule appointments with yourself and treat them as holy. If you’re like me, that trick somehow never seems to work."
+description: "How planning every task on my calendar, working backward from the end of the day, made my days more realistic and more productive."
 pubDate: 2015-03-03
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent","planning-pomodoro-technique-prioritising-time-management-tricks"]
 mediumUrl: "https://medium.com/@timmetz/simply-use-your-calendar-and-turbocharge-your-day-75ecf2831892"
 ---

@@ -1,9 +1,12 @@
 ---
 title: "Empowering Human Intelligence"
-description: "Saent is on a mission to help you unlock your full human potential and live a more fulfilling life. Here’s why we think that’s important."
+description: "Why we built Saent: as automation takes over routine work, people need focus, rest, and learning to do what machines cannot."
 pubDate: 2016-05-19
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/empowering-human-intelligence-d882e0c4d591"
+topics: [startup, ai]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

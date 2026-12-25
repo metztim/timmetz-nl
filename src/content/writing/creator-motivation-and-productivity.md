@@ -1,8 +1,10 @@
 ---
 title: "Make someone's day: Let your words fuel a creator’s productivity"
-description: "What if you could turbocharge someone else's productivity with a small act of kindness? Would you do it?"
+description: "A five-minute way to make a creator's day: write them a short message about what their work does for you."
 pubDate: 2023-03-23
 sourceName: "Saent"
+topics: [life, lifeline]
+kind: essay
 tags: ["saent"]
 ---
 

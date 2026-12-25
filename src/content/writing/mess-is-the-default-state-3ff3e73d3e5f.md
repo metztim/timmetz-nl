@@ -1,9 +1,11 @@
 ---
 title: "Mess Is The Default State"
-description: "In our twenties we aim for perfection and think that one day, our lives will be smooth, and organized, and everything hums along nicely."
+description: "Successful companies are messy inside, just like life. The trick is to do one or two things extremely well and leave the rest a mess."
 pubDate: 2018-06-01
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/mess-is-the-default-state-3ff3e73d3e5f"
+topics: [startup, life]
+kind: essay
 tags: ["medium"]
 ---
 

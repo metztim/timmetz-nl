@@ -1,8 +1,10 @@
 ---
 title: "2017 - 2020: Being productive back in the real world"
-description: "July 2017 marked my return to the employed world. I took a role for the stability and salary package—which looked especially attractive compared to my startup subsistence."
+description: "Saent ran out of money, so I took a job at KaiOS, saw it grow past 150 million users, and built Lifeline on the side."
 pubDate: 2022-05-06
 sourceName: "Saent"
+topics: [startup, digital-inclusion]
+kind: essay
 tags: ["saent"]
 ---
 

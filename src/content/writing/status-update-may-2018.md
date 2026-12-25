@@ -1,8 +1,12 @@
 ---
 title: "Saent Status Update - May 2018"
-description: "Here’s (finally) a new update on the status of Saent. There’s some good news and some bad news, so let’s get the bad out of the way first."
+description: "Where Saent stood in May 2018: old software hard to maintain, no new buttons, and work on a second version."
 pubDate: 2018-05-14
 sourceName: "Saent"
+topics: [lifeline, startup]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["saent"]
 ---
 

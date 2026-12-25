@@ -1,8 +1,11 @@
 ---
 title: "The 30 Minutes of Focus Challenge: What?"
-description: "In parts I and II of this series on “The 30 Minutes of Focus Challenge” we covered the why and the how. But now that you have that half hour of uninterrupted time per day, what can you do with it?"
+description: "Twelve ways to spend 30 minutes of uninterrupted time a day, at work and at home."
 pubDate: 2016-12-16
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
+saentEnded: true
 tags: ["saent","focus-productivity"]
 ---
 

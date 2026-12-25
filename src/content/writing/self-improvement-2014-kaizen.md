@@ -1,8 +1,10 @@
 ---
 title: "Annual Kaizen review: my self improvement in 2014"
-description: "What have you changed about yourself in the past 12 months? It’s one of my favorite questions when doing job interviews. It tells you quite a few things about the candidate."
+description: "Five changes I made to myself in 2014: Stoicism, Essentialism, no alcohol, daily Scrum meetings, and better reading."
 pubDate: 2014-12-31
 sourceName: "Saent"
+topics: [life, focus]
+kind: essay
 tags: ["saent","change-essentialism-health-kaizen-lifestyle-management-mindset-motivation-reading-self-improvement"]
 mediumUrl: "https://medium.com/@timmetz/annual-kaizen-review-my-self-improvement-in-2014-e66da3f7a754"
 ---

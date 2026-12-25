@@ -1,8 +1,10 @@
 ---
 title: "Manual of Me: Create yours today with this short introduction"
-description: "A Manual of Me is a \"user guide\" for your coworkers on how to work together. You put one together in no time with this short introduction."
+description: "A Manual of Me is a user guide for your coworkers on how to work with you. Examples and templates to make your own."
 pubDate: 2022-06-23
 sourceName: "Saent"
+topics: [teams]
+kind: how-to
 tags: ["saent"]
 ---
 

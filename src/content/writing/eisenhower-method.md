@@ -1,8 +1,10 @@
 ---
 title: "The Secret to Doing What's Important in Life and Work"
-description: "When I was running an online marketing company in Beijing in 2009, my coach introduced me to this classic time-management question: “How do you handle each type of task in the below table?” This model is also known as the Eisenhower Method."
+description: "Urgent work always pushes out important work. Seven ways to make time for the things that matter but have no deadline."
 pubDate: 2015-05-10
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent","eat-the-frog-focus-habits-planning-productivity-self-improvement-thinking"]
 ---
 

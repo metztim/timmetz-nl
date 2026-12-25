@@ -1,9 +1,12 @@
 ---
 title: "How We Plan to Put a Librarian to Work at Our Tech Startup"
-description: "Saent is a technology startup. We build hardware and software and have a distributed team located all over the world. And today we put up a…"
+description: "My father’s CD shop didn’t survive the digital revolution. Why I still think librarians have a future, and why we’re hiring one."
 pubDate: 2015-05-08
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/how-we-plan-to-put-a-librarian-to-work-at-our-tech-startup-e06fbc5fab3a"
+topics: [startup, technology]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

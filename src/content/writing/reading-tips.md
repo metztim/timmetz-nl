@@ -1,8 +1,10 @@
 ---
 title: "How to read more, today"
-description: "Picking up a book allows you to connect directly with a great mind (assuming you’re reading a good book, that is). But most of us don’t read all that many books."
+description: "How to read more by tying it to things you already do each day and by training your focus."
 pubDate: 2017-01-23
 sourceName: "Saent"
+topics: [books, focus]
+kind: how-to
 tags: ["saent","reading"]
 ---
 

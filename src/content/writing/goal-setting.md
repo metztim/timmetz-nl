@@ -1,8 +1,10 @@
 ---
 title: "The secret to getting your goals right"
-description: "While it was a tall feat, President Kennedy’s moonshot challenge was potentially achievable. As we’ll see later, this is one of the hallmarks of sound goal-setting."
+description: "When goals work and when they backfire, from Kennedy’s moonshot to GM’s 29% target and the list I wrote in Vietnam."
 pubDate: 2016-09-12
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent","decision-making-goals-planning-prioritising-self-improvement"]
 ---
 

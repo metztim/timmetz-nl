@@ -4,6 +4,9 @@ description: "Finding the right name for your startup is not easy. Here’s how 
 pubDate: 2015-03-12
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-4-the-damn-name-fb4ec3871fb0"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

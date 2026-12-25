@@ -1,8 +1,10 @@
 ---
 title: "Four takeaways from \"A World Without Email”"
-description: "A World Without Email is a must-read if you manage knowledge workers. It gives you a new perspective on your role as a leader and how to manage productivity at the team or company level."
+description: "My four takeaways from Cal Newport’s book on why email-driven workflows fail teams, and why it matters to managers."
 pubDate: 2022-11-23
 sourceName: "Saent"
+topics: [books, teams]
+kind: book-review
 tags: ["saent"]
 ---
 

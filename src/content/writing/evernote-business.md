@@ -1,8 +1,10 @@
 ---
 title: "Building a Productive Tech Startup Using Evernote Business"
-description: "In a normal office situation, you usually know whom to go to for which information. Perhaps you have a short chat at the water cooler, or you plan a face-to-face meeting to have a more difficult question answered."
+description: "How we used Evernote Business at Saent as a shared external brain for a remote team, and how we structured our notebooks."
 pubDate: 2015-04-17
 sourceName: "Saent"
+topics: [teams, technology]
+kind: how-to
 tags: ["saent","collaboration-evernote-management-tools"]
 ---
 

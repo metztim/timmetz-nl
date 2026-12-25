@@ -1,9 +1,11 @@
 ---
 title: "The Rules of the Game"
-description: "As I’m a secrecy-agnost, here are my writing guidelines for this blog."
+description: "The eight guidelines I set for my writing in 2014, from complete honesty to keeping links out of the main text."
 pubDate: 2014-10-13
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/fc6d0666da29"
+topics: [content, life]
+kind: essay
 tags: ["medium"]
 ---
 

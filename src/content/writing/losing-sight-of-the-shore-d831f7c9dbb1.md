@@ -1,9 +1,11 @@
 ---
 title: "Losing Sight of the Shore"
-description: "It wasn’t hard to imagine myself jet-setting the world, waking up with champagne breakfasts every day and exclusively dating supermodels."
+description: "In 2002 I quit my job and moved to Amsterdam on instinct. This is what I found there, and the saying I have lived by since."
 pubDate: 2014-10-16
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/losing-sight-of-the-shore-d831f7c9dbb1"
+topics: [life]
+kind: essay
 tags: ["medium"]
 ---
 

@@ -1,9 +1,11 @@
 ---
 title: "Blinkist and the Rise of Service as a Software"
-description: "SaaS 2.0: a little army of people disguised as an app, hard at work reading and summarising every non-fiction book known to man for me."
+description: "Blinkist and Headspace package a human service as a subscription app. I called it Service as a Software and guessed what comes next."
 pubDate: 2014-11-12
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/ca4a663160ed"
+topics: [technology, startup]
+kind: essay
 tags: ["medium"]
 ---
 

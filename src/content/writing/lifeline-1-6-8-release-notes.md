@@ -1,8 +1,11 @@
 ---
 title: "Lifeline 1.6.8: Get 🍅s for manually added sessions"
-description: "Lifeline 1.6.8 is now available in the macOS App Store. This version gives you tomato rewards for manually added sessions."
+description: "Lifeline 1.6.8 gives tomatoes for manually added sessions and lets you change session and meeting length live."
 pubDate: 2024-07-30
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 

@@ -1,9 +1,11 @@
 ---
 title: "To Constrain, or Not Too Constrain?"
-description: "Without limitations, you can do whatever you want. Life is sweet."
+description: "Creative work is easier with limits than with a blank canvas. Why my new blog gets a few rules, and what a Dutch web show taught me."
 pubDate: 2014-10-11
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/to-constrain-or-not-too-constrain-46f736cf2cbb"
+topics: [content, life]
+kind: essay
 tags: ["medium"]
 ---
 

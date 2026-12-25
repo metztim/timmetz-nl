@@ -3,6 +3,8 @@ title: "Connecting People"
 description: "Diary from Nairobi on the web shrinking the world."
 pubDate: 2006-05-26
 sourceName: "Inside Africa"
+topics: [travel, technology]
+kind: travel-diary
 tags: ["inside-africa", "africa", "travel"]
 ---
 

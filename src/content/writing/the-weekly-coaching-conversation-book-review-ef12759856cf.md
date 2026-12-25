@@ -1,9 +1,11 @@
 ---
 title: "The Weekly Coaching Conversation (book review)"
-description: "A Business Fable about Taking Your Team’s Performance and Your Career to the Next Level Author: Brian Souza"
+description: "My review of The Weekly Coaching Conversation by Brian Souza, a business parable that reads well but is hard to put into practice. 3/5."
 pubDate: 2017-01-15
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/the-weekly-coaching-conversation-book-review-ef12759856cf"
+topics: [books, teams]
+kind: book-review
 tags: ["medium"]
 ---
 

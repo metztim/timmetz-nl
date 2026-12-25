@@ -1,9 +1,12 @@
 ---
 title: "The Evolution of the Saent UI"
-description: "An overview of the conversational interface we have implemented for our productivity and work/life balance software."
+description: "How the Saent app went from a dashboard to a conversation to a thin bar at the top of the screen, with screenshots of each step."
 pubDate: 2016-03-13
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/the-evolution-of-the-saent-ui-230206bc1b1c"
+topics: [startup, technology]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

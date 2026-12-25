@@ -1,9 +1,11 @@
 ---
 title: "A Noteworthy Case of Sunburn"
-description: "A survey showed that 50% of Britons said returning with a tan was the single most important reason for actually going on holiday."
+description: "How a tan went from a mark of the lower classes to a status symbol, and what that says about predicting trends."
 pubDate: 2014-10-21
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/a9ce2cabd7c1"
+topics: [life, technology]
+kind: essay
 tags: ["medium"]
 ---
 

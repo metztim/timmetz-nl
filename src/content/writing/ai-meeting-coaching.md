@@ -1,9 +1,11 @@
 ---
 # Source: We Eat Robots post 17, https://www.weeatrobots.com/p/ai-meeting-coaching, published 2024-04-07
 title: "Master Your Meetings with AI-Powered Coaching"
-description: "Discover how AI can help you prepare for, analyze, and improve your meetings and calls."
+description: "How I use AI as a meeting coach: transcribe the call, ask for feedback on my performance, then get a brief for the next one."
 pubDate: 2024-04-07
 draft: false
+topics: [ai, teams]
+kind: how-to
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 7 April 2024.
@@ -108,7 +110,7 @@ Tim
 
     Most importantly, you’ll actually notice the difference.
 
-    ![Two screenshots side by side, each listing strengths and areas for improvement from the same meeting transcript](/images/we-eat-robots/ai-meeting-coaching/d6b45d0c-8c6b-4cc1-b6dc-27c3b7c4838f_2481x1410.png)
+    ![Two screenshots side by side, each listing strengths and areas for improvement from the same meeting transcript](/images/we-eat-robots/ai-meeting-coaching/d6b45d0c-8c6b-4cc1-b6dc-27c3b7c4838f_2481x1410.webp)
 
     *Here's the output from the same prompt given to Claude on the left vs. ChatGPT. Claude gives specific, nuanced feedback. ChatGPT on the right doesn’t even understand I’m Tim, even though that’s clearly marked in the call transcript, and it knows my name.*
 

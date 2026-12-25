@@ -1,8 +1,10 @@
 ---
 title: "Forget about goals and focus on The Process first"
-description: "Focus on The Process instead of the outcome. Tackle small tasks that need doing. Worry about long-term goals later."
+description: "Skip the grand goals for now: ask what the most valuable thing you can do next is, do it, and repeat."
 pubDate: 2023-01-09
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent"]
 ---
 

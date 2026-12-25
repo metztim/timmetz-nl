@@ -1,8 +1,10 @@
 ---
 title: "Living with work-life integration"
-description: "We take work wherever we live and life to where we work. Checking email on vacation has become as common as browsing through Facebook while you’re on the boss’s clock. Whether you like it or not, work and life are integrating."
+description: "Work and life are blending whether we like it or not. Why that hurts now, and five principles to make it work for you."
 pubDate: 2019-12-31
 sourceName: "Saent"
+topics: [focus, technology]
+kind: essay
 tags: ["saent","balance-big-tech-culture-data-metrics-tools"]
 mediumUrl: "https://medium.com/@timmetz/living-with-work-life-integration-62ecaa96b6ec"
 ---

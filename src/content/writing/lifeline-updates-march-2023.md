@@ -1,8 +1,11 @@
 ---
 title: "Lifeline product updates: improved panel designs and new pricing"
-description: "We're changing how Lifeline’s panels look and work with improved session panel designs."
+description: "New session panel designs and lower prices for Lifeline, as of March 2023."
 pubDate: 2023-03-02
 sourceName: "Saent"
+topics: [lifeline]
+kind: announcement
+minor: true
 tags: ["saent"]
 ---
 

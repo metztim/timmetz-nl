@@ -1,8 +1,11 @@
 ---
 title: "How To Stay Focused and Withstand Unlimited Distraction"
-description: "Chances are you shouldn’t be reading this right now. You set off to do something else, yet somehow you ended up here. Welcome to the Age of Unlimited Distraction."
+description: "Everything is free, always available, and built by thousands of people to distract you. Why it’s not childish to ask for help focusing."
 pubDate: 2015-01-11
 sourceName: "Saent"
+topics: [focus, technology]
+kind: essay
+saentEnded: true
 tags: ["saent","distraction-focus-health-tools-tricks"]
 mediumUrl: "https://medium.com/@timmetz/how-to-stay-focused-and-withstand-unlimited-distraction-62611a3e6002"
 ---

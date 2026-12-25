@@ -1,8 +1,11 @@
 ---
 title: "Managing Creativity AND Productivity: 5 Tips for Founders and Leaders"
-description: "Creativity and productivity usually don’t go hand in hand. Designers tend to procrastinate. Musicians like to party like rockstars. Flashes of genius don’t happen between 9 am and 5 pm."
+description: "Five tips for founders and managers who work with creative people: free choice of tools, focused blocks, fewer priorities, limits, and praise."
 pubDate: 2015-04-05
 sourceName: "Saent"
+topics: [teams, focus]
+kind: how-to
+saentEnded: true
 tags: ["saent","collaboration-communication-creativity-distraction-management-motivation-pomodoro-technique-prioritising"]
 ---
 

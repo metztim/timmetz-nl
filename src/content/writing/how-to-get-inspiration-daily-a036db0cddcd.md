@@ -1,9 +1,12 @@
 ---
 title: "How to Get Inspiration, Daily"
-description: "Inspiration: the process of being mentally stimulated to do or feel something, especially to do something creative."
+description: "What I learned from posting a daily dose of inspiration, with the quotes that got the most responses."
 pubDate: 2017-02-19
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/how-to-get-inspiration-daily-a036db0cddcd"
+topics: [life, focus]
+kind: roundup
+minor: true
 tags: ["medium"]
 ---
 

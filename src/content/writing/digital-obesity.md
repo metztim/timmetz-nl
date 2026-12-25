@@ -1,8 +1,10 @@
 ---
 title: "Is digital obesity the health problem of our future?"
-description: "Author William Powers makes a convincing call to disconnect from our devices and the internet more often in his 2010 book “Hamlet’s Blackberry.”"
+description: "William Powers and Gerd Leonhard warn that our devices are becoming the new cigarettes. I look at their case and what Saent wants to do about it."
 pubDate: 2016-12-20
 sourceName: "Saent"
+topics: [technology, focus]
+kind: essay
 tags: ["saent","digital-obesity"]
 ---
 

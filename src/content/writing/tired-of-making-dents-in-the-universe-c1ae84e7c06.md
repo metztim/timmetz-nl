@@ -4,6 +4,8 @@ description: "It seems everyone and their grandma are on a path to “make a den
 pubDate: 2014-10-27
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/c1ae84e7c06"
+topics: [startup, life]
+kind: essay
 tags: ["medium"]
 ---
 

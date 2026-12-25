@@ -1,9 +1,12 @@
 ---
 title: "#18 Focus, Also In Business"
-description: "Be calm, keep moving forward and focus."
+description: "I kept adding plans when our crowdfunding fell short, until our seed investor told me to calm down and focus on the product."
 pubDate: 2015-08-11
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/18-focus-also-in-business-f10e794061d0"
+topics: [startup, focus]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

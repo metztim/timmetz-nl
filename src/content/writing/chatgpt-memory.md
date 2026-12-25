@@ -1,9 +1,11 @@
 ---
 # Source: We Eat Robots post 31, https://www.weeatrobots.com/p/chatgpt-memory, published 2025-05-02
 title: "ChatGPT’s Secret Killer Feature: Lifelong Memory"
-description: "A hidden switch turns ChatGPT into your always-on second brain. What happens next?"
+description: "ChatGPT can now draw on every conversation you have had with it. Why I think that is its most important feature, and how to prepare for it."
 pubDate: 2025-05-02
 draft: false
+topics: [ai, technology]
+kind: essay
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 2 May 2025.

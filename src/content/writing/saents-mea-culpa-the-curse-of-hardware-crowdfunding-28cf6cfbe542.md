@@ -1,9 +1,12 @@
 ---
 title: "Saent’s Mea Culpa: The Curse of Hardware Crowdfunding"
-description: "A wise man once told me to always get the bad news out of the way immediately, so here it goes: we’ve just announced a second delay in the…"
+description: "I explain a second delay in delivering our crowdfunded hardware: technical issues, missing process, and expanded scope."
 pubDate: 2016-01-11
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/saent-s-mea-culpa-the-curse-of-hardware-crowdfunding-28cf6cfbe542"
+topics: [startup, teams]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

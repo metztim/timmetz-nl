@@ -1,9 +1,12 @@
 ---
 title: "Positioning Your Product is Hard"
-description: "Defining something entirely new is hard. You need to look for the solution to the problem inside the prospect’s mind."
+description: "Our crowdfunding campaign made Saent look like one more tool for productivity geeks, so we went back to being rebels."
 pubDate: 2015-09-29
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-99f6719a5aaf"
+topics: [startup, content]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

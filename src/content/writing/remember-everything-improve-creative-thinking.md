@@ -1,8 +1,10 @@
 ---
 title: "Remember everything and improve creative thinking"
-description: "In August of 2014, as I was walking from my home in Beijing to the gym, I can clearly remember a thought firing off in my head. My creative thinking was in overdrive and several dots connected to form the basis for a software tool called SANE."
+description: "Saent exists because I write down every idea the moment it comes up. Here is how that habit supports the rest of my system."
 pubDate: 2016-06-15
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent","brain-creativity-gtd-habits-planning-productivity-thinking"]
 ---
 

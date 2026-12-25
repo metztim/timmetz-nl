@@ -1,8 +1,11 @@
 ---
 title: "Lifeline 1.4.7 release notes"
-description: "‍Version 1.4.7 of Lifeline is here, giving you the option to adjust the thickness of your Lifeline (head over to \"Preferences > Your Lifeline\" if you're eager to do so)."
+description: "Lifeline 1.4.7 lets you adjust the thickness of your Lifeline and fixes a handful of bugs."
 pubDate: 2021-07-29
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 

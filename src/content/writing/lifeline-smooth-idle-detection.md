@@ -1,8 +1,11 @@
 ---
 title: "Smooth idle detection in Lifeline 1.5"
-description: "Lifeline's idle detection has been its most-hated feature, but we couldn't think of something better—until now. Here's everything you need to know about the app's new smooth idle detection."
+description: "How a meditation app gave me the idea to fix Lifeline’s most-hated feature, the idle countdown."
 pubDate: 2022-07-14
 sourceName: "Saent"
+topics: [lifeline, technology]
+kind: announcement
+minor: true
 tags: ["saent"]
 ---
 

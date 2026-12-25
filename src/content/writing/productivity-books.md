@@ -1,8 +1,10 @@
 ---
 title: "The best productivity books worthy of your time—plus the duds that aren't"
-description: "An overview of the best productivity books that have the potential to change your life. Plus, a list of duds to skip so you have more reading time for the great ones."
+description: "The productivity books I recommend, from Deep Work to Letters From a Stoic, plus two popular titles to skip."
 pubDate: 2021-09-15
 sourceName: "Saent"
+topics: [books, focus]
+kind: roundup
 tags: ["saent"]
 ---
 

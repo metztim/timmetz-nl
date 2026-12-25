@@ -1,8 +1,11 @@
 ---
 title: "Your top five Saent Button questions answered"
-description: "We still receive questions about Saent Buttons often, even though it's been many years since the latest production run. Below you will find answers to the most common questions we receive."
+description: "The Saent button is sold out, no new production is planned, and its old software no longer works. Here is why."
 pubDate: 2020-10-08
 sourceName: "Saent"
+topics: [startup, lifeline]
+kind: announcement
+minor: true
 tags: ["saent","button-product"]
 ---
 

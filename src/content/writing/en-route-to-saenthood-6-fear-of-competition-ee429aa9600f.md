@@ -1,9 +1,12 @@
 ---
 title: "En Route to Saenthood: #6 Fear of Competition"
-description: "I’m not sure about you, but opening the Product Hunt emails is a daily thriller for me."
+description: "Opening the Product Hunt email is a daily thriller for me: is someone beating us to our idea today?"
 pubDate: 2015-03-23
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-6-fear-of-competition-ee429aa9600f"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

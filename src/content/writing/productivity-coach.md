@@ -1,8 +1,10 @@
 ---
 title: "My approach as productivity coach"
-description: "An overview of how I think about coaching in general and productivity coaching in particular, with a focus on soft, inner productivity skills."
+description: "How I approach productivity coaching: fulfillment over output, and calm, understanding, focus, and balance first."
 pubDate: 2022-03-15
 sourceName: "Saent"
+topics: [focus, teams]
+kind: essay
 tags: ["saent"]
 ---
 

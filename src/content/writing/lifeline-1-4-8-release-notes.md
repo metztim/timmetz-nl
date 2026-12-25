@@ -1,8 +1,11 @@
 ---
 title: "Lifeline 1.4.8 release notes"
-description: "Version 1.4.8 of Lifeline is now available and includes an improved planning and review panel, as well as an overheat warning when you stay in a session for longer than 100 minutes."
+description: "Lifeline 1.4.8 merges the planning and review panels and adds a warning when you work too long without a break."
 pubDate: 2021-08-19
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 

@@ -1,8 +1,12 @@
 ---
 # Source: We Eat Robots posts 2, 3, 4, 6, 7, 9, 10, 11, 14 and 15, published 2023-03-24 to 2023-05-15; one section per post, anchored by its WER slug
+description: "Ten prompt posts from the first months of We Eat Robots in 2023, from outline generators to asking the AI to improve your prompts."
 title: "Prompt templates from 2023"
 pubDate: 2023-05-15
 draft: false
+topics: [ai, content]
+kind: roundup
+minor: true
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) between 24 March and 15 May 2023.
@@ -1368,7 +1372,7 @@ You don't have to rewrite the entire text, just list the changes you’ve made.
 
 This will only give me an overview of suggested changes, like in the example below:
 
-![ChatGPT listing six minor wording suggestions for a procedure instead of rewriting the whole text](/images/we-eat-robots/prompt-templates-from-2023/5382990a-8c39-4514-a8a5-a574d479f8e3_1462x1146.jpg)
+![ChatGPT listing six minor wording suggestions for a procedure instead of rewriting the whole text](/images/we-eat-robots/prompt-templates-from-2023/5382990a-8c39-4514-a8a5-a574d479f8e3_1462x1146.webp)
 
 #### Making the AI explain its actions
 

@@ -1,8 +1,10 @@
 ---
 title: "The One Habit to Rule Them All: Eat the Frog"
-description: "One Ring to rule them all, One Ring to find them, One Ring to bring them all and in the darkness bind them.” – J.R.R. Tolkien"
+description: "Why doing the task you dread most first thing in the morning improves everything else in your day."
 pubDate: 2014-12-26
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent","eat-the-frog-energy-essentialism-goals-habits-keystone-habit-prioritising-tricks"]
 mediumUrl: "https://medium.com/@timmetz/the-one-habit-to-rule-them-all-eat-the-frog-fa7a847bbb01"
 ---

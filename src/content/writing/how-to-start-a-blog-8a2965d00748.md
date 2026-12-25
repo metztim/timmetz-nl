@@ -1,9 +1,12 @@
 ---
 title: "How to Start a Blog"
-description: "Does the opening post even matter? I contemplated to kick it off in the middle of everything. No trace of a start, never a sign of an end."
+description: "The first post on this blog, on why opening posts are hard and what I plan to write about."
 pubDate: 2014-10-06
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/8a2965d00748"
+topics: [life]
+kind: announcement
+minor: true
 tags: ["medium"]
 ---
 

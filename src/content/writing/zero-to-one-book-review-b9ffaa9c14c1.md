@@ -1,9 +1,11 @@
 ---
 title: "Zero to One — book review"
-description: "Very useful if you’re somehow involved in a (tech) startup, not so much for anyone else."
+description: "My review of Peter Thiel’s Zero to One: sharp questions for startup founders, with too many detours."
 pubDate: 2016-03-12
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/zero-to-none-book-review-b9ffaa9c14c1"
+topics: [books, startup]
+kind: book-review
 tags: ["medium"]
 ---
 

@@ -1,15 +1,17 @@
 ---
 # Source: kaiostech.com, https://www.kaiostech.com/enabling-tomorrow-ep-10-bukola-akingbade/, published 2020-08-25; the page is gone, text recovered from the Wayback Machine capture 20201001004808
 title: "Enabling Tomorrow Ep 10: Bukola Akingbade"
-description: "Interview with the CEO of Kucheza Gaming, an e-sports company in Lagos, Nigeria."
+description: "I talk with Bukola Akingbade, CEO of Kucheza Gaming in Lagos, about e-sports, education, and young African gamers."
 pubDate: 2020-08-25
 sourceName: "KaiOS"
+topics: [digital-inclusion]
+kind: interview
 tags: ["enabling-tomorrow","digital-inclusion","gaming"]
 ---
 
 Originally published on kaiostech.com on 25 August 2020. The original page is no longer online; this is the text from [an archived copy](https://web.archive.org/web/20201001004808/https://www.kaiostech.com/enabling-tomorrow-ep-10-bukola-akingbade/).
 
-![Enabling Tomorrow title card for episode 10 with a portrait of Bukola Akingbade, founder and CEO of Kucheza Gaming](/images/kaios/enabling-tomorrow-ep-10-bukola-akingbade/Enabling-Tomorrow-Ep-10-Bukola-Akingbade_hero.png)
+![Enabling Tomorrow title card for episode 10 with a portrait of Bukola Akingbade, founder and CEO of Kucheza Gaming](/images/kaios/enabling-tomorrow-ep-10-bukola-akingbade/Enabling-Tomorrow-Ep-10-Bukola-Akingbade_hero.webp)
 
 In *Enabling Tomorrow* we interview changes agents working at the forefront of tech, innovation, and digital inclusion in emerging markets.
 

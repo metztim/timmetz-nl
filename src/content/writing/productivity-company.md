@@ -1,8 +1,10 @@
 ---
 title: "2016: The productivity company"
-description: "We raised $500k from angel investors, got selected for a Y-Combinator (YC) interview, experienced with Teal and Holacracy, and shipped 2,000 buttons to over 50 countries."
+description: "In 2016 we raised $500K, interviewed at Y Combinator, and shipped 2,000 Saent buttons, while the software and our bank balance struggled."
 pubDate: 2022-05-05
 sourceName: "Saent"
+topics: [startup]
+kind: essay
 tags: ["saent"]
 ---
 

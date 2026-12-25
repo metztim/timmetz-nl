@@ -1,9 +1,12 @@
 ---
 title: "Halfway Between MVP and Perfection"
-description: "Are you familiar with the worrying condition going around in the startup community?"
+description: "Were we stuck in the perfection trap? How we weighed shipping Saent against improving it after two delays."
 pubDate: 2016-03-17
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/halfway-between-mvp-and-perfection-dfbbfcdd9680"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

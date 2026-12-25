@@ -1,8 +1,11 @@
 ---
 title: "AI Transformation: A Soothing Framework for Adapting to the Future (We Eat Robots)"
-description: "Introducing a practical approach for keeping up with the rapid changes driven by AI."
+description: "A pointer to my We Eat Robots article on building a habit of AI experiments that keeps paying off."
 pubDate: 2023-05-04
 sourceName: "Saent"
+topics: [ai, focus]
+kind: announcement
+minor: true
 tags: ["saent"]
 ---
 

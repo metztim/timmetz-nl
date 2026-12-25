@@ -1,8 +1,10 @@
 ---
 title: "One productivity mantra to rule them all"
-description: "If you could only use one productivity mantra all day, what should it be?"
+description: "If I could use only one productivity mantra all day, it would be: start from a place of calm."
 pubDate: 2022-12-27
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent"]
 ---
 

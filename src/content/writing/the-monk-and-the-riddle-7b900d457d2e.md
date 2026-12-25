@@ -1,9 +1,11 @@
 ---
 title: "The Monk and the Riddle"
-description: "The Art of Creating a Life While Making a Living"
+description: "My review of The Monk and the Riddle, Randy Komisar’s story about startups, Silicon Valley, and work with meaning."
 pubDate: 2016-01-23
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/the-monk-and-the-riddle-7b900d457d2e"
+topics: [books, startup]
+kind: book-review
 tags: ["medium"]
 ---
 

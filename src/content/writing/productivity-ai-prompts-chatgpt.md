@@ -3,6 +3,8 @@ title: "14 productivity-boosting AI prompts"
 description: "A list of 14 actions AI can help you with, including free prompt templates for ChatGPT."
 pubDate: 2023-04-05
 sourceName: "Saent"
+topics: [ai, focus]
+kind: how-to
 tags: ["saent"]
 ---
 

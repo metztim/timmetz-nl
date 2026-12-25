@@ -1,8 +1,10 @@
 ---
 title: "Energize - Ride your energy waves"
-description: "When it comes to improving focus, there’s one crucial factor most people are unaware of: your energy. Read chapter five from our Find Your Focus book."
+description: "Chapter five of my free book Find Your Focus: match your tasks to your energy peaks and valleys."
 pubDate: 2022-06-15
 sourceName: "Saent"
+topics: [focus, books]
+kind: how-to
 tags: ["saent"]
 ---
 

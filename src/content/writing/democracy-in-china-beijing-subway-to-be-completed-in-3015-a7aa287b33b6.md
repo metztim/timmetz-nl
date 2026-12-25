@@ -4,6 +4,8 @@ description: "Comparing Amsterdam with Beijing. What we can learn from ongoing c
 pubDate: 2015-01-03
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/democracy-in-china-beijing-subway-to-be-completed-in-3015-a7aa287b33b6"
+topics: [life, technology]
+kind: essay
 tags: ["medium"]
 ---
 

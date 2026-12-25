@@ -1,9 +1,12 @@
 ---
 title: "Self-Management Under Pressure"
-description: "Here’s how we’re holding up self-managing under (crowdfunding) pressure."
+description: "Weeks after dropping bosses and job titles, we let everyone set their own salary. It went badly; the rest went well."
 pubDate: 2015-07-21
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-c78c79c029ea"
+topics: [startup, teams]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

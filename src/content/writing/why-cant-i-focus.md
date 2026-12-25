@@ -1,8 +1,11 @@
 ---
 title: "Why can't I focus? - 10 invaluable insights for more concentration"
-description: "We recently hosted a ten-day focus challenge. Over 60 participants joined and came in asking: why can't I focus? Here are the ten most remarkable discoveries from our challenge that help find focus."
+description: "Ten things 60 people taught me about finding focus during a ten-day challenge, from phones in another room to break guilt."
 pubDate: 2022-01-28
 sourceName: "Saent"
+topics: [focus]
+kind: roundup
+saentEnded: true
 tags: ["saent"]
 ---
 

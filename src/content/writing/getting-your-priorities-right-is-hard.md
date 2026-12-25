@@ -1,8 +1,10 @@
 ---
 title: "Getting Your Priorities Right is Hard. Here’s the Real Reason."
-description: "When everything becomes a priority, nothing is a priority. In fact, until around 1950, people hardly ever used the plural “priorities”. They seemed content to only have one “priority.\""
+description: "If prioritizing is hard, the cause is usually one of three things: no clear goals, trouble saying no, or fear of choosing wrong."
 pubDate: 2014-12-19
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent","decision-making-focus-prioritising-saying-no"]
 mediumUrl: "https://medium.com/@timmetz/getting-your-priorities-right-is-hard-heres-the-real-reason-c0f60d994603"
 ---

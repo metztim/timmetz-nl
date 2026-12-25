@@ -1,8 +1,10 @@
 ---
 title: "How to Improve at Work (and Life) With This Simple Solution"
-description: "Do you know which shoelace you tied first this morning? Left or right? Did you give much thought to what you did first when you started up your computer? Do you recall how you ended up on this page?"
+description: "A paper checklist on your desk is the simplest way to hold on to new habits under pressure. How to set one up."
 pubDate: 2015-01-04
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent","checklist-goals-habits-tools"]
 ---
 

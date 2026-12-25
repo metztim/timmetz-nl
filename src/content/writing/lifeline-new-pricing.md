@@ -1,8 +1,11 @@
 ---
 title: "Lifeline Pro: New lower prices"
-description: "From now on, existing and new subscribers will pay less and get Lifeline Pro at the new prices listed in this article."
+description: "The lower Lifeline Pro prices of February 2023, with an overview of free and Pro features and a pricing FAQ."
 pubDate: 2023-02-07
 sourceName: "Saent"
+topics: [lifeline]
+kind: announcement
+minor: true
 tags: ["saent"]
 ---
 

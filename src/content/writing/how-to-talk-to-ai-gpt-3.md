@@ -3,6 +3,9 @@ title: "How to talk to an AI and get the results you want (Part 1)"
 description: "Learn how to use OpenAI’s GPT-3 to make you more productive and creative (with free templates and examples to get you started)."
 pubDate: 2023-01-28
 sourceName: "Saent"
+topics: [ai]
+kind: how-to
+minor: true
 tags: ["saent"]
 ---
 

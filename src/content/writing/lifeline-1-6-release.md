@@ -1,8 +1,11 @@
 ---
 title: "Lifeline 1.6 now available: Sleek new interface awaits you! 😋"
-description: "Discover the sleek, modern design of Lifeline 1.6, with an enhanced interface for easier navigation."
+description: "Lifeline 1.6 brings a cleaner interface with fewer pop-ups, plus a look at the improved session auto-launcher planned next."
 pubDate: 2023-04-04
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 

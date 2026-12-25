@@ -1,8 +1,10 @@
 ---
 title: "Are you asking yourself these seven questions when planning your day?"
-description: "Your day starts. A blank sheet, full of opportunity. What will it bring? What wonderful work will you get done? Then, on the way to work, you check your email on your mobile and, before you’ve started, your blank sheet of a day crumples."
+description: "Seven questions that help you decide what deserves your day before other people’s emergencies decide for you."
 pubDate: 2016-08-25
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent","planning-prioritizing-saying-no"]
 ---
 

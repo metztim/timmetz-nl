@@ -1,9 +1,11 @@
 ---
 # Source: We Eat Robots post 19, https://www.weeatrobots.com/p/mastering-ai-prompting-shu-ha-ri-framework, published 2024-04-21
 title: "The Truth About AI Prompt Templates: How Much Do They Really Matter?"
-description: "Transcend template use with the Shu Ha Ri framework."
+description: "Prompt templates matter less than the model and the context you give it. Shu Ha Ri shows when to follow, adapt, or drop them."
 pubDate: 2024-04-21
 draft: false
+topics: [ai]
+kind: how-to
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 21 April 2024.

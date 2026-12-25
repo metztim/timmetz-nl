@@ -1,8 +1,10 @@
 ---
 title: "Ready for your break? Crafting a vacation email message"
-description: "It’s that time of the year again: summer has officially started, so hopefully you’re one of the lucky ones who gets to enjoy a few weeks of vacation! But… I can already feel your dread for that inbox upon return."
+description: "Three steps to a calmer inbox after your vacation: filters before you go, a smart auto-reply, and a cleanup when you return."
 pubDate: 2016-07-17
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent","communication-email-management-productivity-tricks"]
 ---
 

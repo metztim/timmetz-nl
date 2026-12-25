@@ -1,9 +1,12 @@
 ---
 title: "The Mystery Called Hardware Manufacturing"
-description: "What does it really mean to have gone “into production?” Let’s pull back the curtain and look at how hardware devices are actually made."
+description: "I thought 250 Saent buttons a week would roll off a conveyor belt. Here is how hardware is really made, mostly by hand."
 pubDate: 2016-05-24
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/the-mystery-called-hardware-manufacturing-d9687efb329b"
+topics: [startup, technology]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

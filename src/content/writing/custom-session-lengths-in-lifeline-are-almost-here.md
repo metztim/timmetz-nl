@@ -1,8 +1,11 @@
 ---
 title: "Custom session lengths in Lifeline are here"
-description: "With our app Lifeline, you can work in 25-minute sessions based on the Pomodoro Technique. Unlike many other Pomodoro timer apps, ours provides flexibility, as you don’t have to stop after completing a 25-minute cycle."
+description: "A preview of custom session lengths in Lifeline, with use cases and a way to try them early."
 pubDate: 2021-01-05
 sourceName: "Saent"
+topics: [lifeline, focus]
+kind: announcement
+minor: true
 tags: ["saent","lifeline-pomodoro-technique-product"]
 ---
 

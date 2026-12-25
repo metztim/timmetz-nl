@@ -1,9 +1,11 @@
 ---
 title: "A Year in Books; My Full 2016 Reading List"
-description: "December 2016 was very straightforward when it came to my reading: every free minute I had went into reading the four book series The Years…"
+description: "The 57 books I picked up in 2016, ranked, with a longer look at my favorite: Robert Caro’s The Years of Lyndon Johnson."
 pubDate: 2017-01-07
 sourceName: "Medium"
 mediumUrl: "https://medium.com/just-finished/a-year-in-books-my-full-2016-reading-list-67d9d309983d"
+topics: [books]
+kind: roundup
 tags: ["medium"]
 ---
 

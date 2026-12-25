@@ -3,6 +3,8 @@ title: "A productivity checklist to manage your daily work (includes template)"
 description: "A productivity checklist helps plan your day, so you don't forget about routine but essential activities. This post includes a free template and video explainer."
 pubDate: 2017-03-30
 sourceName: "Saent"
+topics: [focus]
+kind: how-to
 tags: ["saent"]
 mediumUrl: "https://medium.com/@timmetz/checklists-for-your-daily-routine-productivity-tip-61bccc318d3e"
 ---

@@ -1,8 +1,12 @@
 ---
 title: "Technical update: Fix for login issue on Windows (beta release)"
-description: "If you’re experiencing issues logging in to the Saent desktop app on Windows, you can download the below update."
+description: "A May 2018 beta fix for Windows users who could not log in to the Saent desktop app."
 pubDate: 2018-05-19
 sourceName: "Saent"
+topics: [lifeline]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["saent"]
 ---
 

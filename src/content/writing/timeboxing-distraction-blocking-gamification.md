@@ -3,6 +3,8 @@ title: "2014: Timeboxing + distraction blocking + gamification"
 description: "People can't focus and have poor work habits. My solution? An app based on the simplest and strongest productivity hacks I knew of."
 pubDate: 2022-05-03
 sourceName: "Saent"
+topics: [startup, focus]
+kind: essay
 tags: ["saent"]
 ---
 

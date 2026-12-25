@@ -1,9 +1,12 @@
 ---
 title: "A Year of Saent; Reads for the Holidays"
-description: "Hi there!"
+description: "A holiday reading list from 2015: Saent posts, articles from around the web, and three books."
 pubDate: 2015-12-22
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/a-year-of-saent-reads-for-the-holidays-cb289e6c535c"
+topics: [books, focus]
+kind: roundup
+minor: true
 tags: ["medium", "saent"]
 ---
 

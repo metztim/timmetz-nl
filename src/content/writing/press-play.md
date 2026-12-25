@@ -1,8 +1,10 @@
 ---
 title: "Press Play"
-description: "Final diary, back in Amsterdam: reverse culture shock."
+description: "Back in Amsterdam after six months in Kenya, I struggle with reverse culture shock and a longing for matatus."
 pubDate: 2006-06-21
 sourceName: "Inside Africa"
+topics: [travel, life]
+kind: travel-diary
 tags: ["inside-africa", "africa", "travel"]
 ---
 

@@ -1,9 +1,12 @@
 ---
 title: "Reinventing Philosophy"
-description: "Can we invent a new philosophy based not just on books, but on modern tools like software, online courses, and even hardware?"
+description: "Could a new philosophy come with software, courses, and hardware as well as books?"
 pubDate: 2018-05-29
 sourceName: "Medium"
 mediumUrl: "https://medium.com/ten-minute-blog/reinventing-philosophy-44dd57740e75"
+topics: [life, technology]
+kind: essay
+minor: true
 tags: ["medium"]
 ---
 

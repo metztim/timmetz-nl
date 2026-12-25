@@ -4,6 +4,8 @@ description: "It’s time to start scrutinising the Godlike powers emerging in t
 pubDate: 2014-11-24
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/eed1b878a0ae"
+topics: [technology, ai]
+kind: essay
 tags: ["medium"]
 ---
 

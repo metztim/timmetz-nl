@@ -4,6 +4,8 @@ description: "Become less reliant on external factors to improve your habits and
 pubDate: 2017-03-30
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/use-self-reliance-to-stick-to-your-habits-4be4ad7b2a4"
+topics: [focus, life]
+kind: essay
 tags: ["medium"]
 ---
 

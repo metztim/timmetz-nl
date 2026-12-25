@@ -1,9 +1,11 @@
 ---
 # Source: We Eat Robots post 5, https://www.weeatrobots.com/p/amplify-ai-results-with-context-and-references, published 2023-03-30
 title: "Amplify AI results: The Power of Context and References"
-description: "How to fill knowledge gaps and benefit from a reference library."
+description: "Two habits for better AI results: ask the model which qualities your output needs, and build a library of references."
 pubDate: 2023-03-30
 draft: false
+topics: [ai, content]
+kind: newsletter
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 30 March 2023.
@@ -69,7 +71,7 @@ You: "Write an engaging introduction for a 1,000-word article about urban garden
 
 You can apply this approach to any deliverable, task, or skill you want to use AI for.
 
-![ChatGPT replying that context, references, and clear expectations in prompts generally lead to better results](/images/we-eat-robots/amplify-ai-results-with-context-and-references/6ca8f031-dcca-4d1b-9c1c-aafb46b1de81_1462x708.jpg)
+![ChatGPT replying that context, references, and clear expectations in prompts generally lead to better results](/images/we-eat-robots/amplify-ai-results-with-context-and-references/6ca8f031-dcca-4d1b-9c1c-aafb46b1de81_1462x708.webp)
 
 *Just making sure… 😊*
 

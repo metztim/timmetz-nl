@@ -1,9 +1,11 @@
 ---
 title: "Uncredible Achievements"
-description: "Let’s start with everything I have not yet achieved, so you can judge for yourself how uncredible I am."
+description: "Instead of listing my credentials, I introduce myself with everything I have not achieved."
 pubDate: 2014-10-08
 sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/6689e64e13dc"
+topics: [life]
+kind: essay
 tags: ["medium"]
 ---
 

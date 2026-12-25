@@ -4,6 +4,9 @@ description: "I lost my job. Got fired along with 90% of the company, which, in 
 pubDate: 2015-03-02
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-1-ready-or-not-53e426e07c0a"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

@@ -1,8 +1,10 @@
 ---
 title: "The Virtuous Circle of Saent"
-description: "Most productivity and time-management methodologies help us deal with information overload. How to organize data, which tasks to prioritize, what to work on next, projects to delegate to others, and so on."
+description: "The four steps behind Saent for a calmer, more productive day: spend time well, focus, recharge, and reward yourself."
 pubDate: 2019-04-28
 sourceName: "Saent"
+topics: [focus, lifeline]
+kind: how-to
 tags: ["saent","habits-pomodoro-technique-thinking-timeboxing-work-rhythm"]
 ---
 

@@ -1,8 +1,12 @@
 ---
 title: "Technical update: Saent desktop software server error"
-description: "Some users are experiencing a server error when trying to login to the Saent desktop software. It’s caused by an expired and invalid SSL certificate which we’ve been unable to restore over the past weeks."
+description: "A May 2018 status update on the expired SSL certificate that kept some users from logging in to the Saent desktop software."
 pubDate: 2018-05-07
 sourceName: "Saent"
+topics: [lifeline]
+kind: announcement
+saentEnded: true
+minor: true
 tags: ["saent"]
 ---
 

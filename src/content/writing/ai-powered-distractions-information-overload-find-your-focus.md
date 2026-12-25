@@ -1,8 +1,10 @@
 ---
 title: "The rise of AI and the fall of focus"
-description: "How to survive in a world where content creation costs nothing and artificial intelligence personalizes all that information so it's irresistible?"
+description: "AI is doing to content creation what the internet did to distribution. What I expect that to do to our focus, and three ways to cope."
 pubDate: 2023-03-07
 sourceName: "Saent"
+topics: [ai, focus]
+kind: essay
 tags: ["saent"]
 ---
 

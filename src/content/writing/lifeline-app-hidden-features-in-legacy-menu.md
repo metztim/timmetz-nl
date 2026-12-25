@@ -1,8 +1,11 @@
 ---
 title: "Discover hidden Lifeline features in the Legacy menu 🗝️"
-description: "Unlock hidden productivity tools: Turn on session star ratings and Lifeline's points system."
+description: "How to turn on two hidden features in Lifeline: star ratings for your sessions and the productivity points system."
 pubDate: 2024-08-06
 sourceName: "Saent"
+topics: [lifeline]
+kind: how-to
+minor: true
 tags: ["saent"]
 ---
 

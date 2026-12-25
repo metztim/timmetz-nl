@@ -1,9 +1,12 @@
 ---
 title: "16 Mantras For Startups to Live (or Die) By"
-description: "While you should not blindly follow advice in the form of clichés, quotations exist for a reason. Here are sixteen that apply to startups."
+description: "Sixteen quotations that guided me through a year of building Saent, and what each one means for running a startup."
 pubDate: 2015-12-08
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/16-mantras-for-startups-to-live-or-die-by-d70b1789ccf7"
+topics: [startup, life]
+kind: roundup
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

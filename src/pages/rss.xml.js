@@ -1,22 +1,17 @@
 import rss from '@astrojs/rss';
-import { getCollection } from 'astro:content';
+import { allWriting, hrefOf, summaryOf } from '../lib/writing';
 
-export async function GET(context) {
-  const writing = (await getCollection('writing', ({ data }) => !data.draft)).sort(
-    (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
-  );
-
+export function GET(context) {
   return rss({
-    title: 'Tim Metz: Writing',
-    description:
-      'Writing by Tim Metz on productivity, AI, and building software.',
+    title: 'Tim Metz',
+    description: 'Writing by Tim Metz about AI, focus, and building things.',
     site: context.site,
-    items: writing.map(entry => ({
-      title: entry.data.title,
-      pubDate: entry.data.pubDate,
-      description: entry.data.description ?? entry.data.excerpt ?? '',
-      // Pointer entries link to their canonical external home; hosted entries link here.
-      link: entry.data.originalUrl ?? `/writing/${entry.id}/`,
+    items: allWriting.filter(post => !post.data.minor).map(post => ({
+      title: post.data.title,
+      pubDate: post.data.pubDate,
+      description: summaryOf(post),
+      link: hrefOf(post),
+      categories: post.data.topics,
     })),
     customData: '<language>en</language>',
   });

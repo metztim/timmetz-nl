@@ -4,6 +4,9 @@ description: "A year in review at our startup Saent."
 pubDate: 2016-12-31
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/2016-the-good-the-bad-and-the-ugly-4fe1bf4af909"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

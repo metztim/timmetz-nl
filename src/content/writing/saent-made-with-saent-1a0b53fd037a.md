@@ -1,9 +1,12 @@
 ---
 title: "Saent, Made With Saent"
-description: "What have been the essential ingredients for building our startup and product?"
+description: "What it took to build our startup and product in 13 months: people, tools, money, luck, patience, and focus."
 pubDate: 2016-04-01
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/saent-made-with-saent-1a0b53fd037a"
+topics: [startup, focus]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

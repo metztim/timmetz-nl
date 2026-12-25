@@ -3,6 +3,9 @@ title: "Eat less internet with digital fasting"
 description: "With digital fasting, you disconnect from the internet or particular sites and apps for stretches of time. This article explores fast types and how to plan for one."
 pubDate: 2022-06-02
 sourceName: "Saent"
+topics: [focus, technology]
+kind: how-to
+saentEnded: true
 tags: ["saent"]
 ---
 

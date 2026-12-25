@@ -1,9 +1,12 @@
 ---
 title: "En Route to Saenthood: #3 Is The Struggle Real?"
-description: "The Struggle is about the tough shit you face when you’re in charge of a company. How bad is that, really?"
+description: "Running a company is hard, but the entrepreneur’s struggle is a privileged one."
 pubDate: 2015-03-09
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-3-is-the-struggle-real-966bbe8574e8"
+topics: [startup]
+kind: essay
+saentEnded: true
 tags: ["medium", "saent"]
 ---
 

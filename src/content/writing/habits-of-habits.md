@@ -1,8 +1,10 @@
 ---
 title: "Understanding Your Inner Autopilot: Do You Know These 4 Common Habits of Habits?"
-description: "Have you ever seen someone show up in the most professional snowboarding gear on the planet, on his first lesson? Had an intern who insists he needs a MacBook Pro to properly write his graduation report?"
+description: "Four traits that good and bad habits share, and what James Clear, Leo Babauta, and others advise for changing them."
 pubDate: 2015-01-02
 sourceName: "Saent"
+topics: [focus]
+kind: essay
 tags: ["saent","change-habits-self-improvement-tricks"]
 mediumUrl: "https://medium.com/@timmetz/understanding-your-inner-autopilot-do-you-know-these-4-common-habits-of-habits-df703a4aa77c"
 ---

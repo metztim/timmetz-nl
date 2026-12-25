@@ -1,8 +1,10 @@
 ---
 title: "Got Style?"
-description: "Diary from Ruiru, Kenya, on money and perspective."
+description: "What 275 pounds a day would buy in Kenya, and why the rich and powerful lose their sense of proportion."
 pubDate: 2006-04-23
 sourceName: "Inside Africa"
+topics: [travel, life]
+kind: travel-diary
 tags: ["inside-africa", "africa", "travel"]
 ---
 

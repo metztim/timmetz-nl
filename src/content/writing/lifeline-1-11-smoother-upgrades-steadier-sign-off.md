@@ -3,10 +3,13 @@ title: "Lifeline 1.11: Smoother upgrades and a steadier Sign Off"
 description: "If you own Lifeline Pro but the app forgot, this update gets your access back. Plus a quieter Sign Off around meetings, a new help center, and a round of fixes."
 pubDate: 2026-06-26
 sourceName: "Saent"
+topics: [lifeline]
+kind: release-notes
+minor: true
 tags: ["saent"]
 ---
 
-Lifeline 1.11 is live in [the App Store](https://apps.apple.com/app/saent-lifeline/id1492352560). This release is about reliability: making sure the app remembers what you own and stays out of your way while you work.
+Lifeline 1.11 is live in [the App Store](https://apps.apple.com/app/id1526186940). This release is about reliability: making sure the app remembers what you own and stays out of your way while you work.
 
 ## Get your Pro access back
 
@@ -36,7 +39,7 @@ A few more improvements in this release:
 
 ## How to update
 
-Lifeline 1.11 is a free update. Update from the Mac App Store, or grab a fresh copy at [the App Store listing](https://apps.apple.com/app/saent-lifeline/id1492352560).
+Lifeline 1.11 is a free update. Update from the Mac App Store, or grab a fresh copy at [the App Store listing](https://apps.apple.com/app/id1526186940).
 
 We would love to hear how this release runs for you. Send [an email](mailto:support@saent.com) or find us on [LinkedIn](https://www.linkedin.com/company/saent), and let us know your thoughts, ideas, or any questions.
 
