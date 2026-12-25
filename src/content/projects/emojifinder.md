@@ -5,6 +5,7 @@ status: active
 role: "Maintainer"
 startDate: 2026-09-18
 url: "https://github.com/metztim/EmojiFinder/releases/latest"
+urlLabel: "Download for Mac"
 repo: "https://github.com/metztim/EmojiFinder"
 tags: ["macos", "tools", "open-source"]
 sortOrder: 9

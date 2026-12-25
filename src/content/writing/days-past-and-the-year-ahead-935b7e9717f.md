@@ -6,7 +6,6 @@ sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/days-past-and-the-year-ahead-935b7e9717f"
 topics: [life, startup]
 kind: essay
-minor: true
 tags: ["medium"]
 ---
 

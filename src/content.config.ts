@@ -101,6 +101,8 @@ const media = defineCollection({
     publication: z.string(),
     description: z.string().optional(),
     youtubeId: z.string().optional(),
+    // Language of the page itself, when it isn't English.
+    lang: z.string().optional(),
   }),
 });
 

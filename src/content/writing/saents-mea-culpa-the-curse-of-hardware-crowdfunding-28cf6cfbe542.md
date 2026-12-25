@@ -12,7 +12,7 @@ tags: ["medium", "saent"]
 
 A wise man once told me to always get the bad news out of the way immediately, so here it goes: *we’ve just announced a second delay in the delivery of our* [*crowdfunded hardware product*](http://saent.com/) *to our Indiegogo backers*.
 
-<iframe src="https://www.youtube.com/embed/Cc2sbgyr1Xg" title="Video message to Saent’s Indiegogo backers" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
+*This video is no longer available.*
 
 It goes without saying I’m truly sorry for this, but *words are wind*, and contrary to popular belief, “saying” sorry in a blog post or an impersonal video isn’t all that hard. Even though I mean it, it doesn’t amount to much and it certainly doesn’t bring those people who’ve entrusted us with their money their product any sooner.
 

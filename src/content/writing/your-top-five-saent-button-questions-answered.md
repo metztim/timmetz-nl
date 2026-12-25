@@ -3,7 +3,7 @@ title: "Your top five Saent Button questions answered"
 description: "The Saent button is sold out, no new production is planned, and its old software no longer works. Here is why."
 pubDate: 2020-10-08
 sourceName: "Saent"
-topics: [startup, lifeline]
+topics: [lifeline, startup]
 kind: announcement
 minor: true
 tags: ["saent","button-product"]

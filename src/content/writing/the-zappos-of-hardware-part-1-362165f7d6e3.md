@@ -4,7 +4,7 @@ description: "Companies such as Buffer and Zappos run without traditional manage
 pubDate: 2015-06-07
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/en-route-to-saenthood-362165f7d6e3"
-topics: [teams, startup]
+topics: [startup, teams]
 kind: essay
 saentEnded: true
 tags: ["medium", "saent"]

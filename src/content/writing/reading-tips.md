@@ -3,7 +3,7 @@ title: "How to read more, today"
 description: "How to read more by tying it to things you already do each day and by training your focus."
 pubDate: 2017-01-23
 sourceName: "Saent"
-topics: [books, focus]
+topics: [focus, books]
 kind: how-to
 tags: ["saent","reading"]
 ---

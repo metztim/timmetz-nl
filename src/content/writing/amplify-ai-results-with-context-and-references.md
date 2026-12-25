@@ -5,7 +5,7 @@ description: "Two habits for better AI results: ask the model which qualities yo
 pubDate: 2023-03-30
 draft: false
 topics: [ai, content]
-kind: newsletter
+kind: how-to
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 30 March 2023.

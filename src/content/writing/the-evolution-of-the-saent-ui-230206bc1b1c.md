@@ -4,7 +4,7 @@ description: "How the Saent app went from a dashboard to a conversation to a thi
 pubDate: 2016-03-13
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/the-evolution-of-the-saent-ui-230206bc1b1c"
-topics: [startup, technology]
+topics: [technology, startup]
 kind: essay
 saentEnded: true
 tags: ["medium", "saent"]
@@ -38,7 +38,7 @@ Three main issues emerged from the tests we did with our conversational UI conce
 
 With these things in mind, Motel got to work. Here’s a detailed video walkthrough of what they’ve come up with…
 
-<iframe src="https://www.youtube.com/embed/FUpVBHbBXrc" title="Video walkthrough of the Saent interface design" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
+*This video is no longer available.*
 
 This walkthrough uses static screenshots created from the Illustrator files of the UI design elements Motel built. These designs are not yet active in the Saent app, but are being implemented now and will be in the version of the application we deliver with the device in mid-to-late April.
 

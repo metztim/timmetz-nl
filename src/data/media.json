@@ -1,1 +1,559 @@
-[]
+[
+  {
+    "id": "the-workflow-claude-code-style-guide",
+    "title": "The Claude Code Workflow that enforces your brand style guide",
+    "type": "press",
+    "date": "2026-04-02",
+    "url": "https://www.theworkflow.digital/p/claude-code-style-guide-animalz",
+    "publication": "The Workflow",
+    "description": "My Claude Code workflow for checking drafts against a brand style guide."
+  },
+  {
+    "id": "activecampaign-unslop-profile",
+    "title": "The Autonomous Marketer: How Tim Metz Creates High-Quality Internal Docs With the Help of His “Unslop” Command",
+    "type": "press",
+    "date": "2026-01-21",
+    "url": "https://web.archive.org/web/20260609150317/https://www.activecampaign.com/blog/avoiding-workslop-with-ai-animalz-metz",
+    "publication": "ActiveCampaign",
+    "description": "On the Claude command I use to edit internal documents written by AI."
+  },
+  {
+    "id": "the-atlantic-outsourcing-thinking",
+    "title": "The People Outsourcing Their Thinking to AI",
+    "type": "press",
+    "date": "2025-12",
+    "url": "https://www.theatlantic.com/technology/2025/12/people-outsourcing-their-thinking-ai/685093/",
+    "publication": "The Atlantic",
+    "description": "On people who lean on AI for everyday decisions, with me as one of the cases."
+  },
+  {
+    "id": "superpath-vibe-coding-workshop",
+    "title": "How Tim Metz Turned a Spreadsheet Into an SEO Forecasting Tool",
+    "type": "talk",
+    "date": "2025-04-03",
+    "url": "https://www.superpath.co/blog/how-tim-metz-turned-a-spreadsheet-into-an-seo-forecasting-tool",
+    "publication": "Superpath",
+    "description": "My session at the Vibe Coding for Content Marketers workshop, on a tool built with Claude and Cursor.",
+    "youtubeId": "FV_yMiPw984"
+  },
+  {
+    "id": "animalz-content-marketing-podcast",
+    "title": "The Animalz Content Marketing Podcast",
+    "type": "podcast",
+    "date": "2025-02-27",
+    "url": "https://podcasts.apple.com/us/podcast/the-animalz-content-marketing-podcast/id1436223574",
+    "publication": "Animalz",
+    "description": "Co-hosted with Animalz CEO Ty Magnin. Two seasons in 2025, on AI and enterprise content.",
+    "youtubeId": "wqzkZZf6v9Q"
+  },
+  {
+    "id": "selzy-tim-metz-interview",
+    "title": "Tim Metz (Animalz): Content Marketing Is on the Verge of the AI Revolution",
+    "type": "interview",
+    "date": "2024-11-14",
+    "url": "https://selzy.com/en/blog/tim-metz-interview/",
+    "publication": "Selzy",
+    "description": "Interview by Diana Kussainova about content marketing, AI tools, and my career."
+  },
+  {
+    "id": "lifeline-ai-data-analysis",
+    "title": "AI Queries for Lifeline Data Analysis",
+    "type": "video",
+    "date": "2024-09-26",
+    "url": "https://www.youtube.com/watch?v=uAnMcfGpGuk",
+    "publication": "Saent",
+    "description": "Four minutes on asking ChatGPT and Claude questions about your Lifeline data.",
+    "youtubeId": "uAnMcfGpGuk"
+  },
+  {
+    "id": "fit-nl-podcast-168",
+    "title": "Meer werkgeluk? Tips voor meer productiviteit en focus – Ondernemer en productiviteitsexpert Tim Metz",
+    "type": "podcast",
+    "date": "2023-08-25",
+    "url": "https://www.fit.nl/podcast/productiviteit-focus-werkgeluk-tim-metz",
+    "publication": "FIT.nl",
+    "description": "Podcast episode in Dutch about productivity, focus, and enjoying work.",
+    "lang": "nl"
+  },
+  {
+    "id": "lifeline-pro-features",
+    "title": "Lifeline Pro features",
+    "type": "video",
+    "date": "2023-06-05",
+    "url": "https://www.youtube.com/playlist?list=PL_qRK9nRKM_lJQ09W94fRSR3Ccz24ti7_",
+    "publication": "Saent",
+    "description": "Explainer videos for Lifeline’s Pro features.",
+    "youtubeId": "76erVon19L8"
+  },
+  {
+    "id": "chatgpt-prompt-templates",
+    "title": "How to use ChatGPT templates from 14 productivity-boosting AI prompts",
+    "type": "video",
+    "date": "2023-04-09",
+    "url": "https://www.youtube.com/watch?v=nPqpu_bGNh0",
+    "publication": "Saent",
+    "description": "Three-minute video that goes with the Saent article on AI prompts for productivity.",
+    "youtubeId": "nPqpu_bGNh0"
+  },
+  {
+    "id": "gpt-3-expert-generator",
+    "title": "How to use the Expert Generator template for OpenAI's GPT-3",
+    "type": "video",
+    "date": "2023-01-22",
+    "url": "https://www.youtube.com/watch?v=1v7XWYrQSdc",
+    "publication": "Saent",
+    "description": "Four-minute walkthrough of a prompt template that picks an expert to answer a question.",
+    "youtubeId": "1v7XWYrQSdc"
+  },
+  {
+    "id": "lifeline-pro-tips",
+    "title": "Lifeline pro tips",
+    "type": "video",
+    "date": "2022-10-02",
+    "url": "https://www.youtube.com/playlist?list=PL_qRK9nRKM_lvoyAfpOcBwTWOMfg44P1k",
+    "publication": "Saent",
+    "description": "Short videos on the features of the Lifeline focus timer.",
+    "youtubeId": "TUg0VVYmidM"
+  },
+  {
+    "id": "how-our-tools-shape-our-days",
+    "title": "How our tools shape our days",
+    "type": "video",
+    "date": "2022-07-16",
+    "url": "https://www.youtube.com/watch?v=sP8P5WyFWuQ",
+    "publication": "Saent",
+    "description": "Ten-minute video on how digital tools influence focus, stress, and work-life balance.",
+    "youtubeId": "sP8P5WyFWuQ"
+  },
+  {
+    "id": "saent-productivity-checklist",
+    "title": "A productivity checklist to manage your daily work (includes template and explanation)",
+    "type": "video",
+    "date": "2022-07-13",
+    "url": "https://www.youtube.com/watch?v=Zh6CZ8AUy-I",
+    "publication": "Saent",
+    "description": "Seven-minute video on planning the workday with a checklist.",
+    "youtubeId": "Zh6CZ8AUy-I"
+  },
+  {
+    "id": "saent-daily-metrics",
+    "title": "Improve your personal productivity by tracking daily metrics",
+    "type": "video",
+    "date": "2022-06-02",
+    "url": "https://www.youtube.com/watch?v=4A792XM2Ayg",
+    "publication": "Saent",
+    "description": "Five-minute video on a morning spreadsheet for tracking personal productivity.",
+    "youtubeId": "4A792XM2Ayg"
+  },
+  {
+    "id": "roam-research-note-taking",
+    "title": "Note-taking workflow example with Roam Research",
+    "type": "video",
+    "date": "2022-05-18",
+    "url": "https://www.youtube.com/watch?v=_WbsxmuXAcY",
+    "publication": "Tim Metz",
+    "description": "How my notes in Roam Research led me back to one specific quote.",
+    "youtubeId": "_WbsxmuXAcY"
+  },
+  {
+    "id": "find-your-focus-challenge",
+    "title": "Find Your Focus Challenge",
+    "type": "video",
+    "date": "2021-11-26",
+    "url": "https://www.youtube.com/playlist?list=PL_qRK9nRKM_mQ4DxzdPypdG2c-q8RVi8H",
+    "publication": "Saent",
+    "description": "Ten-day video course on focus, with an introduction and one video per day.",
+    "youtubeId": "Olq-TWh_dGk"
+  },
+  {
+    "id": "enabling-tomorrow",
+    "title": "Enabling Tomorrow",
+    "type": "podcast",
+    "date": "2020-05-21",
+    "url": "https://www.youtube.com/playlist?list=PL7hIFgvhicXTe_d9N1ACFYF4YzkSuvLkO",
+    "publication": "KaiOS Technologies",
+    "description": "Thirteen interviews with people who work on digital inclusion. I hosted the series.",
+    "youtubeId": "g6vQkHJg_ZY"
+  },
+  {
+    "id": "balancing-act-kaios-nigeria-survey",
+    "title": "Nigeria: New Kaios Survey Identifies Barriers to Mobile Money and Internet Use Among Younger Phone Users in Nigeria - Fine-Tuning the Pitch to Get Better Use",
+    "type": "interview",
+    "date": "2020-05-01",
+    "url": "https://allafrica.com/stories/202005040999.html",
+    "publication": "Balancing Act",
+    "description": "Russell Southwood talks to two coworkers and me about a KaiOS survey of young Nigerian phone users."
+  },
+  {
+    "id": "stuff-podcast-kaios",
+    "title": "Stuffed Ep 27: KaiOS can turn a feature phone into so much more",
+    "type": "podcast",
+    "date": "2019-10-14",
+    "url": "https://stuff.co.za/2019/10/14/stuffed-ep-27-kaios-can-turn-a-feature-phone-into-so-much-more/",
+    "publication": "Stuff South Africa",
+    "description": "Toby Shapshak and I talk about feature phones that can run selected smartphone apps."
+  },
+  {
+    "id": "nigeria-communications-week-kaios",
+    "title": "KaiOS Makes WhatsApp Affordable to all Nigerians",
+    "type": "press",
+    "date": "2019-07-25",
+    "url": "https://nigeriacommunicationsweek.com.ng/kaios-makes-whatsapp-affordable-to-all-nigerians",
+    "publication": "Nigeria Communications Week",
+    "description": "I speak to the News Agency of Nigeria in Lagos about KaiOS phones and the partnership with MTN."
+  },
+  {
+    "id": "mobile-360-africa-2019-panel",
+    "title": "Educate to Empower",
+    "type": "talk",
+    "date": "2019-07-16",
+    "url": "https://web.archive.org/web/20190718175707/https://www.gsma.com/mobilefordevelopment/blog/a-recap-of-mobile360-africa-from-kaios-technologies/",
+    "publication": "GSMA Mobile 360 Africa, Kigali",
+    "description": "Panel with Orange, Safaricom, Mara Phone Rwanda, Prepclass, BFA, and DialTel."
+  },
+  {
+    "id": "mobile-world-live-kaios-africa",
+    "title": "KaiOS sets sights on Africa as next growth market",
+    "type": "interview",
+    "date": "2019-07-10",
+    "url": "https://www.mobileworldlive.com/devices/kaios-sets-sights-on-africa-as-next-growth-market/",
+    "publication": "Mobile World Live",
+    "description": "Interview by Michael Carroll about KaiOS in Africa and its work with mobile operators."
+  },
+  {
+    "id": "mwc-shanghai-2019-4yfn",
+    "title": "How we’re Leveraging Fundraising for a Global Vision to Eliminate the Digital Divide",
+    "type": "talk",
+    "date": "2019-06-27",
+    "url": "https://web.archive.org/web/20191122060957/https://www.mwcshanghai.com/speaker/tim-metz/",
+    "publication": "MWC Shanghai, 4YFN stage",
+    "description": "My session on the 4YFN startup stage at MWC Shanghai."
+  },
+  {
+    "id": "the-citizen-kaios-africa",
+    "title": "KaiOS to bring more smart feature phones to Africa",
+    "type": "press",
+    "date": "2019-06-05",
+    "url": "https://web.archive.org/web/20250902190320/https://www.citizen.co.za/lifestyle/technology/kaios-to-bring-more-smart-feature-phones-to-africa/",
+    "publication": "The Citizen",
+    "description": "By Arthur Goldstuck, based on our interview at Mobile World Congress in Barcelona."
+  },
+  {
+    "id": "itweb-kaios-africa",
+    "title": "MWC: KaiOS to bring more 'smart feature phones' to Africa",
+    "type": "press",
+    "date": "2019-02-28",
+    "url": "https://www.itweb.co.za/article/mwc-kaios-to-bring-more-smart-feature-phones-to-africa/KzQenMj892PvZd2r",
+    "publication": "ITWeb",
+    "description": "By Paula Gilbert from Mobile World Congress in Barcelona, with quotes from me on KaiOS in Africa."
+  },
+  {
+    "id": "lifeline-macos-preview",
+    "title": "Saent Lifeline macOS preview video",
+    "type": "video",
+    "date": "2018-12-01",
+    "url": "https://www.youtube.com/watch?v=bJ_V9J_prpM",
+    "publication": "Saent",
+    "description": "One-minute preview of Lifeline, the macOS focus timer that grew out of Saent.",
+    "youtubeId": "bJ_V9J_prpM"
+  },
+  {
+    "id": "app-developer-magazine-kaios",
+    "title": "KaiOS talks smart feature phones and app developers",
+    "type": "interview",
+    "date": "2018-06-13",
+    "url": "https://appdevelopermagazine.com/kaios-talks-smart-feature-phones-and-app-developers/",
+    "publication": "App Developer Magazine",
+    "description": "Q&A by Richard Harris on feature phones and app developers."
+  },
+  {
+    "id": "saent-focus-like-a-pro",
+    "title": "Saent: Focus like a pro",
+    "type": "video",
+    "date": "2017-05-08",
+    "url": "https://www.youtube.com/watch?v=l3N-GKR2fxE",
+    "publication": "Saent",
+    "description": "One-minute product video for the Saent device and desktop app.",
+    "youtubeId": "l3N-GKR2fxE"
+  },
+  {
+    "id": "saent-box-kickstarter-draft",
+    "title": "The Saent Box - Kickstarter video (final draft)",
+    "type": "video",
+    "date": "2017-03-02",
+    "url": "https://www.youtube.com/watch?v=xHpxBcnkJkA",
+    "publication": "Saent",
+    "description": "Draft Kickstarter video for the Saent Box, shared to collect feedback.",
+    "youtubeId": "xHpxBcnkJkA"
+  },
+  {
+    "id": "laughing-squid-saent-button",
+    "title": "Saent, A Magic Button That Helps Boost Productivity by Blocking Digital and Physical Distractions",
+    "type": "press",
+    "date": "2017-02-20",
+    "url": "https://laughingsquid.com/saent-a-magic-button-that-helps-boost-productivity-by-blocking-digital-and-physical-distractions/",
+    "publication": "Laughing Squid",
+    "description": "Post by Justin Page on the Saent button and its app."
+  },
+  {
+    "id": "meet-saent-button",
+    "title": "Meet Saent. A magic button that blocks distractions.",
+    "type": "video",
+    "date": "2017-01-25",
+    "url": "https://www.youtube.com/watch?v=N2h6moWXWAA",
+    "publication": "Saent",
+    "description": "One-minute product video for the Saent button.",
+    "youtubeId": "N2h6moWXWAA"
+  },
+  {
+    "id": "beijing-vlog-2017",
+    "title": "Why Beijing? (vlog #1)",
+    "type": "video",
+    "date": "2017-01-07",
+    "url": "https://www.youtube.com/watch?v=5VJ71F53dCA",
+    "publication": "Tim Metz",
+    "description": "First of 25 short vlogs I recorded in Beijing between January and March 2017.",
+    "youtubeId": "5VJ71F53dCA"
+  },
+  {
+    "id": "productivity-killers",
+    "title": "Productivity killers campaign (2017)",
+    "type": "video",
+    "date": "2017",
+    "url": "https://www.youtube.com/playlist?list=PL_qRK9nRKM_k0jZZu_Bw8aMV1zxiZshBL",
+    "publication": "Saent",
+    "description": "Four half-minute clips on multitasking, social media, overwork, and office chit-chat.",
+    "youtubeId": "dENM5wrkJac"
+  },
+  {
+    "id": "ycis-beijing-startup-talk",
+    "title": "I Want to Be a Startup Entrepreneur",
+    "type": "talk",
+    "date": "2016-08-03",
+    "url": "https://www.ycis-bj.com/en/article/press/747-i-want-to-be-a-startup-entrepreneur-2",
+    "publication": "YCIS Beijing",
+    "description": "School news item on my talk to secondary students about starting a business."
+  },
+  {
+    "id": "saent-y-combinator-application",
+    "title": "Saent Y Combinator application video (take 16)",
+    "type": "video",
+    "date": "2016-05-31",
+    "url": "https://www.youtube.com/watch?v=2BiHyrXNdtw",
+    "publication": "Saent",
+    "description": "The 75-second video we made for our Y Combinator application.",
+    "youtubeId": "2BiHyrXNdtw"
+  },
+  {
+    "id": "emergent-leader-podcast-14",
+    "title": "Emergent Leader Podcast Episode 14: Interview with Tim Metz",
+    "type": "podcast",
+    "date": "2015-10-29",
+    "url": "https://web.archive.org/web/20160107071637/http://www.mikestpierre.com:80/blog/2015/10/29/emergent-leader-podcast-episode-14-interview-with-tim-metz",
+    "publication": "Emergent Leader Podcast",
+    "description": "Host Mike St. Pierre and I talk about Getting Things Done, focus, and Saent."
+  },
+  {
+    "id": "slashgear-saent-button",
+    "title": "Saent Smart Device Aims To Make You More Productive At The Office",
+    "type": "press",
+    "date": "2015-09-04",
+    "url": "https://www.slashgear.com/saent-smart-device-aims-to-make-you-more-productive-at-the-office-04401662/",
+    "publication": "SlashGear",
+    "description": "Short article on the Saent device while it was on Indiegogo."
+  },
+  {
+    "id": "new-atlas-saent-button",
+    "title": "Saent halts productivity distractions at the push of a button",
+    "type": "press",
+    "date": "2015-08-18",
+    "url": "https://newatlas.com/saent-productivity-device/38969/",
+    "publication": "New Atlas",
+    "description": "Article on the Saent controller and its companion app during the crowdfunding campaign."
+  },
+  {
+    "id": "quartz-saent-button",
+    "title": "This new product wants to make you work even harder—and give you points when you do",
+    "type": "press",
+    "date": "2015-08-04",
+    "url": "https://web.archive.org/web/20150806162944/http://qz.com:80/470306/this-new-product-wants-to-make-you-work-even-harder-and-give-you-points-when-you-do/",
+    "publication": "Quartz",
+    "description": "By Thu-Huong Ha, on Saent’s focus sessions and points system."
+  },
+  {
+    "id": "citylab-saent-button",
+    "title": "A New Device Puts Your Distractions on Pause",
+    "type": "press",
+    "date": "2015-07-30",
+    "url": "https://web.archive.org/web/20150731200511/http://www.citylab.com/navigator/2015/07/mute-your-distractions/399989/",
+    "publication": "CityLab",
+    "description": "Article on how Saent blocks preselected apps and sites and adapts to a user's work patterns."
+  },
+  {
+    "id": "tech-times-saent-button",
+    "title": "Saent's Real-Life Mute Button Promises To Block Out Distractions",
+    "type": "press",
+    "date": "2015-07-30",
+    "url": "https://www.techtimes.com/articles/73255/20150730/saents-real-life-mute-button-promises-block-out-distractions.htm",
+    "publication": "Tech Times",
+    "description": "Article on Saent's Bluetooth button as a distraction blocker and input device."
+  },
+  {
+    "id": "profhacker-saent",
+    "title": "Defend Against Disruption and Distraction",
+    "type": "press",
+    "date": "2015-07-30",
+    "url": "https://web.archive.org/web/20150801041209/http://chronicle.com:80/blogs/profhacker/defend-against-disruption-and-distraction/60629",
+    "publication": "The Chronicle of Higher Education (ProfHacker)",
+    "description": "Blog post on distraction that covers Saent and my interview on the Productivityist Podcast."
+  },
+  {
+    "id": "fast-company-saent-button",
+    "title": "This Big White Button Mutes Your Life So You Can Get Work Done",
+    "type": "press",
+    "date": "2015-07-29",
+    "url": "https://web.archive.org/web/20180730213618/https://www.fastcompany.com/3049129/this-big-white-button-mutes-your-life-so-you-can-get-work-done",
+    "publication": "Fast Company",
+    "description": "Article by Mark Wilson on the Saent button and its timed work sessions."
+  },
+  {
+    "id": "ubergizmo-saent-button",
+    "title": "This Big White Button Helps Keep You Focused On Work",
+    "type": "press",
+    "date": "2015-07-29",
+    "url": "https://www.ubergizmo.com/2015/07/saent-button-focus-on-work/",
+    "publication": "Ubergizmo",
+    "description": "Short article on how the Saent button starts sessions of 30, 50, or 90 minutes."
+  },
+  {
+    "id": "deep-house-amsterdam-saent",
+    "title": "Saent is the Magic Button To Eliminate (Online) Distractions",
+    "type": "press",
+    "date": "2015-07-27",
+    "url": "https://web.archive.org/web/20180110144700/http://www.deephouseamsterdam.com/saent-is-the-magic-button-to-eliminate-online-distractions/",
+    "publication": "Deep House Amsterdam",
+    "description": "What Saent could do for music producers."
+  },
+  {
+    "id": "dj-mag-saent-interview",
+    "title": "This Button Could Help You Finish Your Tracks",
+    "type": "interview",
+    "date": "2015-07-24",
+    "url": "https://web.archive.org/web/20150917071321/http://djmag.com:80/content/button-could-help-you-finish-your-tracks",
+    "publication": "DJ Mag",
+    "description": "Q&A by Charlie Small about using Saent in the music studio."
+  },
+  {
+    "id": "productivityist-podcast-saent",
+    "title": "Defending Against Distractions with Tim Metz",
+    "type": "podcast",
+    "date": "2015-07-14",
+    "url": "https://aproductiveconversation.transistor.fm/s1/47",
+    "publication": "The Productivityist Podcast",
+    "description": "Host Mike Vardy and I talk about distractions and the Saent device."
+  },
+  {
+    "id": "newsweek-japan-saent-button",
+    "title": "仕事に集中できない97％のネットユーザーのための「監禁」デバイス",
+    "type": "press",
+    "date": "2015-07-09",
+    "url": "https://www.newsweekjapan.jp/articles/-/846",
+    "publication": "Newsweek Japan",
+    "description": "Japanese edition of the Newsweek article on the Saent button.",
+    "lang": "ja"
+  },
+  {
+    "id": "newsweek-saent-button",
+    "title": "Anti-distraction button seeks to increase productivity online",
+    "type": "press",
+    "date": "2015-07-08",
+    "url": "https://www.newsweek.com/anti-distraction-button-seeks-increase-productivity-online-329971",
+    "publication": "Newsweek",
+    "description": "On the Saent button, and why a physical cue helps people stay focused."
+  },
+  {
+    "id": "mashable-saent-button",
+    "title": "Productivity startup aims to make the Internet less distracting",
+    "type": "press",
+    "date": "2015-07-08",
+    "url": "https://mashable.com/archive/saent-button",
+    "publication": "Mashable",
+    "description": "On the Saent button and app at the start of the Indiegogo campaign."
+  },
+  {
+    "id": "thrillist-saent-button",
+    "title": "This Tiny Button Makes It So Much Easier To Focus On Your Work",
+    "type": "press",
+    "date": "2015-07-08",
+    "url": "https://www.thrillist.com/tech/saent-work-productivity-device-on-indiegogo",
+    "publication": "Thrillist",
+    "description": "Article by Brett Williams on the Saent button, first published on sister site Supercompressor."
+  },
+  {
+    "id": "techbloke-podcast-saent",
+    "title": "Interview with Tim Metz, founder of Saent",
+    "type": "podcast",
+    "date": "2015-07-07",
+    "url": "https://soundcloud.com/techbloke/s01e00",
+    "publication": "TechBloke",
+    "description": "The idea for Saent and the plan to raise $100,000 on Indiegogo."
+  },
+  {
+    "id": "saent-crowdfunding-video",
+    "title": "Saent: Be Less Distracted (crowdfunding video)",
+    "type": "video",
+    "date": "2015-07-04",
+    "url": "https://www.youtube.com/watch?v=wOgA2yK61iE",
+    "publication": "Saent",
+    "description": "Campaign video for Saent's 2015 crowdfunding on Indiegogo.",
+    "youtubeId": "wOgA2yK61iE"
+  },
+  {
+    "id": "pajamas-remote-work-interview",
+    "title": "Remote work interview: Tim Metz, Saent",
+    "type": "interview",
+    "date": "2015-04-20",
+    "url": "https://pajamas.io/tim-metz-saent/",
+    "publication": "Pajamas",
+    "description": "On remote work and building Saent as a distributed team."
+  },
+  {
+    "id": "ibz-gems-promo",
+    "title": "IBZGEMS promo",
+    "type": "video",
+    "date": "2012-07-12",
+    "url": "https://www.youtube.com/watch?v=92jn1vpaw_4",
+    "publication": "Tim Metz",
+    "description": "Half-minute commercial for a sub-brand of DanceTrippin.",
+    "youtubeId": "92jn1vpaw_4"
+  },
+  {
+    "id": "dancetrippin-company-presentation",
+    "title": "DanceTrippin company presentation",
+    "type": "video",
+    "date": "2012-05-31",
+    "url": "https://www.youtube.com/watch?v=zfwxy0wukrg",
+    "publication": "Tim Metz",
+    "description": "Three-minute presentation of the dance music TV company I ran at the time.",
+    "youtubeId": "zfwxy0wukrg"
+  },
+  {
+    "id": "dutch-bloggies-2007-best-video-blog",
+    "title": "Dutch Bloggies 2007: best video blog",
+    "type": "award",
+    "date": "2007-03-21",
+    "url": "https://www.bright.nl/nieuws/1116643/bloggies-07-winnaars.html",
+    "publication": "Bright",
+    "description": "Best video blog, for the youth site Spunk. I set up its daily show, As the World Spunks, at Sherpa Media."
+  },
+  {
+    "id": "inside-africa-series",
+    "title": "Inside Africa (2005/2006)",
+    "type": "video",
+    "date": "2005-12-14",
+    "url": "https://www.youtube.com/playlist?list=PLN9TVuSMdCoywkaTSg4wATmZ-zQN5Vp4B",
+    "publication": "Tim Metz",
+    "description": "Nine-part online documentary I shot and edited in Kenya, with the NGO Out of Afrika.",
+    "youtubeId": "csVTE0Lrk0Y"
+  }
+]

@@ -5,6 +5,7 @@ pubDate: 2020-01-11
 sourceName: "Saent"
 topics: [lifeline, focus]
 kind: how-to
+minor: true
 tags: ["saent","breaks-how-to-lifeline-pomodoro-technique-timeboxing-tools"]
 ---
 

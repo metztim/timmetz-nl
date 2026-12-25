@@ -1,40 +1,51 @@
-/** The pieces shown first on the home page and at the top of Writing, in display order. */
-export const selected: { id: string; line?: string }[] = [
-  { id: '2016-the-good-the-bad-and-the-ugly-4fe1bf4af909' },
-  { id: 'democracy-in-china-beijing-subway-to-be-completed-in-3015-a7aa287b33b6' },
-  { id: 'en-route-to-saenthood-4-the-damn-name-fb4ec3871fb0' },
-  { id: 'en-route-to-saenthood-9-the-money-42a2a9e8f2a3' },
-  { id: 'how-to-stay-focused' },
-  { id: 'jevons-paradox-in-knowledge-work' },
-  { id: 'kaios-helps-carriers-transform-business-models' },
-  { id: 'pomodoro-technique' },
-  { id: 'saents-mea-culpa-the-curse-of-hardware-crowdfunding-28cf6cfbe542' },
-  { id: 'self-management-under-pressure-c78c79c029ea' },
-  { id: 'the-adventures-of-idiot' },
-  { id: 'warning-not-drinking-alcohol-is-a-bad-habit-fe1a52e75da8' },
-  { id: 'you-say-yes-i-say-no' },
-  { id: 'blinkist-and-the-rise-of-service-as-a-software-ca4a663160ed' },
-  { id: 'breaks-before-meetings-trick' },
-  { id: 'consistency' },
-  { id: 'how-we-plan-to-put-a-librarian-to-work-at-our-tech-startup-e06fbc5fab3a' },
-  { id: 'productive-in-the-real-world' },
-  { id: 'tired-of-making-dents-in-the-universe-c1ae84e7c06' },
-  { id: 'twilight' },
-  { id: 'what-were-learning-during-our-crowdfunding-campaign-9cbe261073b9' },
-  { id: '34-mistakes-we-made-during-our-crowdfunding-campaign-8fdf877015d1' },
-  { id: 'learning-hard-way-e2-80-8amanagement' },
-  { id: 'social-larping-substance-over-speed' },
-  { id: 'the-mystery-called-hardware-manufacturing-d9687efb329b' },
-  { id: 'to-saent-com-or-not-to-saent-com-ef4af7380b20' },
-  { id: 'who-controls-the-owner-of-the-matrix-eed1b878a0ae' },
-  { id: 'why-were-redoing-the-saent-software-interface-ui-f9d089e99ce6' },
-  { id: 'yesterbox' },
-  { id: 'en-route-to-saenthood-14-a-big-mistake-5f12cce0c32f' },
-  { id: 'evolution-of-a-pitch-deck-80a633c77a5' },
-  { id: 'how-to-make-good-presentation-slides' },
-  { id: 'it-is-the-idea-stupid-9259740ac78b' },
-  { id: 'losing-sight-of-the-shore-d831f7c9dbb1' },
-  { id: 'return-of-the-logo-1dc632ed6d56' },
-  { id: 'stay-human-the-future-of-saent-7cabee5cbee6' },
-  { id: 'were-planning-to-raise-100k-on-indiegogo-heres-our-entire-strategy-38ef0d197b74' },
+/** The best of the archive, in display order. The first six also go on the home page. */
+export const selected: { id: string; line: string }[] = [
+  {
+    id: 'ai-addiction',
+    line: 'AI wrote drafts I took credit for. I wrote this confession by hand, to find out whether I still could.',
+  },
+  {
+    id: '34-mistakes-we-made-during-our-crowdfunding-campaign-8fdf877015d1',
+    line: 'We asked for $100,000 on Indiegogo and had to halve the goal. I numbered everything we got wrong.',
+  },
+  {
+    id: 'the-adventures-of-idiot',
+    line: 'I had already been conned in Bangkok. Then a stranger in Nairobi talked me out of 4,800 shillings.',
+  },
+  {
+    id: 'social-larping-substance-over-speed',
+    line: 'Why I answer messages days late, and why you can stop replying just to keep a conversation going.',
+  },
+  {
+    id: 'learning-hard-way-e2-80-8amanagement',
+    line: 'A coach called me a waste bin manager and gave me one question to ask instead of answering.',
+  },
+  {
+    id: 'who-controls-the-owner-of-the-matrix-eed1b878a0ae',
+    line: 'In 2014 I asked who would keep an eye on the companies building AI smarter than us.',
+  },
+  {
+    id: 'the-mystery-called-hardware-manufacturing-d9687efb329b',
+    line: 'I expected a conveyor belt. As much as 80% of the work on our button turned out to be done by hand.',
+  },
+  {
+    id: 'how-to-make-good-presentation-slides',
+    line: 'The five steps I used at KaiOS, on decks that helped raise its $22M and $50M rounds.',
+  },
+  {
+    id: 'warning-not-drinking-alcohol-is-a-bad-habit-fe1a52e75da8',
+    line: 'I quit without ever having a drinking problem, and that turned out to be hard for others to accept.',
+  },
+  {
+    id: 'jevons-paradox-in-knowledge-work',
+    line: 'Better tools should have given us free time. An old idea about coal explains why they didn\'t.',
+  },
+  {
+    id: 'productive-in-the-real-world',
+    line: 'My startup ran out of money, so I took a job. That company grew from zero to 150 million users.',
+  },
+  {
+    id: 'what-only-you-can-tell-ai',
+    line: 'AI raises the floor for everyone. To rise above it you still have to be good at something.',
+  },
 ];

@@ -4,7 +4,7 @@ description: "A July 2015 Product Hunt offer: two Saent buttons with lifetime so
 pubDate: 2015-07-27
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/special-saent-offer-on-product-hunt-1f22fe685693"
-topics: [startup]
+topics: [lifeline, startup]
 kind: announcement
 saentEnded: true
 minor: true

@@ -5,9 +5,13 @@ status: active
 role: "Creator"
 startDate: 2026-12-06
 url: "https://momo-ink-island.vercel.app"
+urlLabel: "Play in the browser"
 tags: ["games", "education", "chinese"]
 featured: true
 sortOrder: 4
+image:
+  src: /images/projects/momos-ink-island.webp
+  alt: "A lesson card from the game, with the character 人 in a red writing grid"
 ---
 
 Momo's Ink Island (墨墨岛) is a game that teaches children who already speak Chinese at home to read and write it. I built it for heritage speakers growing up abroad, from about seven years old: fluent by ear, behind on paper.

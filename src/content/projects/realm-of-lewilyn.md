@@ -5,10 +5,14 @@ status: active
 role: "Creator"
 startDate: 2026-12-01
 url: "https://www.timmetz.nl/realm-of-lewilyn/"
+urlLabel: "Play in the browser"
 repo: "https://github.com/metztim/realm-of-lewilyn"
 tags: ["games", "strategy", "multiplayer"]
 featured: true
 sortOrder: 3
+image:
+  src: /images/projects/realm-of-lewilyn.webp
+  alt: "A walled town in The Realm of Lewilyn, painted from above, with the town’s people and stores beside it"
 ---
 
 The Realm of Lewilyn is a deep, turn-based strategy game for people with little time. You head a house in a fantasy realm, write a month of orders in one sitting, seal them, and read the report when the courier returns. On a server the courier rides twice a week, so the game fits around a job and a family, and nobody is rushed.

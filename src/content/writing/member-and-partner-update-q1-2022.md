@@ -3,7 +3,7 @@ title: "Member and partner update Q1 2022"
 description: "An update on Saent's progress and plans for our members and partners—Q1 2022."
 pubDate: 2022-02-26
 sourceName: "Saent"
-topics: [startup, lifeline]
+topics: [lifeline, startup]
 kind: newsletter
 saentEnded: true
 minor: true

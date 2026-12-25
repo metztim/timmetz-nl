@@ -13,7 +13,7 @@ In the video below, agile coach [Henrik Kniberg](https://www.scrumalliance.org/c
 
 I've never seen a more convincing and straightforward case for single-tasking. I'd love to [hear from you](https://twitter.com/timmetz) and will buy you a coffee if you still believe running many projects at once is effective after watching this video. 😄
 
-<iframe src="https://www.youtube.com/embed/Yqi9Gwt-OEA" title="Henrik Kniberg : Multiple WIP vs One Piece Flow Example" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
+*This video is no longer available.*
 
 ## Want to read more about multitasking and Work In Progress?
 

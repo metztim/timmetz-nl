@@ -4,7 +4,7 @@ description: "Review of the documentary \u201cMo & Me\u201d about photojournalis
 pubDate: 2006-05-26
 sourceName: "Inside Africa"
 topics: [travel]
-kind: essay
+kind: travel-diary
 tags: ["inside-africa", "africa", "film-review"]
 ---
 

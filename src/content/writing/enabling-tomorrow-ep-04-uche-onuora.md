@@ -7,6 +7,5 @@ originalUrl: "https://www.youtube.com/watch?v=JfQzN4pC5_k"
 sourceName: "KaiOS"
 topics: [digital-inclusion]
 kind: interview
-minor: true
 tags: ["enabling-tomorrow","digital-inclusion","emerging-markets"]
 ---

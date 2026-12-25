@@ -6,6 +6,7 @@ sourceName: "Medium"
 mediumUrl: "https://medium.com/@timmetz/6689e64e13dc"
 topics: [life]
 kind: essay
+minor: true
 tags: ["medium"]
 ---
 

@@ -4,7 +4,7 @@ description: "The email announcing the launch of our Indiegogo campaign for the 
 pubDate: 2015-07-07
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/are-you-ready-to-focus-and-be-less-distracted-with-saent-467708f2f51a"
-topics: [startup, lifeline]
+topics: [lifeline, startup]
 kind: announcement
 saentEnded: true
 minor: true

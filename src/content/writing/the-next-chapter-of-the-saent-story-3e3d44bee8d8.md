@@ -4,7 +4,7 @@ description: "A request to followers of our startup diary to vote Saent onto the
 pubDate: 2016-11-04
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/the-next-chapter-of-the-saent-story-3e3d44bee8d8"
-topics: [startup]
+topics: [lifeline, startup]
 kind: announcement
 minor: true
 tags: ["medium", "saent"]

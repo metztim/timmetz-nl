@@ -5,7 +5,7 @@ description: "How to collect best practices on any task, attach them to an AI pr
 pubDate: 2024-04-14
 draft: false
 topics: [ai]
-kind: newsletter
+kind: how-to
 ---
 
 First published on [We Eat Robots](https://www.weeatrobots.com) on 14 April 2024.

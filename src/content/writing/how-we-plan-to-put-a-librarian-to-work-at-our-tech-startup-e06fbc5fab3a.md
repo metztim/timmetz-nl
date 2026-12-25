@@ -4,7 +4,7 @@ description: "My father’s CD shop didn’t survive the digital revolution. Why
 pubDate: 2015-05-08
 sourceName: "Medium"
 mediumUrl: "https://medium.com/en-route-to-saenthood/how-we-plan-to-put-a-librarian-to-work-at-our-tech-startup-e06fbc5fab3a"
-topics: [startup, technology]
+topics: [startup, teams]
 kind: essay
 saentEnded: true
 tags: ["medium", "saent"]

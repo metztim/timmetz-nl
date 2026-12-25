@@ -4,7 +4,7 @@ description: "Notes on a Harvard Business Review article about stress recovery: 
 pubDate: 2022-11-09
 sourceName: "Saent"
 topics: [focus]
-kind: roundup
+kind: essay
 minor: true
 tags: ["saent"]
 ---
