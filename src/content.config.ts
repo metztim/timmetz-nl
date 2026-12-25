@@ -36,7 +36,8 @@ const writing = defineCollection({
     updatedDate: z.coerce.date().optional(),
     // First topic is the main one: it decides the "more on" links under an article.
     topics: z.array(z.enum(topicIds)).min(1),
-    kind: z.enum(kindIds),
+    // What sort of piece it is. For Tim's own overview; the site doesn't show it.
+    kind: z.enum(kindIds).optional(),
     // Expired announcements and release notes: in the archive, never recommended.
     minor: z.boolean().default(false),
     // Offers the Saent button, app, or community, which ended in 2025: shows a note above the text.
@@ -56,7 +57,8 @@ const work = defineCollection({
   schema: z.object({
     title: z.string(),
     company: z.string(),
-    description: z.string(),
+    // Kept as a record; the site shows title, company, place, and years.
+    description: z.string().optional(),
     startDate: z.coerce.date(),
     endDate: z.coerce.date().optional(),
     location: z.string().optional(),

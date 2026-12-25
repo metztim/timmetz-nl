@@ -14,7 +14,7 @@ const finished = [...projects].reverse().filter(project => project.status !== 'a
 const label = { completed: 'Completed', archived: 'Retired', 'on-ice': 'On ice', active: '' };
 ---
 
-<Base title="Projects" description="Apps, games, and tools by Tim Metz: Lifeline, We Eat Robots, The Realm of Lewilyn, Momo’s Ink Island, Saent, and more."
+<Base serif={false} title="Projects" description="Apps, games, and tools by Tim Metz: Lifeline, We Eat Robots, The Realm of Lewilyn, Momo’s Ink Island, Saent, and more."
   jsonLd={graph(breadcrumbs(['Tim Metz', '/'], ['Projects', '/projects/']))}>
   <h1 class="page-title">Projects <em>{projects.length}</em></h1>
   <ul class="featured">
@@ -44,7 +44,7 @@ const label = { completed: 'Completed', archived: 'Retired', 'on-ice': 'On ice',
   .featured { display: grid; gap: 44px; }
   .featured h2 { font: 700 26px/1.1 var(--sans); letter-spacing: -.03em; margin: 16px 0 6px; }
   .featured h2 a:hover { color: var(--mark); }
-  .featured p { max-width: 34em; color: var(--ink-2); text-wrap: pretty; }
+  .featured p { max-width: 34em; color: var(--ink-2); }
   .facts { display: flex; gap: 18px; align-items: baseline; margin-top: 12px; }
   .facts .link { margin: 0; color: var(--ink); }
   .others { display: grid; margin-top: 52px; border-top: 2px solid var(--ink); }

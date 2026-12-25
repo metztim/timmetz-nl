@@ -72,6 +72,8 @@ Here’s the template:
 
 _See this template in action here. Scroll down to the Example section to see a draft I wrote, the extensive comments someone sent me, and how GPT-3 does a great job summarizing that feedback and rewriting the newsletter._
 
+*This page is no longer available.*
+
 Takeaways from this second template:
 
 -   Feed GPT-3 long, unorganized pieces of text, and it can still summarize and extract action points.

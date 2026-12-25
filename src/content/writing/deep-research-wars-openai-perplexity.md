@@ -63,7 +63,3 @@ And then there’s Elon Musk, **who’s [coming with Grok 3 today](https://x.com
 **🗞️ [The \$200 AI Question: Should You Upgrade to ChatGPT Pro?](https://www.animalz.co/blog/chatgpt-o1-pro/) (Animalz):** I wrote this piece for Animalz a few weeks ago. It’s focused on content marketers but even if you’re in a different field it gives you a sense of what o1 pro is and isn’t good for.
 
 🎧️ **[\#459 – DeepSeek, China, OpenAI, NVIDIA, xAI, TSMC, Stargate, and AI Megaclusters](https://www.youtube.com/watch?v=_1f-o0nqpEI) (Lex Fridman podcast):** The “DeepSeek moment” already feels like a months ago in AI time. Still, this episode by Lex Fridman is a great (and loooong) listen if you want to get a masterclass on the current AI (dare I say) landscape. Everything from technical workings of LLMs to geopolitics gets covered — highly recommended if you can find the time. 😃
-
-------------------------------------------------------------------------
-
-

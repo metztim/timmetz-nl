@@ -80,24 +80,26 @@ const OPEN = 2;
 <script>
   const input = document.querySelector<HTMLInputElement>('#search')!;
   const total = document.querySelector<HTMLOutputElement>('output')!;
+  // Words are matched from their start, whatever apostrophe or quote the keyboard types.
+  const plain = (text: string) => ` ${text.toLowerCase().replace(/['‘’]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim()} `;
   const groups = [...document.querySelectorAll<HTMLDetailsElement>('.year')].map(element => ({
     element,
     count: element.querySelector('.count')!,
     wasOpen: element.open,
     rows: [...element.querySelectorAll<HTMLElement>('.entry')].map(row => ({
-      row, text: `${row.textContent} ${row.dataset.extra} ${element.querySelector('h3')!.textContent}`.toLowerCase(),
+      row, text: plain(`${row.querySelector('.title')!.textContent} ${row.dataset.extra} ${element.querySelector('h3')!.textContent}`),
     })),
   }));
   let searching = false;
 
   function search() {
-    const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    const words = plain(input.value).split(' ').filter(Boolean);
     if (words.length && !searching) groups.forEach(group => { group.wasOpen = group.element.open; });
     let found = 0;
     groups.forEach(group => {
       let here = 0;
       group.rows.forEach(({ row, text }) => {
-        const match = words.every(word => text.includes(word));
+        const match = words.every(word => text.includes(` ${word}`));
         row.hidden = !match;
         if (match) here++;
       });
@@ -124,7 +126,7 @@ const OPEN = 2;
   .facts { display: flex; gap: 14px; align-items: baseline; font-size: 14px; margin-top: 10px; }
   .others { display: grid; gap: 30px 40px; margin-top: 36px; }
   .others .title { font: 500 24px/1.2 var(--serif); letter-spacing: -.015em; text-wrap: balance; }
-  .others p { margin-top: 8px; color: var(--ink-2); max-width: 32em; text-wrap: pretty; }
+  .others p { margin-top: 8px; color: var(--ink-2); max-width: 32em; }
   .facts { color: var(--ink-2); }
 
   .scale, .topics a { display: grid; grid-template-columns: 1fr 34px; gap: 2px 16px; align-items: end; }
@@ -145,6 +147,7 @@ const OPEN = 2;
   .find input::placeholder { color: var(--ink-2); opacity: 1; }
   .find output { color: var(--ink-2); font-size: 15px; }
   .year { border-bottom: 1px solid var(--rule); }
+  .year summary, .year :global(a) { scroll-margin-top: 64px; }
   .year[open] { padding-bottom: 22px; }
   .year summary { display: flex; align-items: center; gap: 10px; min-height: 52px; }
   .year h3 { font: 700 22px/1 var(--sans); letter-spacing: -.025em; }

@@ -1,5 +1,6 @@
 // Structured data (schema.org) for search engines and AI agents.
 import { isoDay } from './dates';
+import { jobs } from './timeline';
 import { summaryOf, type Post } from './writing';
 
 export const SITE = 'https://www.timmetz.nl';
@@ -19,7 +20,7 @@ export const person = {
   '@id': personId,
   name: 'Tim Metz',
   url: `${SITE}/`,
-  jobTitle: 'Director of AI & Product',
+  jobTitle: jobs.at(-1)!.title,
   worksFor: { '@type': 'Organization', name: 'Animalz', url: 'https://www.animalz.co' },
   sameAs: profiles,
 };

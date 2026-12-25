@@ -9,7 +9,7 @@ const label = { interview: 'Interview', podcast: 'Podcast', talk: 'Talk', press:
 const groups = [...Map.groupBy(media, item => year(item.start))];
 ---
 
-<Base title="Media" description="Interviews, podcasts, talks, press, and videos with or by Tim Metz."
+<Base serif={false} title="Media" description="Interviews, podcasts, talks, press, and videos with or by Tim Metz."
   jsonLd={graph(breadcrumbs(['Tim Metz', '/'], ['Media', '/media/']))}>
   <h1 class="page-title">Media <em>{media.length}</em></h1>
   {groups.map(([y, items]) => (
@@ -35,7 +35,7 @@ const groups = [...Map.groupBy(media, item => year(item.start))];
   a { display: grid; grid-template-columns: 50px minmax(0, 1fr) auto; gap: 2px 8px; padding: 9px 0; align-items: baseline; }
   .what { grid-column: 2 / -1; }
   .what b { display: block; line-height: 1.35; }
-  .what span { display: block; color: var(--ink-2); font-size: 15px; margin-top: 2px; text-wrap: pretty; }
+  .what span { display: block; color: var(--ink-2); font-size: 15px; margin-top: 2px; }
   .where, .kind { font-size: 14px; color: var(--ink-2); }
   .where { grid-column: 2; }
   @media (min-width: 800px) {
@@ -43,7 +43,7 @@ const groups = [...Map.groupBy(media, item => year(item.start))];
     .what, .where { grid-column: auto; }
     .what b { font-size: 17px; }
   }
-  @media (min-width: 1000px) {
+  @media (min-width: 1200px) {
     .year { display: grid; grid-template-columns: 112px minmax(0, 1fr); }
     .year h2 { padding-top: 12px; font-size: 24px; }
   }

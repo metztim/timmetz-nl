@@ -7,13 +7,15 @@ import Out from '../components/Out.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import { year } from '../lib/dates';
 import { graph, person, website } from '../lib/schema';
-import { projects } from '../lib/timeline';
+import { jobs, projects } from '../lib/timeline';
 import { allWriting, hrefOf, isHosted, selectedWriting } from '../lib/writing';
 
 const project = (id: string) => projects.find(item => item.id === id)!;
 const cards = ['lifeline', 'realm-of-lewilyn', 'momos-ink-island', 'saent'].map(project);
+const job = jobs.at(-1)!;
+const joined = jobs.find(({ company }) => company === job.company)!.start;
 const now = [
-  { kind: 'work', name: 'Animalz', text: 'Director of AI & Product', href: 'https://www.animalz.co', from: 2021 },
+  { kind: 'work', name: job.company, text: job.title, href: 'https://www.animalz.co', from: year(joined) },
   { kind: 'project', name: 'Lifeline', text: project('lifeline').description, href: '/projects/lifeline/', from: year(project('lifeline').start) },
   { kind: 'project', name: 'We Eat Robots', text: project('we-eat-robots').description, href: '/projects/we-eat-robots/', from: year(project('we-eat-robots').start) },
 ] as const;
@@ -33,7 +35,7 @@ const now = [
     <h2>Now</h2>
     <ul class="now ruled">
       {now.map(item => (
-        <li><a href={item.href}><Glyph kind={item.kind} /><b>{item.name}</b><span>{item.text}</span><span class="date">{item.from}–now</span></a></li>
+        <li><a href={item.href}><Glyph kind={item.kind} /><b>{item.name}{item.href.startsWith('http') && <Out />}</b><span>{item.text}</span><span class="date">{item.from}–now</span></a></li>
       ))}
     </ul>
   </section>
@@ -63,7 +65,7 @@ const now = [
 </Base>
 
 <style>
-  .intro { font: 600 28px/1.18 var(--sans); letter-spacing: -.03em; max-width: 24em; text-wrap: pretty; }
+  .intro { font: 600 28px/1.18 var(--sans); letter-spacing: -.03em; max-width: 24em; }
   .intro a { text-decoration: underline; text-decoration-thickness: .07em; text-underline-offset: .16em; text-decoration-color: var(--mark); }
   .intro a:hover { color: var(--mark); }
   .intro span { color: var(--ink-2); }
@@ -74,7 +76,7 @@ const now = [
   .now .date { grid-column: 3; grid-row: 1; }
   .picks a { display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; padding: 16px 0 18px; align-items: baseline; }
   .picks .title { grid-column: 1 / -1; font-size: 22px; line-height: 1.22; font-weight: 500; letter-spacing: -.012em; text-wrap: balance; }
-  .picks .line-text { grid-column: 1 / -1; color: var(--ink-2); max-width: 640px; text-wrap: pretty; }
+  .picks .line-text { grid-column: 1 / -1; color: var(--ink-2); max-width: 640px; }
   .picks .date { grid-row: 3; }
   .picks .source { grid-row: 3; font-size: 14px; color: var(--ink-2); }
   .cards { display: grid; gap: 32px 28px; }

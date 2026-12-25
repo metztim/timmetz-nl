@@ -7,7 +7,7 @@ import path from 'node:path';
 const root = process.cwd();
 const writingDir = path.join(root, 'src/content/writing');
 
-const mediumId = url => url.split(/[?#]/)[0].replace(/\/$/, '').split('-').pop();
+const mediumId = url => url.split(/[?#]/)[0].replace(/\/$/, '').split(/[-/]/).pop();
 
 const hosted = new Set();
 const byMediumId = new Map();
@@ -40,7 +40,7 @@ export function resolveLink(href) {
     const slug = byMediumId.get(mediumId(href));
     return slug ? `/writing/${slug}/` : href;
   }
-  if (SAENT_HOSTS.test(url.hostname)) {
+  if (SAENT_HOSTS.test(url.hostname.replace(/\.$/, ''))) {
     const slug = url.pathname.replace(/\/$/, '').split('/').pop();
     if (hosted.has(slug)) return `/writing/${slug}/${url.hash}`;
     if (pointers.has(slug)) return pointers.get(slug);

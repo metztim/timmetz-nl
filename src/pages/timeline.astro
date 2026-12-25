@@ -69,7 +69,7 @@ const FEW = 4;
                     {row.media.slice(0, FEW).map(item => <li><a href={item.url}><span class="date">{partialMonthDay(item.date)}</span><span class="name" lang={item.lang}>{item.title}<Out /></span></a></li>)}
                   </ul>
                   {row.media.length > FEW && (
-                    <details><summary>{row.media.length - FEW} more<span class="vh"> media items from {row.y}</span></summary>
+                    <details><summary><span class="closed">{row.media.length - FEW} more<span class="vh"> media items from {row.y}</span></span><span class="opened">Fewer</span></summary>
                       <ul class="list">{row.media.slice(FEW).map(item => <li><a href={item.url}><span class="date">{partialMonthDay(item.date)}</span><span class="name" lang={item.lang}>{item.title}<Out /></span></a></li>)}</ul>
                     </details>
                   )}
@@ -103,16 +103,35 @@ const FEW = 4;
     if (kind) years.dataset.show = kind; else delete years.dataset.show;
     buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.kind === kind)));
   }
+  // Once the bar is stuck to the top, a change of filter keeps the year under it in place.
+  const bar = buttons[0].closest('.bar')!;
+  const rows = [...years.querySelectorAll<HTMLElement>('.row')];
+  function change(kind: string) {
+    const { top, bottom } = bar.getBoundingClientRect();
+    const at = top > 0 ? -1 : rows.findIndex(row => row.checkVisibility() && row.getBoundingClientRect().bottom > bottom + 16);
+    show(kind);
+    if (at < 0) return;
+    const shown = rows.filter(row => row.checkVisibility());
+    const away = (row: HTMLElement) => Math.abs(rows.indexOf(row) - at);
+    shown.sort((a, b) => away(a) - away(b))[0]?.scrollIntoView();
+  }
   buttons.forEach(button => button.addEventListener('click', () => {
-    show(button.dataset.kind!);
+    change(button.dataset.kind!);
     history.replaceState(null, '', button.dataset.kind ? `#${button.dataset.kind}` : location.pathname);
   }));
-  // The legend links to #work, #project, #writing, and #media.
+  // The legend links to #work, #project, #writing, and #media; the line links to years.
   function fromAddress() {
-    const kind = location.hash.slice(1);
-    if (!buttons.some(button => button.dataset.kind && button.dataset.kind === kind)) return;
-    show(kind);
-    document.querySelector('.bar')!.scrollIntoView();
+    const target = location.hash.slice(1);
+    if (buttons.some(button => button.dataset.kind && button.dataset.kind === target)) {
+      show(target);
+      years.scrollIntoView();
+      return;
+    }
+    const row = rows.find(row => row.id === target);
+    if (row && !row.checkVisibility()) {
+      show('');
+      row.scrollIntoView();
+    }
   }
   addEventListener('hashchange', fromAddress);
   fromAddress();
@@ -127,7 +146,8 @@ const FEW = 4;
   .filters button:hover { border-color: var(--ink); }
   .filters [aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
   .months { display: grid; grid-template-columns: repeat(12, 1fr); font: 12px/16px var(--mono); color: var(--ink-2); padding: 8px 0 5px; margin-left: var(--years); }
-  .years { --years: 50px; }
+  .years { --years: 50px; scroll-margin-top: 80px; overflow-anchor: none; }
+  .years a, .years summary { scroll-margin-top: 92px; }
   .row { display: grid; grid-template-columns: var(--years) minmax(0, 1fr); padding-top: 14px; scroll-margin-top: 92px; }
   .row h2 { font: 700 15px/20px var(--sans); letter-spacing: -.01em; padding-top: 10.5px; }
   .row.tall h2 { padding-top: 48.5px; }
@@ -146,7 +166,6 @@ const FEW = 4;
   .opened, [open] > summary .closed { display: none; }
   [open] > summary .opened { display: inline; }
   [data-kind="writing"]:has([open]) .top { display: none; }
-  [data-kind="media"] details[open] summary { display: none; }
 
   /* Filters */
   .years[data-show="work"] .row:not(.has-work), .years[data-show="project"] .row:not(.has-project),
@@ -157,13 +176,13 @@ const FEW = 4;
   .years[data-show="media"] :global(.tick.writing), .years:is([data-show="work"], [data-show="writing"], [data-show="media"]) :global(.ring) { display: none; }
   .years:is([data-show="work"], [data-show="project"]) :global(.track) { --y: 20px; }
   .years:is([data-show="work"], [data-show="project"]) .row.tall h2 { padding-top: 10.5px; }
-  .years[data-show]:not([data-show="work"]) :global(:is(.bar, .fork)) { opacity: .3; }
+  .years[data-show]:not([data-show="work"]) :global(.track) { --bar: color-mix(in srgb, var(--ink) 30%, var(--paper)); }
 
   @media (max-width: 639px) {
     .filters { gap: 4px; }
     .filters button { flex: 1 1 auto; padding: 0 6px; }
     .filters button :global(.glyph) { display: none; }
-    .years:not([data-show]) .top :global(li:nth-child(n + 4)) { display: none; }
+    .years:not([data-show]) [data-kind="writing"]:has(details) .top :global(li:nth-child(n + 4)) { display: none; }
     /* The list below names the job that starts, so the track doesn't have to. */
     .row :global(.label.starts) { display: none; }
   }
@@ -177,15 +196,12 @@ const FEW = 4;
     .body { position: relative; }
   }
   @media (min-width: 1000px) {
+    .bar { margin-inline: 0; padding-inline: 0; }
     .events { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 16px 48px; padding-bottom: 28px; align-items: start; }
     .events > * { grid-column: 1; }
     .events > [data-kind="writing"] { grid-column: 2; grid-row: 1 / span 4; }
     .events:not(:has([data-kind="project"], [data-kind="media"])) > [data-kind="writing"], .years[data-show] .events > * { grid-column: 1 / -1; }
-    .events:not(:has([data-kind="project"], [data-kind="media"])) .list { columns: 2; column-gap: 48px; }
+    .years:not([data-show]) .events:not(:has([data-kind="project"], [data-kind="media"])) .list { columns: 2; column-gap: 48px; }
     .list :global(li) { break-inside: avoid; }
   }
-</style>
-<style is:global>
-  .tooltip { position: absolute; z-index: 6; max-width: min(70vw, 420px); padding: 9px 12px 10px; background: var(--ink); color: var(--paper); font-size: 15px; line-height: 1.3; pointer-events: none; }
-  .tooltip .date { display: block; color: inherit; opacity: .75; margin-bottom: 2px; }
 </style>

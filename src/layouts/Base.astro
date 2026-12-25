@@ -3,8 +3,9 @@ import '../styles/global.css';
 import SEOHead from '../components/SEOHead.astro';
 import type { ComponentProps } from 'astro/types';
 
-type Props = ComponentProps<typeof SEOHead> & { wide?: boolean };
-const { wide, ...seo } = Astro.props;
+// `serif`: whether anything on the page is set in Literata, so it is worth loading early.
+type Props = ComponentProps<typeof SEOHead> & { serif?: boolean };
+const { serif = true, ...seo } = Astro.props;
 const path = Astro.url.pathname;
 
 const nav = [
@@ -26,11 +27,17 @@ const current = (href: string) => (path === href ? 'page' : path.startsWith(href
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <script is:inline>
       (function () {
-        var saved;
-        try { saved = localStorage.getItem('theme'); } catch (e) {}
-        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-        document.documentElement.classList.add('js');
-        document.documentElement.classList.toggle('dark', dark);
+        var root = document.documentElement, system = matchMedia('(prefers-color-scheme: dark)');
+        function apply() {
+          var saved;
+          try { saved = localStorage.getItem('theme'); } catch (e) {}
+          root.classList.toggle('dark', saved ? saved === 'dark' : system.matches);
+        }
+        root.classList.add('js');
+        apply();
+        // The system can switch, and the Back button can bring back a page from before a switch.
+        system.addEventListener('change', apply);
+        addEventListener('pageshow', apply);
       })();
     </script>
     <SEOHead {...seo} />
@@ -38,7 +45,7 @@ const current = (href: string) => (path === href ? 'page' : path.startsWith(href
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="alternate" type="application/rss+xml" title="Tim Metz: Writing" href="/rss.xml" />
     <link rel="preload" href="/fonts/instrument-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+    {serif && <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />}
     <slot name="head" />
   </head>
   <body>
@@ -55,7 +62,7 @@ const current = (href: string) => (path === href ? 'page' : path.startsWith(href
         <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.25" /><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" /></svg>
       </button>
     </header>
-    <main id="main" class:list={{ wide }}><slot /></main>
+    <main id="main"><slot /></main>
     <footer class="foot">
       <ul class="elsewhere">
         {elsewhere.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
@@ -72,14 +79,14 @@ const current = (href: string) => (path === href ? 'page' : path.startsWith(href
   button.addEventListener('click', () => {
     const dark = root.classList.toggle('dark');
     try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch {}
-    show();
   });
+  new MutationObserver(show).observe(root, { attributeFilter: ['class'] });
 </script>
 
 <style>
   .skip:focus { position: fixed; z-index: 9; top: 12px; left: 12px; background: var(--ink); color: var(--paper); padding: 10px 14px; }
   .side { padding: 18px var(--pad) 0; position: relative; }
-  .name { font-weight: 700; font-size: 18px; letter-spacing: -.01em; line-height: 28px; }
+  .name { display: inline-block; font-weight: 700; font-size: 18px; letter-spacing: -.01em; line-height: 28px; }
   nav { display: flex; justify-content: space-between; gap: 6px 10px; margin-top: 10px; border-bottom: 1px solid var(--rule); }
   nav a { font-size: 15px; line-height: 20px; padding: 12px 0 13px; margin-bottom: -1px; color: var(--ink-2); border-bottom: 2px solid transparent; }
   nav a:hover { color: var(--ink); }
@@ -89,6 +96,7 @@ const current = (href: string) => (path === href ? 'page' : path.startsWith(href
   .elsewhere a:hover { color: var(--ink); }
   .side .elsewhere { display: none; }
   .theme { position: absolute; top: 10px; right: calc(var(--pad) - 13px); width: 44px; height: 44px; border: 0; background: none; padding: 0; cursor: pointer; display: grid; place-items: center; }
+  :global(html:not(.js)) .theme { display: none; }
   .theme svg { width: 18px; height: 18px; }
   .theme circle { fill: none; stroke: currentColor; stroke-width: 1.5; }
   .theme path { fill: currentColor; }

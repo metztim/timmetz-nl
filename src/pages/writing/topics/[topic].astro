@@ -30,7 +30,7 @@ const picks = selectedWriting.filter(({ post }) => post.data.topics.includes(id)
 <style>
   .picks { display: grid; gap: 26px 40px; margin-bottom: 44px; }
   .picks .title { font: 500 24px/1.2 var(--serif); letter-spacing: -.015em; text-wrap: balance; }
-  .picks p { margin-top: 6px; color: var(--ink-2); max-width: 32em; text-wrap: pretty; }
+  .picks p { margin-top: 6px; color: var(--ink-2); max-width: 32em; }
   .year { border-top: 1px solid var(--rule); padding: 16px 0 20px; }
   .year h2 { font: 700 22px/1 var(--sans); letter-spacing: -.025em; margin-bottom: 8px; }
   @media (min-width: 640px) { .picks { grid-template-columns: 1fr 1fr; } }

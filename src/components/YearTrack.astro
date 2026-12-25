@@ -76,11 +76,11 @@ const link = (href: string) => (highlight ? {} : { href, tabindex: -1 });
   .track.two { height: calc(var(--y) + 56px); }
   .track > * { position: absolute; }
   .base { left: 0; right: 0; top: var(--y); height: 1px; background: var(--axis); }
-  .bar { left: var(--a); width: var(--w); top: calc(var(--y) - 2px); height: 5px; background: var(--ink); }
+  .bar { left: var(--a); width: var(--w); top: calc(var(--y) - 2px); height: 5px; background: var(--bar, var(--ink)); }
   .bar.low { top: calc(var(--y) + 26px); }
   .bar.forked { left: calc(var(--a) + 15px); width: calc(var(--w) - 15px); }
   .bar.starts { border-left: 2px solid var(--paper); }
-  .fork { left: var(--a); top: calc(var(--y) - 2px); fill: none; stroke: var(--ink); stroke-width: 5; }
+  .fork { left: var(--a); top: calc(var(--y) - 2px); fill: none; stroke: var(--bar, var(--ink)); stroke-width: 5; }
   .label { top: calc(var(--y) + 8px); font-size: 12px; line-height: 16px; color: var(--ink-2); white-space: nowrap; padding-right: 6px; left: var(--l); max-width: calc(100% - var(--l)); overflow: hidden; text-overflow: ellipsis; }
   .label.low { top: calc(var(--y) + 36px); }
   .label b { font-weight: 400; }

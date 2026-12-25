@@ -1,4 +1,4 @@
-// Names the mark under the pointer on a year track: any element with data-title inside `area`.
+// Names the mark under the pointer: any element with data-title inside `area`.
 export function tooltips(area: Element) {
   const tip = document.createElement('div');
   tip.className = 'tooltip';
@@ -8,7 +8,7 @@ export function tooltips(area: Element) {
   const hide = () => { tip.hidden = true; };
   area.addEventListener('pointerover', event => {
     const { target, pointerType } = event as PointerEvent;
-    const mark = (target as Element).closest<HTMLElement>('.track [data-title]');
+    const mark = (target as Element).closest<HTMLElement>('[data-title]');
     if (!mark || pointerType === 'touch') return hide();
     const date = document.createElement('span');
     date.className = 'date';

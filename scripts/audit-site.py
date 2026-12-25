@@ -75,7 +75,7 @@ for path in sorted(dist.rglob("*.html")):
         if url.scheme or url.netloc or not url.path:
             continue
         destination = redirects.get(url.path.rstrip("/"), url.path)
-        dest = dist / unquote(destination.lstrip("/")) if destination.startswith("/") else path.parent / unquote(destination)
+        dest = dist / unquote(destination.split("#")[0].lstrip("/")) if destination.startswith("/") else path.parent / unquote(destination)
         if not dest.is_file() and not (dest / "index.html").is_file():
             report["missing_local_targets"].append({"page": name, "target": target})
         elif destination != url.path:

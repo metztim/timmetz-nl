@@ -54,5 +54,8 @@ export function related(post: Post, count = 3): Post[] {
     .slice(0, count);
 }
 
+/** Stands above articles that offer what Saent no longer has; the name Lifeline and a link follow it. */
+export const saentNote = 'Saent ended in 2025. The button, app, and community mentioned here are no longer available; the software continues as';
+
 export const readingMinutes = (post: Post) =>
   Math.max(1, Math.round((post.body ?? '').replace(/!\[[^\]]*\]\([^)]*\)|\]\([^)]*\)|<[^>]+>/g, ' ').split(/\s+/).length / 230));

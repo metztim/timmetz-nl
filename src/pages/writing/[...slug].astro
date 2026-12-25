@@ -7,7 +7,7 @@ import YearTrack from '../../components/YearTrack.astro';
 import { isoDay, monthDay, year } from '../../lib/dates';
 import { article, breadcrumbs, graph, person } from '../../lib/schema';
 import { topics } from '../../lib/topics';
-import { allWriting, hrefOf, isHosted, readingMinutes, related, seriesOf, summaryOf } from '../../lib/writing';
+import { allWriting, hrefOf, isHosted, readingMinutes, related, saentNote, seriesOf, summaryOf } from '../../lib/writing';
 
 // Pointer entries (originalUrl set) live on their own site, so they get no page here.
 export const getStaticPaths = () => allWriting.filter(isHosted).map(post => ({ params: { slug: post.id }, props: { post } }));
@@ -42,7 +42,7 @@ const image = `/og/writing/${post.id}.png`;
         <span class="on">{year(pubDate)}</span>
         <YearTrack year={year(pubDate)} highlight={post.id} />
       </a>
-      {saentEnded && <p class="note">Saent ended in 2025. The button, app, and community mentioned here are no longer available; the software continues as <a href="/projects/lifeline/">Lifeline</a>.</p>}
+      {saentEnded && <p class="note">{saentNote} <a href="/projects/lifeline/">Lifeline</a>.</p>}
     </header>
     <div class="columns">
       <div class="prose" lang={lang}><Content /></div>
@@ -120,7 +120,7 @@ const image = `/og/writing/${post.id}.png`;
   }
   @media (min-width: 1200px) {
     .columns { display: grid; grid-template-columns: minmax(0, 644px) 1fr; gap: 80px; }
-    .contents { display: block; position: sticky; top: 48px; align-self: start; font-size: 14px; line-height: 1.35; color: var(--ink-2); max-height: calc(100vh - 96px); overflow-y: auto; }
+    .contents { display: block; padding: 5px; margin: -5px; position: sticky; top: 48px; align-self: start; font-size: 14px; line-height: 1.35; color: var(--ink-2); max-height: calc(100vh - 96px); overflow-y: auto; }
     .contents a { display: block; padding: 6px 0; }
     .contents a:hover, .contents [aria-current] { color: var(--ink); }
     .contents [aria-current] { font-weight: 600; }

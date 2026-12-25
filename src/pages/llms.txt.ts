@@ -15,7 +15,7 @@ export const GET: APIRoute = async () => {
   const lines = [
     '# Tim Metz',
     '',
-    '> Personal site of Tim Metz: writing since 2006, projects, talks and press, and work history. Every article is also available as Markdown: add `.md` to its address.',
+    '> Personal site of Tim Metz: writing since 2006, projects, talks and press, and work history. Every article hosted here is also available as Markdown at /writing/<slug>.md.',
     '',
     '## Pages',
     `- [About](${abs('/about/')}): biography and work history`,

@@ -3,7 +3,7 @@ title: "Lifeline"
 description: "macOS focus timer and productivity tracker, 4.8★ on the App Store"
 status: active
 role: "Creator"
-startDate: 2020-01-01
+startDate: 2018-11-02
 url: "https://apps.apple.com/app/id1526186940"
 urlLabel: "Mac App Store"
 tags: ["macos", "swift", "productivity"]

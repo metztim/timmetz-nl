@@ -5,9 +5,6 @@ export const year = (date: Date) => date.getUTCFullYear();
 export const monthDay = (date: Date) => `${two(date.getUTCMonth() + 1)}.${two(date.getUTCDate())}`;
 export const isoDay = (date: Date) => date.toISOString().slice(0, 10);
 
-export const longDate = (date: Date) =>
-  date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
-
 export function yearRange(start: Date, end?: Date, ongoing = true) {
   const from = year(start);
   if (!end) return ongoing ? `${from}–now` : String(from);

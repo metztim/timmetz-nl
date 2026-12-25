@@ -26,8 +26,8 @@ function line(at?: Date) {
   return `data:image/svg+xml;base64,${Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${LINE}" height="84"><rect y="57" width="${LINE}" height="2" fill="${axis}"/>${bars}${here}</svg>`).toString('base64')}`;
 }
 
-// The fonts have no emoji; a title reads fine without its decoration.
-const plain = (title: string) => title.replace(/\s*\p{Extended_Pictographic}\uFE0F?(?!\w)/gu, '').trim();
+// The fonts have no emoji. Two of them stand for a word; the others are decoration.
+const plain = (title: string) => title.replaceAll('🍅', 'Pomodoro').replaceAll('💰', 'money').replace(/\s*\p{Extended_Pictographic}\uFE0F?/gu, '').trim();
 
 const box = (style: object, children?: unknown) => ({ type: 'div', props: { style: { display: 'flex', ...style }, children } });
 

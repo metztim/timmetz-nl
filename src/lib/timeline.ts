@@ -96,6 +96,3 @@ export const years = Array.from({ length: lastYear - firstYear + 1 }, (_, i) => 
 
 /** The curve with which a job leaves the main line for the lane `drop` pixels below. */
 export const forkPath = (drop: number) => `M0 2.5C12 2.5 4 ${drop + 2.5} 16 ${drop + 2.5}`;
-
-/** Main job at a moment: the newest one running. */
-export const jobAt = (date: Date) => jobs.findLast(job => job.start <= date && job.end > date);

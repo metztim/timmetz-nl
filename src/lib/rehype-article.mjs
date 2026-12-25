@@ -8,7 +8,8 @@ import { resolveLink } from './own-links.mjs';
 
 const sizes = new Map();
 
-async function sizeOf(src) {
+/** Width and height of an image in public/, or null. */
+export async function sizeOf(src) {
   if (!sizes.has(src)) {
     const file = path.join(process.cwd(), 'public', decodeURIComponent(src));
     sizes.set(src, fs.existsSync(file)
@@ -26,6 +27,13 @@ export default function rehypeArticle() {
     const images = [];
     visit(tree, node => {
       if (node.type === 'raw') {
+        // A heading written as HTML becomes a real one, so it reaches the contents list.
+        const heading = node.value.match(/^<h2 id="([^"]+)">([^<]+)<\/h2>\s*$/);
+        if (heading) {
+          Object.assign(node, { type: 'element', tagName: 'h2', properties: { id: heading[1] }, children: [{ type: 'text', value: heading[2] }] });
+          delete node.value;
+          return;
+        }
         node.value = node.value
           .replace(/<iframe(?![^>]*\sloading=)/g, '<iframe loading="lazy"')
           .replace(/(<a\s[^>]*?href=")([^"]+)(")/g, (_, before, href, after) => before + resolveLink(href) + after);
