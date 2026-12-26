@@ -1105,7 +1105,7 @@ Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-12-10 - projects-clean
 **Started / saved**: 2026-12-25T12:23:00+0700 / 2026-12-25T15:30:00+0700
 
 ### Summary
-Tim asked for a full overhaul of the site: technical foundation, design, UX, information architecture, and content, taken all the way to a v2 at the session's own judgment. The result is on the branch `worktree-v2`, built and reviewed, and waits for Tim's go before it is pushed to `main`.
+Tim asked for a full overhaul of the site: technical foundation, design, UX, information architecture, and content, taken all the way to a v2 at the session's own judgment. Tim gave the go, and v2 has been live on www.timmetz.nl since 2026-12-26 (commit 2d6d03f).
 
 ### What v2 is
 - **One idea:** everything since 1998 on one line. Jobs are bars, projects rings, articles orange ticks, media ink ticks. The line is on the home page and on top of the Timeline.
@@ -1124,20 +1124,24 @@ Tim asked for a full overhaul of the site: technical foundation, design, UX, inf
 - Round one: 56 confirmed findings, all handled. Two were left on purpose: the animations, and the head of `public/realm-of-lewilyn/`, which is another project's page.
 - Round two: 17 separate new findings, 15 fixed in code. One is a Cloudflare setting to check (below), and one was declined (the 2021 start year above).
 - Safari's engine was part of round two. It showed the external-link arrow as a dark box and the serif type sitting too low, which Chrome does not. Both are fixed.
-- Not tested: Firefox, a real iPhone, screen readers, and a real Cloudflare build.
+- Not tested: Firefox, a real iPhone, and screen readers.
+
+### Going live
+- The first Cloudflare build stopped because the Pages project still had `NODE_VERSION=20` from the first setup, and Astro 6 needs Node 22.12 or later. Tim approved deleting the variable (production and preview), and the retried build succeeded. `.node-version` now decides the version on Cloudflare too.
+- Checked on the live site: all 329 pages, 308 old addresses, every redirect rule, and 581 pictures and files, plus ten pages in the engines of Chrome and Safari at desktop and phone size.
+- The Cloudflare CLI is installed on the MacBook as `cf`. `cf pages deployments history logs get <deployment-id> --project-name timmetz-nl` shows why a build failed.
 
 ### Referenced
 - `scripts/audit-site.py` and `scripts/audit-medium.py` - run after every build; no missing links, no failures against the Medium export
 - `public/fonts/` - the two Literata files carry corrected line metrics, explained in `CLAUDE.md`
 
 ### Tracked in Notion
-- **"Timmetz.nl: full v2 overhaul (design, structure, content, technical foundation)"** (Personal Tasks, `441edc77-7df2-8181-b9d1-cdde0cd9e903`, personal) - open until Tim has reviewed v2
+- **"Timmetz.nl: full v2 overhaul (design, structure, content, technical foundation)"** (Personal Tasks, `441edc77-7df2-8181-b9d1-cdde0cd9e903`, personal) - closed after v2 went live
 
 ### Open items
-- [ ] Tim's go to publish, then check the Cloudflare build. If the Pages project still has the variable `NODE_VERSION=20` from the first setup, the Astro 6 build stops and the old site stays live; remove the variable, and `.node-version` decides
 - [ ] Move to Astro 7 once the build machine and the Mac run Node 22.23 or later
 
 ### Continuation prompt
-Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-12-25 - v2-overhaul" (Session ID f7dc1164-3480-4467-bc4b-bbbf9f6cac4c). Context: v2 of timmetz.nl is finished on the branch `worktree-v2`. Continue with: the open items above. Paths: `src/`, `CLAUDE.md`, `public/_redirects`.
+Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-12-25 - v2-overhaul" (Session ID f7dc1164-3480-4467-bc4b-bbbf9f6cac4c). Context: v2 of timmetz.nl is live. Continue with: the open item above, if Tim asks. Paths: `src/`, `CLAUDE.md`, `public/_redirects`.
 
 <!-- END_OF_SESSION_LOG -->
