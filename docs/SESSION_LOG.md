@@ -1102,7 +1102,7 @@ Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-12-10 - projects-clean
 **Project**: timmetz-nl (`/Users/timmetz/Developer/Projects/Personal/timmetz-nl`)
 **Session ID**: f7dc1164-3480-4467-bc4b-bbbf9f6cac4c
 **Account**: personal
-**Started / saved**: 2026-12-25T12:23:00+0700 / 2026-12-26T13:19:27+0700
+**Started / saved**: 2026-12-25T12:23:00+0700 / 2026-12-26T16:14:50+0700
 
 ### Summary
 Tim asked for a full overhaul of the site: technical foundation, design, UX, information architecture, and content, taken all the way to a v2 at the session's own judgment. Tim gave the go, and v2 has been live on www.timmetz.nl since 2026-12-26 (commit 2d6d03f).
@@ -1146,7 +1146,8 @@ Tim's: publish v2, delete the old Cloudflare setting, and restart the build. The
 - **"Timmetz.nl: full v2 overhaul (design, structure, content, technical foundation)"** (Personal Tasks, `441edc77-7df2-8181-b9d1-cdde0cd9e903`, personal) - closed after v2 went live
 - **"Sweep remaining writing entries for Webflow migration artifacts"** (Personal Tasks, `3c6edc77-7df2-81a7-a20b-f33612bf048d`, personal) - finished by v2, checked with `scripts/audit-site.py` on 2026-12-26, and closed
 - **"Strengthen personal online presence so LLMs cite me (LinkedIn, timmetz.nl, X)"** (Personal Tasks, `379edc77-7df2-819a-9dff-cc9056f579aa`, personal) - the timmetz.nl part is noted as done; the rest is open
-- **"Timmetz.nl"** (Personal Projects, `2d9edc77-7df2-80af-8492-e39619beedb7`, personal) - the project; its other open tasks were not touched
+- **"Timmetz.nl"** (Personal Projects, `2d9edc77-7df2-80af-8492-e39619beedb7`, personal) - the project; its status text now describes v2, and its other open tasks were not touched
+- **"timmetz.nl — website architecture, hosting & DNS"** (System Docs, `397edc77-7df2-8108-9f4e-c7b6398634be`, personal) - brought in line with v2 and checked against the live site and DNS on 2026-12-26
 
 ### Open items
 - [ ] Tim's go to push the session log commits to `main` (log files only, nothing visible on the site), then remove the worktree and branch `worktree-v2`
