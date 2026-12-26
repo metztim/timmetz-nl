@@ -1102,7 +1102,7 @@ Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-12-10 - projects-clean
 **Project**: timmetz-nl (`/Users/timmetz/Developer/Projects/Personal/timmetz-nl`)
 **Session ID**: f7dc1164-3480-4467-bc4b-bbbf9f6cac4c
 **Account**: personal
-**Started / saved**: 2026-12-25T12:23:00+0700 / 2026-12-25T15:30:00+0700
+**Started / saved**: 2026-12-25T12:23:00+0700 / 2026-12-26T13:19:27+0700
 
 ### Summary
 Tim asked for a full overhaul of the site: technical foundation, design, UX, information architecture, and content, taken all the way to a v2 at the session's own judgment. Tim gave the go, and v2 has been live on www.timmetz.nl since 2026-12-26 (commit 2d6d03f).
@@ -1113,7 +1113,8 @@ Tim asked for a full overhaul of the site: technical foundation, design, UX, inf
 - **Foundation:** Astro 6 with plain CSS and no Tailwind, content schemas that fail the build on a mistake, links between old articles resolved at build time, JSON-LD, `llms.txt`, and a Markdown copy of every hosted article.
 - **Content:** migration damage repaired in 217 articles, 24 missing articles added, a topic and a description for each article, and project pages corrected against public sources.
 
-### Decisions (Claude's, for Tim to confirm in the browser)
+### Decisions
+Tim's: publish v2, delete the old Cloudflare setting, and restart the build. The rest are Claude's under Tim's "Do it as you see fit", and were in place when Tim gave the go:
 - Serif type marks what Tim wrote, sans everything else, and orange means his writing and links. The orange is brighter than the terracotta of v1 and sits in one variable (`--mark`).
 - Lifeline starts on 2018-11-02, the date of the article that calls it "our newest product". Version 1 said 2020.
 - The Animalz row on the home page counts from 2021, when Tim joined; About and the Timeline list each role with its own years.
@@ -1122,7 +1123,7 @@ Tim asked for a full overhaul of the site: technical foundation, design, UX, inf
 
 ### Reviews
 - Round one: 56 confirmed findings, all handled. Two were left on purpose: the animations, and the head of `public/realm-of-lewilyn/`, which is another project's page.
-- Round two: 17 separate new findings, 15 fixed in code. One is a Cloudflare setting to check (below), and one was declined (the 2021 start year above).
+- Round two: 17 separate new findings, 15 fixed in code. One was the old Cloudflare setting that later stopped the first build (below), and one was declined (the 2021 start year above).
 - Safari's engine was part of round two. It showed the external-link arrow as a dark box and the serif type sitting too low, which Chrome does not. Both are fixed.
 - Not tested: Firefox, a real iPhone, and screen readers.
 
@@ -1130,6 +1131,12 @@ Tim asked for a full overhaul of the site: technical foundation, design, UX, inf
 - The first Cloudflare build stopped because the Pages project still had `NODE_VERSION=20` from the first setup, and Astro 6 needs Node 22.12 or later. Tim approved deleting the variable (production and preview), and the retried build succeeded. `.node-version` now decides the version on Cloudflare too.
 - Checked on the live site: all 329 pages, 308 old addresses, every redirect rule, and 581 pictures and files, plus ten pages in the engines of Chrome and Safari at desktop and phone size.
 - The Cloudflare CLI is installed on the MacBook as `cf`. `cf pages deployments history logs get <deployment-id> --project-name timmetz-nl` shows why a build failed.
+- The version before v2 (51c7b00, deployment `5622d89d-7d5f-4e53-93e2-a28abb645b7f`) can be put back with `cf pages deployments rollback`.
+
+### Files changed
+- `src/`, `public/fonts/`, `public/_redirects`, `astro.config.mjs`, `package.json`, `.node-version` - the site itself, in the commits up to 2d6d03f
+- `scripts/audit-site.py`, `scripts/audit-medium.py`, `CLAUDE.md` - brought in line with v2
+- Outside this repo: the shared CLI reference has a Cloudflare section, and the credential inventory in my-os lists the new sign-in
 
 ### Referenced
 - `scripts/audit-site.py` and `scripts/audit-medium.py` - run after every build; no missing links, no failures against the Medium export
@@ -1137,11 +1144,15 @@ Tim asked for a full overhaul of the site: technical foundation, design, UX, inf
 
 ### Tracked in Notion
 - **"Timmetz.nl: full v2 overhaul (design, structure, content, technical foundation)"** (Personal Tasks, `441edc77-7df2-8181-b9d1-cdde0cd9e903`, personal) - closed after v2 went live
+- **"Sweep remaining writing entries for Webflow migration artifacts"** (Personal Tasks, `3c6edc77-7df2-81a7-a20b-f33612bf048d`, personal) - finished by v2, checked with `scripts/audit-site.py` on 2026-12-26, and closed
+- **"Strengthen personal online presence so LLMs cite me (LinkedIn, timmetz.nl, X)"** (Personal Tasks, `379edc77-7df2-819a-9dff-cc9056f579aa`, personal) - the timmetz.nl part is noted as done; the rest is open
+- **"Timmetz.nl"** (Personal Projects, `2d9edc77-7df2-80af-8492-e39619beedb7`, personal) - the project; its other open tasks were not touched
 
 ### Open items
+- [ ] Tim's go to push the session log commits to `main` (log files only, nothing visible on the site), then remove the worktree and branch `worktree-v2`
 - [ ] Move to Astro 7 once the build machine and the Mac run Node 22.23 or later
 
 ### Continuation prompt
-Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-12-25 - v2-overhaul" (Session ID f7dc1164-3480-4467-bc4b-bbbf9f6cac4c). Context: v2 of timmetz.nl is live. Continue with: the open item above, if Tim asks. Paths: `src/`, `CLAUDE.md`, `public/_redirects`.
+Read `docs/SESSION_LOG.md`, section "## Session Log: 2026-12-25 - v2-overhaul" (Session ID f7dc1164-3480-4467-bc4b-bbbf9f6cac4c). Context: v2 of timmetz.nl is live. Continue with: the open items above. Paths: `src/`, `CLAUDE.md`, `public/_redirects`.
 
 <!-- END_OF_SESSION_LOG -->
