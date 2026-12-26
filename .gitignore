@@ -9,6 +9,9 @@ node_modules/
 .env
 .env.*
 
+# Temporary working copies of Claude sessions (the nightly sync would commit them)
+.claude/worktrees/
+
 # Private materials
 materials/
 docs/planning/
