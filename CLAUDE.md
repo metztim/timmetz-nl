@@ -43,6 +43,7 @@ public/
 ├── images/
 ├── _redirects, _headers       # Cloudflare Pages
 └── realm-of-lewilyn/, koh-tan-eco-trail/, focus-and-flow/   # Separate pages with their own code
+functions/realm-of-lewilyn/    # Pages Functions: send that page's videos in parts, which Safari and iPhones need
 ```
 
 ## Conventions
